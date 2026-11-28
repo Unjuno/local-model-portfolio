@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "kind": "OWNER_DIRECTED_SELECTION_DECISIONS_PENDING_CANONICAL_MATERIALIZATION",
+  "date_jst": "2026-11-29",
+  "baseline_observed": "v102-20261128",
+  "keep": [
+    {
+      "repo_id": "thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "repo_id": "satellitedown/Inkling-2-Mini-abliterated-ingine"
+    },
+    {
+      "repo_id": "nokeepai/Inkling-2-Mini-Unbound",
+      "version": "v2.1",
+      "owner_download_intent": true
+    },
+    {
+      "repo_id": "Qwen/Qwen3-Reranker-0.6B"
+    },
+    {
+      "repo_id": "Qwen/Qwen3-Embedding-0.6B"
+    },
+    {
+      "repo_id": "facebook/esm2_t33_650M_UR50D",
+      "condition": "Confirm no redundant protein-sequence capability; deduplicate formats separately."
+    },
+    {
+      "repo_id": "google/siglip2-base-patch16-224"
+    },
+    {
+      "repo_id": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224"
+    },
+    {
+      "family": "DINOv3",
+      "scope": "retain existing selected variants; no new variant approval"
+    }
+  ],
+  "exclude": [
+    {
+      "repo_id": "OpenUncensored/Inkling-2-Mini-Uncensored-LoRA"
+    },
+    {
+      "name": "TML-d24-varloop-research",
+      "scope": "Inkling 2 Mini variable-loop research checkpoint only"
+    },
+    {
+      "repo_id": "nokeepai/Inkling-2-Mini-Unbound",
+      "version": "v3",
+      "scope": "version only; preserve v2.1"
+    },
+    {
+      "repo_id": "Qwen/Qwen3-VL-2B-Instruct"
+    },
+    {
+      "repo_id": "Wigtn/Qwen3-VL-2B-WigtnOCR"
+    },
+    {
+      "repo_id": "tencent/Hy-Memory-30B-A3B"
+    },
+    {
+      "family": "NeuML Atto",
+      "scope": "all discussed Atto variants; latest instruction supersedes earlier approval of 840 and 950K",
+      "known_repo_ids": [
+        "NeuML/colbert-atto-840-8d",
+        "NeuML/colbert-atto-950k-128d",
+        "NeuML/colbert-atto-90k-32d",
+        "NeuML/colbert-atto-9k-16d",
+        "NeuML/colbert-atto-4m-384d",
+        "NeuML/atto-90k-2048d-embeddings"
+      ]
+    }
+  ],
+  "add_or_keep_research": [
+    {
+      "repo_id": "apple/DepthPro2-S",
+      "required_dependency": "apple/DepthPro2-focal",
+      "scope": "S only plus required focal dependency"
+    }
+  ],
+  "do_not_add": [
+    "Qwen3-Reranker-4B",
+    "Qwen3-Reranker-8B",
+    "Qwen3-Embedding-4B",
+    "Qwen3-Embedding-8B",
+    "Depth Pro 2 B/L/H+"
+  ],
+  "canonical_materialization_complete": false,
+  "reason": "Current materialized catalog fetch returned empty content; cannot validate full row set or regenerate all linked sidecars safely. Preserve historical entries and receipts. Owner selection decisions must be applied in the next validated canonical revision, not treated as already materialized.",
+  "download_execution_authorized": false,
+  "approved_queue_changed": false,
+  "physical_files_deleted": 0,
+  "notes": [
+    "Owner wants catalog completion only at this stage; previous v2.1 download intent is not a manifest-specific executable approval.",
+    "No model payload fetched or executed.",
+    "Group similar variants in future reviews; compare numeric quality, size, architecture, and existing overlap before presenting."
+  ]
+}
