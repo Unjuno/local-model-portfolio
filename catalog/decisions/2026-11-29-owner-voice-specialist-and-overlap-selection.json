@@ -1,0 +1,150 @@
+{
+  "date_jst": "2026-11-29",
+  "base_revision": "v102-20261128",
+  "prior_owner_decisions": "catalog/decisions/2026-11-29-owner-voice-followup-selection.json",
+  "status": "owner_selection_record_pending_canonical_integration",
+  "policy_clarification": {
+    "specialists": "Retain specialized models by default where they have distinct task, input/output, or demonstrated technical value; preserve existing legal, resource, runtime and acquisition gates.",
+    "overlap": "Group genuinely overlapping models, compare quality, scale and architecture; ask owner before new exclusions; lightweight status alone is not sufficient.",
+    "generalists": "Retain representative generalists rather than redundant variants."
+  },
+  "decisions": [
+    {
+      "repo_id": "ltlltl2006/seislm-base",
+      "decision": "keep"
+    },
+    {
+      "repo_id": "ltlltl2006/seislm-large",
+      "decision": "do_not_add",
+      "reason": "Base retained; marginal value unproven"
+    },
+    {
+      "repo_id": "ShwayW/shorter-formulae",
+      "decision": "keep",
+      "scope": "145M base and noise robustness fine-tune"
+    },
+    {
+      "repo_id": "davidotte/RASR-94M-S",
+      "decision": "keep"
+    },
+    {
+      "repo_id": "zhaoyangjia/PULSE",
+      "decision": "keep",
+      "scope": "image codec MSE"
+    },
+    {
+      "repo_id": "Phips/PULSE",
+      "decision": "exclude",
+      "scope": "super-resolution, all selected states; not the unrelated codec"
+    },
+    {
+      "repo_id": "MBZUAI/TerraFM",
+      "decision": "keep"
+    },
+    {
+      "repo_id": "Duane245/DGNO",
+      "decision": "keep"
+    },
+    {
+      "repo_id": "hanyuyuan/STSF-TPLS-weights",
+      "decision": "keep"
+    },
+    {
+      "repo_id": "CaiYuanhao/BiSCI",
+      "decision": "keep"
+    },
+    {
+      "repo_id": "btrkeks/transcoda-v2.1",
+      "decision": "keep"
+    },
+    {
+      "repo_id": "btrkeks/transcoda-59M-zeroshot-v1",
+      "decision": "do_not_add",
+      "reason": "Prior HOLD remains, no explicit new approval for overlapping variant"
+    },
+    {
+      "repo_id": "FrontiersMind/NandiBERT-150M",
+      "decision": "keep"
+    },
+    {
+      "repo_id": "FrontiersMind/NandiBERT-450M",
+      "decision": "keep"
+    },
+    {
+      "repo_id": "porkr/Tofazzol-v2.1-1.5B",
+      "decision": "keep",
+      "reason": "Publisher development results 952/986 versus Gemma 4 31B 973/986, metadata 262/266 versus 255/266; independent comparison unresolved. Earlier exclusion recommendation withdrawn."
+    },
+    {
+      "repo_id": "Horizon-Labs/multilingual-reranker-small",
+      "decision": "keep"
+    },
+    {
+      "repo_id": "Qwen/Qwen3-Reranker-4B",
+      "decision": "retain_or_add_conditional"
+    },
+    {
+      "repo_id": "Qwen/Qwen3-Reranker-0.6B",
+      "decision": "exclude",
+      "condition": "Check required dependencies before canonical integration"
+    },
+    {
+      "family_scope": "Horizon 308M and other overlapping general-purpose reranker variants",
+      "decision": "exclude_or_do_not_add",
+      "condition": "Resolve exact identities and dependencies; no automatic exclusion of distinct specialist task models"
+    },
+    {
+      "repo_id": "ai-sage/GigaEdge-Enhance",
+      "decision": "keep"
+    },
+    {
+      "repo_id": "inworld/voice-isolator",
+      "decision": "keep"
+    },
+    {
+      "repo_id": "Ceva-IP/DPDFNet",
+      "decision": "retain_or_add_conditional",
+      "scope": "DPDFNet2 HR; source revision and rights unresolved; owner wanted all three noise reduction alternatives retained"
+    },
+    {
+      "repo_id": "microsoft/table-transformer-structure-recognition-v1.1-all",
+      "decision": "keep"
+    },
+    {
+      "repo_id": "Tabimpute/MatrixFormer",
+      "decision": "keep"
+    },
+    {
+      "family_scope": "Kumo Tabular, Relational, Anomaly existing distinct tasks",
+      "decision": "keep"
+    },
+    {
+      "repo_id": "nvidia/c-fast-foundationstereo",
+      "decision": "keep"
+    },
+    {
+      "repo_id": "apple/DepthPro2-S",
+      "decision": "retain_prior_selection",
+      "scope": "S plus required focal estimator"
+    },
+    {
+      "repo_id": "BAAI/bge-m3",
+      "decision": "keep",
+      "basis": "assistant recommendation under specialist policy; last owner utterance ambiguous, no explicit new change"
+    },
+    {
+      "repo_id": "Qwen/Qwen3-Embedding-0.6B",
+      "decision": "keep",
+      "basis": "existing selection retained; no explicit new change"
+    }
+  ],
+  "reaffirmed_prior": [
+    "Atto entire family excluded",
+    "Time-series forecasting reduced to TimesFM-3 and Cisco 1.5, subject to dependency checks"
+  ],
+  "canonical_integration": false,
+  "blocker": "CURRENT v102 materialized catalog returned empty content even with line range; no safe full-catalog rewrite or dependency validation possible in this session.",
+  "acquisition_approved": false,
+  "physical_deletion_approved": false,
+  "weights_downloaded": false
+}
