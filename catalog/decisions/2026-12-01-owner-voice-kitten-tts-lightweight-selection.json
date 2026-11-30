@@ -1,0 +1,38 @@
+{
+  "date_jst": "2026-12-01",
+  "base_revision": "v102-20261128",
+  "prior_owner_decisions": "catalog/decisions/2026-12-01-owner-voice-nandibert-dinov3-performance-selection.json",
+  "status": "owner_selection_record_pending_canonical_integration",
+  "owner_instruction_verbatim": "軽さだね",
+  "interpretation": "For the immediately discussed Kitten TTS 2 Mini vs Pico pair, prefer lightweight deployment and retain Pico, not Mini. Not a global reversal of the earlier performance-first decisions; XTTS and other TTS unchanged.",
+  "decisions": [
+    {
+      "repo_id": "KittenML/kitten-tts-2-pico",
+      "decision": "keep",
+      "reason": "Approximately 7.2M parameters per language, CPU-oriented INT4/INT8 inference, eight supported languages. Retain the existing research-only scope and QAD source distinction."
+    },
+    {
+      "repo_id": "KittenML/kitten-tts-2-mini",
+      "decision": "exclude",
+      "reason": "Approximately 82M parameters, CPU TTS with overlapping function; lightweight priority favors Pico. Mini covers 16 languages including Japanese; exclusion sacrifices these additional capabilities in this series."
+    }
+  ],
+  "evidence": [
+    {
+      "path": "docs/strategy/150-v63-kitten-pico-int8-qad-source-delta-2026-11-22.md",
+      "source": "https://huggingface.co/KittenML/kitten-tts-2-pico",
+      "selected_source_bytes_reference": 285879877,
+      "additional_qad_int8_bytes_reference": 63628208
+    },
+    {
+      "path": "docs/strategy/110-v47-arloop-kitten-original-selection-and-rvn-correction-2026-11-18.md",
+      "source": "https://huggingface.co/KittenML/kitten-tts-2-mini",
+      "selected_source_bytes_reference": 477936075
+    }
+  ],
+  "limitations": "Per-language Pico parameter count is not total across 8 language-specific networks; no matched CPU latency, peak RAM or speech-quality benchmark. Source scope bytes are not runtime memory. Full canonical integration pending; verify dependencies before implementing exclusion. No change to existing rights or acquisition gates.",
+  "canonical_integration": false,
+  "acquisition_approved": false,
+  "physical_deletion_approved": false,
+  "weights_downloaded": 0
+}
