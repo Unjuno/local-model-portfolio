@@ -1,0 +1,49 @@
+{
+  "date_jst": "2026-12-01",
+  "base_revision": "v102-20261128",
+  "prior_owner_decisions": "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json",
+  "status": "owner_selection_record_pending_canonical_integration",
+  "owner_instruction": "重複するNandiBERTとDINOv3の各系列では軽量性より性能を優先し、性能の良い方だけ残す。",
+  "scope": "Only these two overlapping series; no change to prior decisions for other models or general specialist selection policy.",
+  "decisions": [
+    {
+      "repo_id": "FrontiersMind/NandiBERT-450M",
+      "decision": "keep",
+      "reason": "Publisher IndicXTREME mean 73.23 vs 67.37; English 10-task mean 63.34 vs 60.99; max context 32768 vs 16384. Encoder 445M; not a mathematics/code-only generative model."
+    },
+    {
+      "repo_id": "FrontiersMind/NandiBERT-150M",
+      "decision": "exclude",
+      "supersedes_prior_decision": "keep",
+      "reason": "Pruned/distilled student, overlapping multilingual encoder task. Lower aggregate scores; NER is a counterexample (77.4 student vs 72.5 teacher)."
+    },
+    {
+      "repo_id": "facebook/dinov3-vit7b16-pretrain-lvd1689m",
+      "decision": "keep",
+      "reason": "6716M teacher; publisher model card reports higher scores across listed web-pretrained comparisons, including ADE20k 55.9 vs 54.8 and NYU 0.309 vs 0.352 (lower better)."
+    },
+    {
+      "repo_id": "facebook/dinov3-vith16plus-pretrain-lvd1689m",
+      "decision": "exclude",
+      "reason": "840M distilled student, same web training source and overlapping visual features. Large efficiency advantage and near parity on some tasks are acknowledged; owner prioritizes aggregate quality."
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://huggingface.co/blog/FrontiersMind/introducing-nandibert",
+      "note": "Publisher task averages; not independent, three seeds, classification accuracy and other tasks F1; no local latency measurement."
+    },
+    {
+      "url": "https://github.com/facebookresearch/dinov3/blob/main/MODEL_CARD.md",
+      "note": "Publisher evaluation, no local validation."
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.10104",
+      "note": "DINOv3 paper Figure 16b reports ObjectNet 78.6 vs 78.9, whereas model card lists 78.6 vs 91.1; do not rely on magnitude of inconsistent ObjectNet gap."
+    }
+  ],
+  "canonical_integration": "pending; v102 effective catalog response empty, but v102 proposal queue independently confirms all four conditional records. Reconcile latest catalog, overlays, counts, acquisition and readiness before declaring formal exclusion applied. Preserve historical decisions and existing receipts; dependency requirements not waived.",
+  "acquisition_approved": false,
+  "physical_deletion_approved": false,
+  "weights_downloaded": 0
+}
