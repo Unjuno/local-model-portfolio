@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 171 (verified 167, partial 0, failed 0, held 4)
-- Verified files: 2723
-- Verified source bytes: 2646422355121
+- Models: 182 (verified 178, partial 0, failed 0, held 4)
+- Verified files: 2907
+- Verified source bytes: 2665770011033
 - Minimum observed free bytes: 202869846016 (200 GB floor maintained: True)
 
 | repo_id | revision | status | verified files | license |
@@ -173,6 +173,17 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `nvidia/Nemotron-Cascade-2-30B-A3B` | `6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7` | VERIFIED | 54/54 | other |
 | `CaiYuanhao/BiSCI` | `d7c8aaac7c5180dd6334edc602120b43afa5817c` | VERIFIED | 15/15 | apache-2.0 |
 | `davidotte/RASR-94M-S` | `c5cea10300c1d62bd892ec981be9693b2e7fbaa9` | VERIFIED | 5/5 | mit |
+| `ltlltl2006/seislm-base` | `13a3dcd6ae56c39f5b0750b817c8788a7fc3c99b` | VERIFIED | 9/9 | mit |
+| `apple/DepthPro2-focal` | `622659d44a2002cf9ae4333f2569afa938290d9a` | VERIFIED | 5/5 | other |
+| `apple/DepthPro2-S` | `903a1c1ade918831d138adcc4aedbcc8f4da0078` | VERIFIED | 5/5 | other |
+| `datalab-to/indra-ocr` | `a04fa100e778192aa54d040a983983c6d3ee4ce5` | VERIFIED | 41/41 | other |
+| `btrkeks/transcoda-v2.1` | `6a46a8c2534c882fab8c0b4f9647b78c4e289bde` | VERIFIED | 6/6 | cc-by-nc-4.0 |
+| `zhaoyangjia/PULSE` | `26efab7d7e723929550542540294063a4c5b5aec` | VERIFIED | 18/18 | mit |
+| `google/timesfm-3.0-pytorch` | `297aa8f81ab7e152fa70c00de64e2da596d50572` | VERIFIED | 5/5 | other |
+| `porkr/Tofazzol-v2.1-1.5B` | `a84e48a8a369135ffccb4a2c30f3a1483c0265fd` | VERIFIED | 56/56 | apache-2.0 |
+| `Duane245/DGNO` | `c2570361feef65ad8ea49d5e27a32ab1b2ce60cf` | VERIFIED | 9/9 | apache-2.0 |
+| `tencent/WePocketModel1.0-2B` | `68d8975772f76ea053ce9f696e47b185d51936b4` | VERIFIED | 22/22 | apache-2.0 |
+| `ShwayW/shorter-formulae` | `f2eddcf91ca8b83c1fe5f4ef683e3f3e8c96c835` | VERIFIED | 8/8 | mit |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
