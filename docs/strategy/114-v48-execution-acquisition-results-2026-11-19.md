@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 182 (verified 178, partial 0, failed 0, held 4)
-- Verified files: 2907
-- Verified source bytes: 2665770011033
+- Models: 185 (verified 181, partial 0, failed 0, held 4)
+- Verified files: 3203
+- Verified source bytes: 2676616027626
 - Minimum observed free bytes: 202869846016 (200 GB floor maintained: True)
 
 | repo_id | revision | status | verified files | license |
@@ -184,6 +184,9 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Duane245/DGNO` | `c2570361feef65ad8ea49d5e27a32ab1b2ce60cf` | VERIFIED | 9/9 | apache-2.0 |
 | `tencent/WePocketModel1.0-2B` | `68d8975772f76ea053ce9f696e47b185d51936b4` | VERIFIED | 22/22 | apache-2.0 |
 | `ShwayW/shorter-formulae` | `f2eddcf91ca8b83c1fe5f4ef683e3f3e8c96c835` | VERIFIED | 8/8 | mit |
+| `sahilmahendrakar/Paradee-8M-v1.3` | `b569f5efb789af5ba643a44af348427242ceb784` | VERIFIED | 59/59 | apache-2.0 |
+| `nvidia/Nemotron-3.5-Parse` | `ea2e1fe486bea3e7d0d505df9bafa4ad562407a0` | VERIFIED | 217/217 | openmdw-1.1 |
+| `fudan-generative-ai/Qwen3.8-27B-REMORY-1.9B` | `5ada60e61d5425012b92a7c2b2796fc0b0f29241` | VERIFIED | 20/20 | mit |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
