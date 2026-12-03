@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "round": "R202",
+  "revision_id": "v106-20261204",
+  "date_jst": "2026-12-04",
+  "base_commit": "8f7eb12bad238df70d1f818487eef36018d191eb",
+  "formal_additions": [
+    {
+      "repo_id": "facebook/audioseal",
+      "decision": "conditional",
+      "not_authorized": true,
+      "reason": "AudioSeal base detector is an independently trained sample-level neural audio watermark verifier for a known watermark scheme (16 kHz), not a general synthetic-speech classifier, speaker identifier, ASR or image detector. Research only on consented/synthetic test audio; no watermark generation, removal, forgery or evasion selected. No candidate-specific withdrawal verified."
+    }
+  ],
+  "prior_assets_unchanged": 301,
+  "formal_replacements": [],
+  "formal_removals": [],
+  "research_hold": [
+    {
+      "repo_id": "facebook/audioseal",
+      "variant": "detector_streaming.pth",
+      "decision": "RESEARCH_HOLD",
+      "reason": "Separate streaming checkpoint, not declared duplicate; need matched latency and quality evidence for streaming requirement.",
+      "source": "https://huggingface.co/facebook/audioseal/tree/3c19eba53390776cf2cc9ed5f6c9ac67ce72ecba"
+    },
+    {
+      "repo_id": "M4869/WavMark",
+      "decision": "RESEARCH_HOLD",
+      "reason": "Distinct watermark scheme; no established interoperability demand or matched incremental benefit; not a performance rejection.",
+      "sources": [
+        "https://huggingface.co/M4869/WavMark",
+        "https://arxiv.org/abs/2308.12770"
+      ]
+    }
+  ],
+  "nonselected_same_state_exports": [],
+  "physical_deleted": 0,
+  "new_approved_downloads": 0,
+  "reservation_cap_change_bytes": 0,
+  "complete_incremental_bytes": null,
+  "reported_ledger": {
+    "path": "catalog/execution/2026-11-19-acquisition-ledger.json",
+    "reported_VERIFIED_models": 181,
+    "reported_files": 3203,
+    "reported_bytes": 2676616027626,
+    "historical_minimum_free_bytes": 202869846016,
+    "this_research_owner_D_rehash": false,
+    "not_legal_or_offline_restore_certification": true,
+    "reported_held_models": 4,
+    "ledger_generated_at": "2026-12-01T04:18:34.881100+00:00"
+  },
+  "report_path": "docs/strategy/202-v106-audio-watermark-detector.md"
+}

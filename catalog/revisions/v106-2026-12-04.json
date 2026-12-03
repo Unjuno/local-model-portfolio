@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "revision_id": "v106-20261204",
+  "previous_revision_id": "v105-20261204",
+  "decision_date_jst": "2026-12-04",
+  "target_branch": "main",
+  "kind": "FRESH_DEFENSIVE_SPECIALIST_RESEARCH_ADDITION",
+  "previous_asset_count": 301,
+  "previous_active_count": 245,
+  "replacement_operations": [],
+  "additions": [
+    {
+      "position": 302,
+      "asset_kind": "model",
+      "repo_id": "facebook/audioseal",
+      "url": "https://huggingface.co/facebook/audioseal",
+      "group": "音声電子透かし・来歴検証",
+      "risk_tier": "R2",
+      "portfolio_decision": "conditional",
+      "reason_selected": "AudioSeal base detector is an independently trained sample-level neural audio watermark verifier for a known watermark scheme (16 kHz), not a general synthetic-speech classifier, speaker identifier, ASR or image detector. Research only on consented/synthetic test audio; no watermark generation, removal, forgery or evasion selected. No candidate-specific withdrawal verified.",
+      "quality_positive": "ICML 2024 paper reports joint training and localized detection, and up to two orders of magnitude faster detection than prior approaches under authors' experiments; no matched owner hardware/clock/batch or independent replication.",
+      "quality_negative": "Scheme-specific: absence of a watermark does not establish authenticity; false positives/negatives and codec/domain shifts require independent held-out assessment. Exact parameter census, pinned implementation, safe PTH loading and dependencies not closed.",
+      "risk_and_alternative_assessment": "KEEP AustinXiao/VeriSpoof-Plus (forensic synthetic-speech classification), ECAPA (speaker embedding), and Smaug image detector; not substitutes. HOLD distinct streaming detector pending matched latency/quality need; HOLD WavMark (different scheme) pending interoperability need and matched comparison. No generator/codec weights selected; detector learned dependencies not proven absent.",
+      "evidence_date": "2026-12-04",
+      "evidence_kind": "R202_PRIMARY_PAPER_FIXED_HF_CORE_POINTER",
+      "evidence_urls": [
+        "https://huggingface.co/facebook/audioseal",
+        "https://huggingface.co/facebook/audioseal/blob/3c19eba53390776cf2cc9ed5f6c9ac67ce72ecba/detector_base.pth",
+        "https://huggingface.co/facebook/audioseal/tree/3c19eba53390776cf2cc9ed5f6c9ac67ce72ecba",
+        "https://proceedings.mlr.press/v235/san-roman24a.html",
+        "https://github.com/facebookresearch/audioseal"
+      ],
+      "observed_access": "Public card/tree and core pointer visible; exact gate API and owner entitlement unverified",
+      "license_metadata": "MIT publisher declaration (code and weights); exact act rights and dependencies not signed off",
+      "license_text_reviewed": false,
+      "dependencies_reviewed": false,
+      "download_approved": false,
+      "selected_file_bytes": null,
+      "fully_pinned_revision_sha": null,
+      "upstream_revision_sha_observed": "3c19eba53390776cf2cc9ed5f6c9ac67ce72ecba",
+      "upstream_all_files_bytes_observed": null,
+      "upstream_all_files_are_selected": false,
+      "repo_display_size_gb_if_known": 0.64,
+      "publisher_core_weight_bytes": 34667641,
+      "source_manifest_path": "manifests/drafts/r202-2026-12-04-audioseal-detector-partial.candidate.json",
+      "parameter_gate": {
+        "status": "UNVERIFIED_BLOCK_FINAL_LOCK",
+        "total_parameters": null,
+        "evidence_kind": "Complete learned tensor/dependency census unresolved",
+        "evidence_urls": [
+          "https://huggingface.co/facebook/audioseal",
+          "https://huggingface.co/facebook/audioseal/blob/3c19eba53390776cf2cc9ed5f6c9ac67ce72ecba/detector_base.pth",
+          "https://huggingface.co/facebook/audioseal/tree/3c19eba53390776cf2cc9ed5f6c9ac67ce72ecba",
+          "https://proceedings.mlr.press/v235/san-roman24a.html",
+          "https://github.com/facebookresearch/audioseal"
+        ],
+        "review_date": "2026-12-04"
+      },
+      "forecast_priority": {
+        "rank": 302,
+        "wave": "S3",
+        "category": "SPECIALIST_WATERMARK_VERIFICATION",
+        "scenario_status": "LEGACY_CLASSIFICATION_ONLY_NOT_ACQUISITION_ORDER"
+      },
+      "resource_screen": {
+        "source_all_repo_bytes": null,
+        "publisher_core_weight_bytes": 34667641,
+        "source_bytes_are_not_selected_bytes": true,
+        "owner_hdd_verified": false,
+        "full_runtime_memory_peak_verified": false,
+        "actual_archive_incremental_bytes": null
+      },
+      "research_only_nonexecutable": true,
+      "can_enter_approved_queue": false,
+      "download_ready": false,
+      "model_payload_fetched": false,
+      "personal_access_verified": false,
+      "historical_acquisition_reported_verified": false,
+      "final_blocker": "COMPLETE_TRAINED_TOTAL_PARAMETERS"
+    }
+  ],
+  "removed_assets": [],
+  "changed_prior_decisions": [],
+  "expected_asset_count": 302,
+  "expected_active_count": 246,
+  "new_approved_downloads": 0,
+  "model_payload_downloaded": 0,
+  "physical_files_deleted": 0
+}

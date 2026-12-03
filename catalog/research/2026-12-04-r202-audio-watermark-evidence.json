@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "round": "R202",
+  "date_jst": "2026-12-04",
+  "base_commit": "8f7eb12bad238df70d1f818487eef36018d191eb",
+  "objective": "Lawful local research on defensive provenance verification, not evasion or harmful capability.",
+  "regulation": [
+    {
+      "kind": "EU_CURRENT_LAW",
+      "source": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+      "observation": "Article 50 transparency obligations applicable 2026-08-02; not a universal possession ban."
+    },
+    {
+      "kind": "EU_GUIDELINES",
+      "source": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations",
+      "observation": "Updated 2026-12-01; distinguish obligations for synthetic content marking and disclosure from restriction of model weights."
+    },
+    {
+      "kind": "JAPAN_NONSTATUTORY_GUIDANCE",
+      "source": "https://www.meti.go.jp/shingikai/mono_info_service/ai_shakai_jisso/20260331_report.html",
+      "observation": "AI business guidelines version 1.2, 2026-03-31."
+    },
+    {
+      "kind": "PLATFORM_POLICY",
+      "source": "https://huggingface.co/docs/hub/models-gated",
+      "observation": "Publisher may revoke gated access; no specific imminent candidate withdrawal confirmed."
+    }
+  ],
+  "candidates": [
+    {
+      "repo_id": "facebook/audioseal",
+      "technical_value": "AudioSeal base detector is an independently trained sample-level neural audio watermark verifier for a known watermark scheme (16 kHz), not a general synthetic-speech classifier, speaker identifier, ASR or image detector. Research only on consented/synthetic test audio; no watermark generation, removal, forgery or evasion selected. No candidate-specific withdrawal verified.",
+      "positive": "ICML 2024 paper reports joint training and localized detection, and up to two orders of magnitude faster detection than prior approaches under authors' experiments; no matched owner hardware/clock/batch or independent replication.",
+      "negative": "Scheme-specific: absence of a watermark does not establish authenticity; false positives/negatives and codec/domain shifts require independent held-out assessment. Exact parameter census, pinned implementation, safe PTH loading and dependencies not closed.",
+      "alternatives": "KEEP AustinXiao/VeriSpoof-Plus (forensic synthetic-speech classification), ECAPA (speaker embedding), and Smaug image detector; not substitutes. HOLD distinct streaming detector pending matched latency/quality need; HOLD WavMark (different scheme) pending interoperability need and matched comparison. No generator/codec weights selected; detector learned dependencies not proven absent.",
+      "evidence_urls": [
+        "https://huggingface.co/facebook/audioseal",
+        "https://huggingface.co/facebook/audioseal/blob/3c19eba53390776cf2cc9ed5f6c9ac67ce72ecba/detector_base.pth",
+        "https://huggingface.co/facebook/audioseal/tree/3c19eba53390776cf2cc9ed5f6c9ac67ce72ecba",
+        "https://proceedings.mlr.press/v235/san-roman24a.html",
+        "https://github.com/facebookresearch/audioseal"
+      ],
+      "imminent_restriction_verified": false,
+      "performance_independently_reproduced": false,
+      "hw_clock_batch_verified": false,
+      "core_pointer": {
+        "revision": "3c19eba53390776cf2cc9ed5f6c9ac67ce72ecba",
+        "path": "detector_base.pth",
+        "bytes": 34667641,
+        "sha256": "8a78e8a83584113523e161fc599fcab10fd0e94c04d2eb9d2fa1e9ec91ab69d9"
+      }
+    }
+  ],
+  "held_candidates": [
+    {
+      "repo_id": "facebook/audioseal",
+      "variant": "detector_streaming.pth",
+      "decision": "RESEARCH_HOLD",
+      "reason": "Separate streaming checkpoint, not declared duplicate; need matched latency and quality evidence for streaming requirement.",
+      "source": "https://huggingface.co/facebook/audioseal/tree/3c19eba53390776cf2cc9ed5f6c9ac67ce72ecba"
+    },
+    {
+      "repo_id": "M4869/WavMark",
+      "decision": "RESEARCH_HOLD",
+      "reason": "Distinct watermark scheme; no established interoperability demand or matched incremental benefit; not a performance rejection.",
+      "sources": [
+        "https://huggingface.co/M4869/WavMark",
+        "https://arxiv.org/abs/2308.12770"
+      ]
+    }
+  ],
+  "validation_plan": {
+    "H": "Detector supplies scheme-specific evidence not covered by generic speech deepfake classification.",
+    "T": "Independent held-out consented/synthetic positives and negatives; identical preprocessing and fixed runtime, compare false-positive/negative rates and localization; predeclare sample size/thresholds before actual tests.",
+    "D": "No pass claimed; require predefined acceptable false-positive/negative and localization thresholds, repeatability, and dependency/storage/right closure.",
+    "C": "Domain/codec shift, scheme mismatch, incorrect detection calibration.",
+    "U": "Sampling, codec, preprocessing, hardware and calibration; uncertainty unestimated."
+  },
+  "unresolved": [
+    "Complete tensor and code/dependency census",
+    "MIT act rights and safe checkpoint review",
+    "Current owner physical space/authorization and local SHA",
+    "Independent benchmark and ABI"
+  ],
+  "approved_downloads": 0
+}

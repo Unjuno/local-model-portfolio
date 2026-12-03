@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "revision_id": "v106-20261204",
+  "generated_date": "2026-12-04",
+  "status": "PARTIAL_RESEARCH_ONLY_NONEXECUTABLE",
+  "download_enabled": false,
+  "download_approved": false,
+  "fully_pinned": false,
+  "complete_dependency_inclusive_bytes": null,
+  "actual_owner_incremental_bytes": null,
+  "publisher_core_weight_reference_bytes": 34667641,
+  "source_models": [
+    {
+      "repo_id": "facebook/audioseal",
+      "upstream_revision_sha_observed": "3c19eba53390776cf2cc9ed5f6c9ac67ce72ecba",
+      "source_tree_url": "https://huggingface.co/facebook/audioseal/tree/3c19eba53390776cf2cc9ed5f6c9ac67ce72ecba",
+      "exact_revision_file_inventory_verified": false,
+      "selected_file_bytes": null,
+      "fully_pinned_revision_sha": null,
+      "publisher_core_pointer_observations": [
+        {
+          "path": "detector_base.pth",
+          "publisher_sha256": "8a78e8a83584113523e161fc599fcab10fd0e94c04d2eb9d2fa1e9ec91ab69d9",
+          "bytes": 34667641,
+          "source_url": "https://huggingface.co/facebook/audioseal/blob/3c19eba53390776cf2cc9ed5f6c9ac67ce72ecba/detector_base.pth",
+          "local_sha_verified": false
+        }
+      ],
+      "all_file_sha256_verified": false,
+      "local_sha_verified": false,
+      "candidate_required_components": [
+        "Original detector_base.pth, fixed publisher pointer",
+        "Matching reviewed AudioSeal implementation/config and license",
+        "Pinned Python/PyTorch/OmegaConf/NumPy and any actual learned dependencies, offline ABI",
+        "Paper and consented/synthetic evaluation fixtures; no generator selected"
+      ],
+      "specific_blocker": "AUDIOSEAL_PICKLE_ABI_AND_MATCHED_WATERMARK_EVALUATION_UNVERIFIED",
+      "download_approved": false
+    }
+  ],
+  "note": "Detector only. Publisher pointer metadata, not locally verified payload, complete allowlist, or approval. No generator or separate codec selected. PTH untrusted; no loading."
+}
