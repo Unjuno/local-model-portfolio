@@ -1,3 +1,5 @@
+> **R203 / v107 (2026-12-04 JST):** Watermark Anything (MIT-declared SA-1B) conditional research-only; preserve all 302 prior rows incl. AudioSeal. 303 tracked / 247 active / 56 select / 191 conditional; all 247 STOP, 0 approvals, zero physical acquisition/deletion. Publisher checkpoint reference 377,825,938 B, final capacity unknown. See docs/strategy/203-v107-watermark-provenance.md and catalog/CURRENT.json.
+
 > **現行 v106 / R202 (2026-12-04)**：302登録、246有効（SELECT 56 / CONDITIONAL 190）、全246 STOP。AudioSeal base detectorを防御的研究限定で追加。旧301行不変、取得・承認・実行・削除・予約増分0。固定core pointer 34,667,641 B、依存込み・実機増分未確定。[R202報告](docs/strategy/202-v106-audio-watermark-detector.md)／[正式CURRENT](catalog/CURRENT.json)。以下の旧版記述は履歴。
 
 ## 現行 v105 / R201（2026-12-04）

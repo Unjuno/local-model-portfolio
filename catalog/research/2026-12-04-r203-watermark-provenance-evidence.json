@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "round": "R203",
+  "date_jst": "2026-12-04",
+  "parent_commit": "13ab5bae78272c6f9ea2fd5af5c0a6194bbc152f",
+  "policy_evidence": [
+    {
+      "type": "ENACTED",
+      "source": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content",
+      "fact": "Article 50 transparency obligations applicable 2026-08-02 for covered actors; not a universal weight ban."
+    },
+    {
+      "type": "VOLUNTARY_CODE",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content",
+      "fact": "2026-06-10 voluntary Code of Practice."
+    },
+    {
+      "type": "GUIDANCE",
+      "source": "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-transparency-obligations-providers-and-deployers-certain-ai-systems",
+      "fact": "2026-07-20 guidance on marking/disclosure."
+    },
+    {
+      "type": "PUBLISHER_OBSERVATION",
+      "source": "https://github.com/facebookresearch/watermark-anything",
+      "fact": "2026-08-01 code archived read-only; weight pointer visible; neither withdrawal nor regulatory causation confirmed."
+    }
+  ],
+  "selected": [
+    {
+      "repo_id": "facebook/watermark-anything",
+      "reason": "Independently jointly trained image marking/extraction system for authorized-media provenance with spatial localization, not generic generation, OCR or passive classification. Preserve distinct research capability, not restriction avoidance.",
+      "positive": "ICLR 2025 reports localization and distinct 32-bit message recovery in small marked image regions (<=10% each; <1 bit error in reported 256x256 experiment). Paper uses COCO/CC-BY-NC state; selected SA-1B MIT state is separate, publisher claims similar robustness but exact numeric transfer invalid.",
+      "negative": "Independent MIT-state matched localization IoU, false positives/negatives, bit error, owner HW/clock/batch, complete learned tensor census and offline dependency closure unverified. Mark detection cannot establish authenticity or origin by itself. Untrusted pickle checkpoint not loaded.",
+      "comparison": "KEEP Smaug passive image synthetic detection, VeriSpoof audio authenticity, OCR/SAM recognition/segmentation and PII redactor; none supplies cooperative local provenance marking/extraction. HOLD DiffNet passive document manipulation localization and VideoSeal video-specific research pending source/rights and incremental matched evidence. Do not add same-trained-state ONNX export. Official code archived 2026-08-01; weights still listed; no demonstrated withdrawal or regulatory causation. KEEP concurrently selected AudioSeal detector-only: audio rather than image, no overlap in learned input/output.",
+      "evidence_urls": [
+        "https://huggingface.co/facebook/watermark-anything",
+        "https://huggingface.co/facebook/watermark-anything/tree/main",
+        "https://huggingface.co/facebook/watermark-anything/raw/main/checkpoint.pth",
+        "https://huggingface.co/facebook/watermark-anything/commit/88ffb2cd1079a76b01d6beda8bf2a433c25fa881",
+        "https://github.com/facebookresearch/watermark-anything",
+        "https://github.com/facebookresearch/watermark-anything/blob/2c08af04d037d5667c02f6ddebbda9ff04581c3e/LICENSE",
+        "https://arxiv.org/abs/2411.07231",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c5ee1911dffe4886367eee7fca314235-Abstract-Conference.html"
+      ],
+      "source_checkpoint_bytes": 377825938,
+      "publisher_sha256": "90ef232384e023bd63245eb0c131abd69d2afc7b8f17a71ccedceb542bf009e2",
+      "observed_hf_head": "88ffb2cd1079a76b01d6beda8bf2a433c25fa881",
+      "observed_code_head": "2c08af04d037d5667c02f6ddebbda9ff04581c3e",
+      "license": "MIT SA-1B publisher declaration and official MIT code license reviewed; COCO paper state CC-BY-NC not selected; dependency and act rights unresolved",
+      "runtime": "Offline dependencies and wheelhouse after audit. Publisher Python 3.10.14, torch 2.5.1, CUDA 12.4, torchvision 0.20.1; owner OS/ABI/CPU/GPU/RAM and optional learned dependencies unresolved",
+      "limitations": "Raw main pointer and full head observed separately; fixed revision raw request failed. Non-executable partial scope only."
+    }
+  ],
+  "alternatives": [
+    {
+      "repo_id": "Mohamed-Dhouib/DiffNet",
+      "decision": "HOLD_UNSELECTED",
+      "sources": [
+        "https://arxiv.org/abs/2606.22285",
+        "https://github.com/Mohamed-Dhouib/DiffNet"
+      ],
+      "reason": "Distinct passive document localization; paper claims improvement, but exact weight source, hash, size, rights and matched evidence unresolved."
+    },
+    {
+      "repo_id": "facebookresearch/videoseal",
+      "decision": "HOLD_UNSELECTED",
+      "sources": [
+        "https://github.com/facebookresearch/videoseal"
+      ],
+      "reason": "Distinct temporal video scope; incremental matched evidence and exact files unresolved."
+    },
+    {
+      "repo_id": "neptun-org/wam-onnx",
+      "decision": "DO_NOT_ADD_SAME_STATE_EXPORT",
+      "sources": [
+        "https://huggingface.co/neptun-org/wam-onnx"
+      ],
+      "reason": "Publisher describes MIT checkpoint ONNX export, not new learned state."
+    }
+  ],
+  "owner_incremental_bytes": null,
+  "reservation_delta_bytes": 0,
+  "approved_downloads": 0
+}

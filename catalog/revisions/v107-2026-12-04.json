@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "revision_id": "v107-20261204",
+  "previous_revision_id": "v106-20261204",
+  "decision_date_jst": "2026-12-04",
+  "target_branch": "main",
+  "kind": "FRESH_DEFENSIVE_PROVENANCE_RESEARCH_ADDITION",
+  "previous_asset_count": 302,
+  "previous_active_count": 246,
+  "replacement_operations": [],
+  "additions": [
+    {
+      "position": 303,
+      "asset_kind": "model",
+      "repo_id": "facebook/watermark-anything",
+      "url": "https://huggingface.co/facebook/watermark-anything",
+      "group": "画像電子透かし・局所来歴検証",
+      "risk_tier": "R2",
+      "portfolio_decision": "conditional",
+      "reason_selected": "Independently jointly trained image marking/extraction system for authorized-media provenance with spatial localization, not generic generation, OCR or passive classification. Preserve distinct research capability, not restriction avoidance.",
+      "quality_positive": "ICLR 2025 reports localization and distinct 32-bit message recovery in small marked image regions (<=10% each; <1 bit error in reported 256x256 experiment). Paper uses COCO/CC-BY-NC state; selected SA-1B MIT state is separate, publisher claims similar robustness but exact numeric transfer invalid.",
+      "quality_negative": "Independent MIT-state matched localization IoU, false positives/negatives, bit error, owner HW/clock/batch, complete learned tensor census and offline dependency closure unverified. Mark detection cannot establish authenticity or origin by itself. Untrusted pickle checkpoint not loaded.",
+      "risk_and_alternative_assessment": "KEEP Smaug passive image synthetic detection, VeriSpoof audio authenticity, OCR/SAM recognition/segmentation and PII redactor; none supplies cooperative local provenance marking/extraction. HOLD DiffNet passive document manipulation localization and VideoSeal video-specific research pending source/rights and incremental matched evidence. Do not add same-trained-state ONNX export. Official code archived 2026-08-01; weights still listed; no demonstrated withdrawal or regulatory causation. KEEP concurrently selected AudioSeal detector-only: audio rather than image, no overlap in learned input/output.",
+      "evidence_date": "2026-12-04",
+      "evidence_kind": "R203_PUBLIC_HF_LFS_POINTER_FULL_HEAD_ARCHIVED_CODE_METADATA",
+      "evidence_urls": [
+        "https://huggingface.co/facebook/watermark-anything",
+        "https://huggingface.co/facebook/watermark-anything/tree/main",
+        "https://huggingface.co/facebook/watermark-anything/raw/main/checkpoint.pth",
+        "https://huggingface.co/facebook/watermark-anything/commit/88ffb2cd1079a76b01d6beda8bf2a433c25fa881",
+        "https://github.com/facebookresearch/watermark-anything",
+        "https://github.com/facebookresearch/watermark-anything/blob/2c08af04d037d5667c02f6ddebbda9ff04581c3e/LICENSE",
+        "https://arxiv.org/abs/2411.07231",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c5ee1911dffe4886367eee7fca314235-Abstract-Conference.html"
+      ],
+      "observed_access": "Public card/tree/pointer visible; exact API gate and owner entitlement unverified",
+      "license_metadata": "MIT SA-1B publisher declaration and official MIT code license reviewed; COCO paper state CC-BY-NC not selected; dependency and act rights unresolved",
+      "license_text_reviewed": false,
+      "dependencies_reviewed": false,
+      "download_approved": false,
+      "selected_file_bytes": null,
+      "fully_pinned_revision_sha": null,
+      "upstream_revision_sha_observed": "88ffb2cd1079a76b01d6beda8bf2a433c25fa881",
+      "upstream_all_files_bytes_observed": null,
+      "upstream_all_files_are_selected": false,
+      "repo_display_size_gb_if_known": 0.378,
+      "publisher_checkpoint_reference_bytes": 377825938,
+      "source_manifest_path": "manifests/drafts/r203-2026-12-04-wam-provenance-partial.candidate.json",
+      "parameter_gate": {
+        "status": "UNVERIFIED_BLOCK_FINAL_LOCK",
+        "total_parameters": null,
+        "evidence_kind": "Full learned tensor census unverified; do not infer from checkpoint size",
+        "evidence_urls": [
+          "https://huggingface.co/facebook/watermark-anything",
+          "https://huggingface.co/facebook/watermark-anything/tree/main",
+          "https://huggingface.co/facebook/watermark-anything/raw/main/checkpoint.pth"
+        ],
+        "review_date": "2026-12-04"
+      },
+      "forecast_priority": {
+        "rank": 303,
+        "wave": "S3",
+        "category": "SPECIALIST_COOPERATIVE_IMAGE_PROVENANCE",
+        "scenario_status": "LEGACY_CLASSIFICATION_ONLY_NOT_ACQUISITION_ORDER"
+      },
+      "resource_screen": {
+        "source_all_repo_bytes": null,
+        "publisher_checkpoint_reference_bytes": 377825938,
+        "source_bytes_are_not_selected_bytes": true,
+        "owner_hdd_verified": false,
+        "full_runtime_memory_peak_verified": false,
+        "actual_archive_incremental_bytes": null
+      },
+      "research_only_nonexecutable": true,
+      "can_enter_approved_queue": false,
+      "download_ready": false,
+      "model_payload_fetched": false,
+      "personal_access_verified": false,
+      "historical_acquisition_reported_verified": false,
+      "final_blocker": "COMPLETE_TRAINED_TOTAL_PARAMETERS"
+    }
+  ],
+  "removed_assets": [],
+  "changed_prior_decisions": [],
+  "expected_asset_count": 303,
+  "expected_active_count": 247,
+  "new_approved_downloads": 0,
+  "model_payload_downloaded": 0,
+  "physical_files_deleted": 0
+}

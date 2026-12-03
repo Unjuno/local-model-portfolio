@@ -1,3 +1,5 @@
+> **R203 / v107 (2026-12-04 JST):** Watermark Anything (MIT-declared SA-1B) conditional research-only; preserve all 302 prior rows incl. AudioSeal. 303 tracked / 247 active / 56 select / 191 conditional; all 247 STOP, 0 approvals, zero physical acquisition/deletion. Publisher checkpoint reference 377,825,938 B, final capacity unknown. See docs/strategy/203-v107-watermark-provenance.md and catalog/CURRENT.json.
+
 ## 現行 v102 / R198（2026-11-28）
 
 288登録・232有効（SELECT 56、CONDITIONAL 185）。独立全パラメータ後学習Tofazzol v2.1 1.544B検索計画生成を研究限定CONDITIONAL追加。既存287行・133取得報告保持。候補原本34ファイル3,099,316,333 B、依存込み・owner増分未確定。全232取得STOP、承認・重みDL・実行・物理削除0。[研究報告](../docs/strategy/198-v102-tofazzol-local-search-plan-specialist.md)。

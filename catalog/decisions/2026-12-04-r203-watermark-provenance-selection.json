@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "round": "R203",
+  "revision_id": "v107-20261204",
+  "previous_revision_id": "v106-20261204",
+  "parent_commit": "13ab5bae78272c6f9ea2fd5af5c0a6194bbc152f",
+  "adopt": [
+    {
+      "repo_id": "facebook/watermark-anything",
+      "decision": "conditional",
+      "research_only": true,
+      "why": "Independently jointly trained image marking/extraction system for authorized-media provenance with spatial localization, not generic generation, OCR or passive classification. Preserve distinct research capability, not restriction avoidance.",
+      "positive": "ICLR 2025 reports localization and distinct 32-bit message recovery in small marked image regions (<=10% each; <1 bit error in reported 256x256 experiment). Paper uses COCO/CC-BY-NC state; selected SA-1B MIT state is separate, publisher claims similar robustness but exact numeric transfer invalid.",
+      "negative": "Independent MIT-state matched localization IoU, false positives/negatives, bit error, owner HW/clock/batch, complete learned tensor census and offline dependency closure unverified. Mark detection cannot establish authenticity or origin by itself. Untrusted pickle checkpoint not loaded.",
+      "comparison": "KEEP Smaug passive image synthetic detection, VeriSpoof audio authenticity, OCR/SAM recognition/segmentation and PII redactor; none supplies cooperative local provenance marking/extraction. HOLD DiffNet passive document manipulation localization and VideoSeal video-specific research pending source/rights and incremental matched evidence. Do not add same-trained-state ONNX export. Official code archived 2026-08-01; weights still listed; no demonstrated withdrawal or regulatory causation. KEEP concurrently selected AudioSeal detector-only: audio rather than image, no overlap in learned input/output."
+    }
+  ],
+  "hold": [
+    {
+      "repo_id": "Mohamed-Dhouib/DiffNet",
+      "decision": "HOLD_UNSELECTED",
+      "sources": [
+        "https://arxiv.org/abs/2606.22285",
+        "https://github.com/Mohamed-Dhouib/DiffNet"
+      ],
+      "reason": "Distinct passive document localization; paper claims improvement, but exact weight source, hash, size, rights and matched evidence unresolved."
+    },
+    {
+      "repo_id": "facebookresearch/videoseal",
+      "decision": "HOLD_UNSELECTED",
+      "sources": [
+        "https://github.com/facebookresearch/videoseal"
+      ],
+      "reason": "Distinct temporal video scope; incremental matched evidence and exact files unresolved."
+    }
+  ],
+  "nonaddition": [
+    {
+      "repo_id": "neptun-org/wam-onnx",
+      "decision": "DO_NOT_ADD_SAME_STATE_EXPORT",
+      "sources": [
+        "https://huggingface.co/neptun-org/wam-onnx"
+      ],
+      "reason": "Publisher describes MIT checkpoint ONNX export, not new learned state."
+    }
+  ],
+  "preserved_existing_rows": 302,
+  "replaced": [],
+  "removed": [],
+  "approved_downloads": 0,
+  "physical_files_deleted": 0,
+  "publisher_checkpoint_reference_bytes": 377825938,
+  "owner_incremental_bytes": null
+}
