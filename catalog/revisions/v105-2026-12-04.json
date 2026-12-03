@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "revision_id": "v105-20261204",
+  "previous_revision_id": "v104-20261204",
+  "decision_date_jst": "2026-12-04",
+  "target_branch": "main",
+  "kind": "FRESH_DEFENSIVE_SPECIALIST_RESEARCH_ADDITION",
+  "previous_asset_count": 299,
+  "previous_active_count": 243,
+  "replacement_operations": [],
+  "additions": [
+    {
+      "position": 300,
+      "asset_kind": "model",
+      "repo_id": "abacusai/Smaug-AI-Image-Detector",
+      "url": "https://huggingface.co/abacusai/Smaug-AI-Image-Detector",
+      "group": "生成画像検出",
+      "risk_tier": "R2",
+      "portfolio_decision": "conditional",
+      "reason_selected": "Independent fine-tuned visual encoder and learned dense head for synthetic-image detection, distinct from generation, generic visual encoding and moderation.",
+      "quality_positive": "Publisher mean AUROC 0.9816 on 26,070 images across three benchmarks, vs 0.9622 OpenFake-SwinV2; not independently reproduced.",
+      "quality_negative": "Generator shift, partial edits, false positives, calibration and leakage unresolved. No matched owner hardware/clock/batch; detector scores do not prove origin.",
+      "risk_and_alternative_assessment": "KEEP generic visual encoders and moderation; HOLD SimLBR with distinct head and exact ViT-L/16 dependency and rights. No model-specific imminent restriction established; independent technical value. Concurrent VeriSpoof-Plus is audio, not image detection or text PII; KEEP VeriSpoof-Plus and CrocoSign.",
+      "evidence_date": "2026-12-04",
+      "evidence_kind": "R201_PUBLIC_HF_CARD_TREE_PARTIAL_METADATA",
+      "evidence_urls": [
+        "https://huggingface.co/abacusai/Smaug-AI-Image-Detector",
+        "https://huggingface.co/abacusai/Smaug-AI-Image-Detector/tree/main"
+      ],
+      "observed_access": "Public card/tree visible; exact gate and owner entitlement unverified",
+      "license_metadata": "Apache-2.0 publisher declaration; derivative/data/act rights unresolved",
+      "license_text_reviewed": false,
+      "dependencies_reviewed": false,
+      "download_approved": false,
+      "selected_file_bytes": null,
+      "fully_pinned_revision_sha": null,
+      "upstream_revision_sha_observed": "c7c95951e04a87b884a4ad479401b1128c3903bd",
+      "upstream_all_files_bytes_observed": null,
+      "upstream_all_files_are_selected": false,
+      "repo_display_size_gb_if_known": 0.91,
+      "publisher_display_repo_bytes_approx": 910000000,
+      "source_manifest_path": "manifests/drafts/r201-2026-12-04-image-detection-pii-partial.candidate.json",
+      "parameter_gate": {
+        "status": "UNVERIFIED_BLOCK_FINAL_LOCK",
+        "total_parameters": null,
+        "publisher_reported_approx_total_parameters": 438800000,
+        "evidence_kind": "Rounded publisher metadata; complete learned tensor/dependency census unresolved",
+        "evidence_urls": [
+          "https://huggingface.co/abacusai/Smaug-AI-Image-Detector"
+        ],
+        "review_date": "2026-12-04"
+      },
+      "forecast_priority": {
+        "rank": 300,
+        "wave": "S3",
+        "category": "SPECIALIST_SYNTHETIC_IMAGE_DETECTION",
+        "scenario_status": "LEGACY_CLASSIFICATION_ONLY_NOT_ACQUISITION_ORDER"
+      },
+      "resource_screen": {
+        "source_all_repo_bytes": null,
+        "publisher_display_repo_bytes_approx": 910000000,
+        "source_bytes_are_not_selected_bytes": true,
+        "owner_hdd_verified": false,
+        "full_runtime_memory_peak_verified": false,
+        "actual_archive_incremental_bytes": null
+      },
+      "research_only_nonexecutable": true,
+      "can_enter_approved_queue": false,
+      "download_ready": false,
+      "model_payload_fetched": false,
+      "personal_access_verified": false,
+      "historical_acquisition_reported_verified": false,
+      "final_blocker": "COMPLETE_TRAINED_TOTAL_PARAMETERS"
+    },
+    {
+      "position": 301,
+      "asset_kind": "model",
+      "repo_id": "Horizon-Labs/pii-redactor-small",
+      "url": "https://huggingface.co/Horizon-Labs/pii-redactor-small",
+      "group": "多言語個人情報検出・匿名化",
+      "risk_tier": "R2",
+      "portfolio_decision": "conditional",
+      "reason_selected": "Independent mmBERT token classifier for local PII detection including advertised Japanese; distinct from generic ModernBERT and moderation.",
+      "quality_positive": "Publisher F1 RedactionBench .351 vs OpenAI Privacy Filter .186; Privacy-Bench .846 vs .865; TAB .700 vs .544; Russian .816 vs .709; four-language average .883 vs .787.",
+      "quality_negative": "RedactionBench recall .23. Japanese matched evidence, independent held-out checks and owner runtime absent. Not a sole anonymization control.",
+      "risk_and_alternative_assessment": "KEEP generic models. HOLD OpenAI Privacy Filter and larger Horizon sibling as distinct states pending matched benefit; no extra ONNX/int8 copies of same checkpoint. No model-specific imminent restriction established; independent technical value. Concurrent VeriSpoof-Plus is audio, not image detection or text PII; KEEP VeriSpoof-Plus and CrocoSign.",
+      "evidence_date": "2026-12-04",
+      "evidence_kind": "R201_PUBLIC_HF_CARD_TREE_PARTIAL_METADATA",
+      "evidence_urls": [
+        "https://huggingface.co/Horizon-Labs/pii-redactor-small",
+        "https://huggingface.co/Horizon-Labs/pii-redactor-small/tree/main"
+      ],
+      "observed_access": "Public card/tree visible; exact gate and owner entitlement unverified",
+      "license_metadata": "Apache-2.0 publisher declaration; derivative/data/act rights unresolved",
+      "license_text_reviewed": false,
+      "dependencies_reviewed": false,
+      "download_approved": false,
+      "selected_file_bytes": null,
+      "fully_pinned_revision_sha": null,
+      "upstream_revision_sha_observed": "d68e6d89698de9bd91c1dadc49d16479024b7213",
+      "upstream_all_files_bytes_observed": null,
+      "upstream_all_files_are_selected": false,
+      "repo_display_size_gb_if_known": 1.43,
+      "publisher_display_repo_bytes_approx": 1430000000,
+      "source_manifest_path": "manifests/drafts/r201-2026-12-04-image-detection-pii-partial.candidate.json",
+      "parameter_gate": {
+        "status": "UNVERIFIED_BLOCK_FINAL_LOCK",
+        "total_parameters": null,
+        "publisher_reported_approx_total_parameters": 140700000,
+        "evidence_kind": "Rounded publisher metadata; complete learned tensor/dependency census unresolved",
+        "evidence_urls": [
+          "https://huggingface.co/Horizon-Labs/pii-redactor-small"
+        ],
+        "review_date": "2026-12-04"
+      },
+      "forecast_priority": {
+        "rank": 301,
+        "wave": "S3",
+        "category": "SPECIALIST_LOCAL_PII_REDACTION",
+        "scenario_status": "LEGACY_CLASSIFICATION_ONLY_NOT_ACQUISITION_ORDER"
+      },
+      "resource_screen": {
+        "source_all_repo_bytes": null,
+        "publisher_display_repo_bytes_approx": 1430000000,
+        "source_bytes_are_not_selected_bytes": true,
+        "owner_hdd_verified": false,
+        "full_runtime_memory_peak_verified": false,
+        "actual_archive_incremental_bytes": null
+      },
+      "research_only_nonexecutable": true,
+      "can_enter_approved_queue": false,
+      "download_ready": false,
+      "model_payload_fetched": false,
+      "personal_access_verified": false,
+      "historical_acquisition_reported_verified": false,
+      "final_blocker": "COMPLETE_TRAINED_TOTAL_PARAMETERS"
+    }
+  ],
+  "removed_assets": [],
+  "changed_prior_decisions": [],
+  "expected_asset_count": 301,
+  "expected_active_count": 245,
+  "new_approved_downloads": 0,
+  "model_payload_downloaded": 0,
+  "physical_files_deleted": 0
+}

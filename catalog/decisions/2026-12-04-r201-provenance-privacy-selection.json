@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "round": "R201",
+  "revision_id": "v105-20261204",
+  "date_jst": "2026-12-04",
+  "base_commit": "8eb3f9baeb2fcbc5e0d46cd2d55884e451b3f80d",
+  "formal_additions": [
+    {
+      "repo_id": "abacusai/Smaug-AI-Image-Detector",
+      "decision": "conditional",
+      "not_authorized": true,
+      "reason": "Independent fine-tuned visual encoder and learned dense head for synthetic-image detection, distinct from generation, generic visual encoding and moderation."
+    },
+    {
+      "repo_id": "Horizon-Labs/pii-redactor-small",
+      "decision": "conditional",
+      "not_authorized": true,
+      "reason": "Independent mmBERT token classifier for local PII detection including advertised Japanese; distinct from generic ModernBERT and moderation."
+    }
+  ],
+  "prior_assets_unchanged": 299,
+  "formal_replacements": [],
+  "formal_removals": [],
+  "research_hold": [
+    {
+      "repo_id": "MVRL/SimLBR",
+      "sources": [
+        "https://arxiv.org/abs/2602.20412",
+        "https://huggingface.co/MVRL/SimLBR",
+        "https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m"
+      ],
+      "decision": "RESEARCH_HOLD",
+      "reason": "Distinct head, exact ViT-L/16 parent not in inventory, rights and dependency closure unresolved."
+    },
+    {
+      "repo_id": "openai/privacy-filter",
+      "sources": [
+        "https://huggingface.co/openai/privacy-filter"
+      ],
+      "decision": "RESEARCH_HOLD",
+      "reason": "Distinct ~1.4B architecture, better Privacy-Bench; Japanese/multilingual recall and incremental benefit unresolved."
+    },
+    {
+      "repo_id": "Horizon-Labs/pii-redactor-base",
+      "decision": "RESEARCH_HOLD",
+      "reason": "Larger independent state with higher TAB and four-language mean; matched benefit not verified."
+    }
+  ],
+  "nonselected_same_state_exports": [
+    "PII ONNX/int8 copies"
+  ],
+  "physical_deleted": 0,
+  "new_approved_downloads": 0,
+  "reservation_cap_change_bytes": 0,
+  "complete_incremental_bytes": null,
+  "reported_ledger": {
+    "path": "catalog/execution/2026-11-19-acquisition-ledger.json",
+    "reported_VERIFIED_models": 181,
+    "reported_files": 3203,
+    "reported_bytes": 2676616027626,
+    "historical_minimum_free_bytes": 202869846016,
+    "this_research_owner_D_rehash": false,
+    "not_legal_or_offline_restore_certification": true,
+    "reported_held_models": 4,
+    "ledger_generated_at": "2026-12-01T04:18:34.881100+00:00"
+  },
+  "report_path": "docs/strategy/201-v105-provenance-privacy-specialists.md"
+}

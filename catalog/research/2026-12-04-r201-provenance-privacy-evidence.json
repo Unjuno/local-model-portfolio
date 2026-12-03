@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "round": "R201",
+  "date_jst": "2026-12-04",
+  "base_commit": "8eb3f9baeb2fcbc5e0d46cd2d55884e451b3f80d",
+  "objective": "Lawful independent research and defensive verification, not harmful capability or evasion.",
+  "regulation": [
+    {
+      "kind": "current_law",
+      "source": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "observation": "EU AI Act GPAI and transparency obligations; not a universal local model-weight ban."
+    },
+    {
+      "kind": "official_guidance",
+      "source": "https://digital-strategy.ec.europa.eu/en/policies/general-purpose-ai-models",
+      "observation": "Open-source exemptions limited; systemic-risk obligations remain."
+    },
+    {
+      "kind": "platform_policy",
+      "source": "https://huggingface.co/docs/hub/models-gated",
+      "observation": "Authors may revoke access; no specific withdrawal forecast."
+    }
+  ],
+  "candidates": [
+    {
+      "repo_id": "abacusai/Smaug-AI-Image-Detector",
+      "technical_value": "Independent fine-tuned visual encoder and learned dense head for synthetic-image detection, distinct from generation, generic visual encoding and moderation.",
+      "positive": "Publisher mean AUROC 0.9816 on 26,070 images across three benchmarks, vs 0.9622 OpenFake-SwinV2; not independently reproduced.",
+      "negative": "Generator shift, partial edits, false positives, calibration and leakage unresolved. No matched owner hardware/clock/batch; detector scores do not prove origin.",
+      "alternatives": "KEEP generic visual encoders and moderation; HOLD SimLBR with distinct head and exact ViT-L/16 dependency and rights. No model-specific imminent restriction established; independent technical value. Concurrent VeriSpoof-Plus is audio, not image detection or text PII; KEEP VeriSpoof-Plus and CrocoSign.",
+      "evidence_urls": [
+        "https://huggingface.co/abacusai/Smaug-AI-Image-Detector",
+        "https://huggingface.co/abacusai/Smaug-AI-Image-Detector/tree/main"
+      ],
+      "imminent_restriction_verified": false,
+      "performance_independently_reproduced": false,
+      "hw_clock_batch_verified": false
+    },
+    {
+      "repo_id": "Horizon-Labs/pii-redactor-small",
+      "technical_value": "Independent mmBERT token classifier for local PII detection including advertised Japanese; distinct from generic ModernBERT and moderation.",
+      "positive": "Publisher F1 RedactionBench .351 vs OpenAI Privacy Filter .186; Privacy-Bench .846 vs .865; TAB .700 vs .544; Russian .816 vs .709; four-language average .883 vs .787.",
+      "negative": "RedactionBench recall .23. Japanese matched evidence, independent held-out checks and owner runtime absent. Not a sole anonymization control.",
+      "alternatives": "KEEP generic models. HOLD OpenAI Privacy Filter and larger Horizon sibling as distinct states pending matched benefit; no extra ONNX/int8 copies of same checkpoint. No model-specific imminent restriction established; independent technical value. Concurrent VeriSpoof-Plus is audio, not image detection or text PII; KEEP VeriSpoof-Plus and CrocoSign.",
+      "evidence_urls": [
+        "https://huggingface.co/Horizon-Labs/pii-redactor-small",
+        "https://huggingface.co/Horizon-Labs/pii-redactor-small/tree/main"
+      ],
+      "imminent_restriction_verified": false,
+      "performance_independently_reproduced": false,
+      "hw_clock_batch_verified": false
+    }
+  ],
+  "held_candidates": [
+    {
+      "repo_id": "MVRL/SimLBR",
+      "sources": [
+        "https://arxiv.org/abs/2602.20412",
+        "https://huggingface.co/MVRL/SimLBR",
+        "https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m"
+      ],
+      "decision": "RESEARCH_HOLD",
+      "reason": "Distinct head, exact ViT-L/16 parent not in inventory, rights and dependency closure unresolved."
+    },
+    {
+      "repo_id": "openai/privacy-filter",
+      "sources": [
+        "https://huggingface.co/openai/privacy-filter"
+      ],
+      "decision": "RESEARCH_HOLD",
+      "reason": "Distinct ~1.4B architecture, better Privacy-Bench; Japanese/multilingual recall and incremental benefit unresolved."
+    },
+    {
+      "repo_id": "Horizon-Labs/pii-redactor-base",
+      "decision": "RESEARCH_HOLD",
+      "reason": "Larger independent state with higher TAB and four-language mean; matched benefit not verified."
+    }
+  ],
+  "validation_plan": {
+    "image": "Held-out generator families, authentic/edited images, false positives, AUROC/calibration; fixed data, preprocessing, HW/backend/clock/batch; scores do not prove origin.",
+    "pii": "Synthetic or consented Japanese/multilingual held-out text, per-type recall/precision/F1 and residual leakage; matched thresholds, data and hardware."
+  },
+  "unresolved": [
+    "Complete immutable file list and tensor census",
+    "Independent benchmark and owner runtime",
+    "Individual licensed acts and training data rights",
+    "Owner capacity/staging/hash union/offline restoration",
+    "Exact source metadata API unavailable"
+  ],
+  "approved_downloads": 0,
+  "concurrent_comparison": {
+    "kept": [
+      "CrocoSign/pjm-models",
+      "AustinXiao/VeriSpoof-Plus"
+    ],
+    "finding": "Sign-language translation and audio authenticity are different modalities/tasks; no replacement or duplication. No original state removed."
+  }
+}

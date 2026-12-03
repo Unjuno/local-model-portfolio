@@ -1,3 +1,7 @@
+## 現行 v105 / R201（2026-12-04）
+
+301登録・245有効（SELECT 56、CONDITIONAL 189）。Smaug AI Image Detector / PII Redactor Smallを研究限定CONDITIONAL追加、並行v103 CrocoSign・v104 VeriSpoofを含む既存299行維持。全245取得STOP、承認・重みDL・実行・物理削除・予約増分0。配布元表示総量約2.34GB、完全依存・owner増分未確定。取得台帳181 VERIFIED/4 HOLDは報告値のみ。[研究報告](docs/strategy/201-v105-provenance-privacy-specialists.md)。正式正本は `catalog/CURRENT.json`。以下は履歴。
+
 ## 現行 v104 / R200（2026-12-04）
 
 299登録・243有効（SELECT 56、CONDITIONAL 187）。VeriSpoof-Plusを研究限定CONDITIONAL追加、並行v103のCrocoSignを含む既存298行保持。取得台帳の最新履歴報告181 VERIFIED・4 HOLD（2,676,616,027,626 B）。全243取得STOP、承認・重みDL・実行・物理削除0。配布元表示6.41GB、完全依存・owner増分未確定。[研究報告](docs/strategy/200-v104-verispoof-audio-authenticity.md)、正式参照は `catalog/CURRENT.json`。以下の旧版記述は履歴。
