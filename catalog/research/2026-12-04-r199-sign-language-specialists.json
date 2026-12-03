@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "round": "R199",
+  "date_jst": "2026-12-04",
+  "parent_commit": "0b0e3003aac803a5b3bfde8c7c136aebf198fb8e",
+  "prior_revision": "v102-20261128",
+  "scope": "Bounded new public research in law/access trends and underrepresented sign-language video NLP, not exhaustive survey; no model payload or untrusted code execution",
+  "sources": [
+    "https://huggingface.co/CrocoSign/pjm-models",
+    "https://huggingface.co/CrocoSign/pjm-models/tree/main",
+    "https://huggingface.co/CrocoSign/pjm-models/commit/03d28129f42192a7534b980bc726b06d5128b4f1",
+    "https://huggingface.co/CrocoSign/pjm-models/tree/main/checkpoints/unisign/pjm_phase3_full_si_openasl",
+    "https://huggingface.co/CrocoSign/pjm-models/raw/main/checkpoints/unisign/pjm_phase3_full_si_openasl/best_checkpoint.pth",
+    "https://huggingface.co/CrocoSign/pjm-models/commit/72269e29d66b9f094e4af94f7e504128fb47bd22",
+    "https://huggingface.co/CrocoSign/pjm-models/tree/main/unisign/unisign-pjm-openasl-si",
+    "https://huggingface.co/CrocoSign/pjm-models/commit/5ad73dcce89e5513559177b880875b8b970c6c46",
+    "https://github.com/crocosign/pjm-models/tree/6ea0a80a5e8459286c4f95f4f4c754d8216f6017",
+    "https://github.com/sign-language-processing/segmentation/tree/a4596048fadf22864e2fdd6a2ef3ca1004835737",
+    "https://doi.org/10.18653/v1/2024.emnlp-main.518",
+    "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands/",
+    "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+    "https://huggingface.co/docs/hub/models-gated"
+  ],
+  "regulatory_and_access_observations": [
+    {
+      "type": "effective_targeted_export_rule",
+      "source": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+      "fact": "BIS remote access IFR effective 2026-11-19, FAQ 2026-12-01; targeted D:5 entities and specified advanced computing, not universal personal local AI ban"
+    },
+    {
+      "type": "platform_policy",
+      "source": "https://huggingface.co/docs/hub/models-gated",
+      "fact": "Gating can be revoked and regional restrictions configured; not a change specific to candidate."
+    },
+    {
+      "type": "product_deployment",
+      "source": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands/",
+      "fact": "2026-08-12 SL2T product release: local pose landmarks, server-side translation; no public weights confirmed in announcement. Not regulatory withdrawal."
+    },
+    {
+      "type": "publisher_withdrawal",
+      "source": "https://github.com/crocosign/pjm-models/tree/6ea0a80a5e8459286c4f95f4f4c754d8216f6017",
+      "fact": "SpaMo/Mod-SpaMo PHOENIX SI withdrawn because training included SI test signers; HF card says ONNX absent, checkpoints remain. Not a legal ban or justification to recover withdrawn models."
+    }
+  ],
+  "candidate": {
+    "repo_id": "CrocoSign/pjm-models",
+    "reason": "Independent PJM sign-language-video-to-English transfer-trained Uni-Sign OpenASL SI learned state. Pose-based graph encoders and mT5, unlike incumbent general VLM/image embedding/text translation/point tracking. Publisher dataset 29,928 pairs from 151 signers, separate unseen-signer evaluation. Preserve ONE original research candidate, not all 158 GB of repository, and not an additional model for ONNX export. No matched substitute identified. No inference/rights/withdrawal probability claim.",
+    "positive": "Publisher single-run SI BLEU-4/BLEURT20 scaled 0–100: OpenASL 6.09/38.16, How2Sign 5.91/37.83, CSL-News 2.41/31.31, scratch 0.85/30.08, SpaMo scratch 0.93/27.97 (approximate SI comparison due earlier filter). PyTorch 6.6-s clip ~11 s CPU Ryzen 9 9900X/~1.6 s RTX 3090, clock/batch/repetitions not given for timings. Publisher reports fp32 batch-1 ONNX/PyTorch parity on 160 clips across models, not independently replicated or specific to all data.",
+    "negative": "Low absolute BLEU, translated references (DeepL), mostly one seed per setting, paper in preparation; ONNX and original checkpoint identity/parity for exact pinned versions unverified. Publisher withdrew SpaMo/Mod-SpaMo PHOENIX SI ONNX due to signer contamination; do not select these or recover withdrawn exports. No Japanese sign-language coverage proven. Total learned parameter census, dependencies, per-act rights, ABI, user peak memory/latency, storage and offline restoration unresolved.",
+    "source_manifest": "manifests/drafts/r199-2026-12-04-crocosign-unisign-original-partial.candidate.json"
+  },
+  "segmentation": {
+    "source": "https://github.com/sign-language-processing/segmentation/tree/a4596048fadf22864e2fdd6a2ef3ca1004835737",
+    "release": "v2026.4.27",
+    "core_bytes": 11485662,
+    "git_blob_oid": "d9e8feb2d7c5e8aa755fecbb0af6b44998036725",
+    "publisher_parameters_approx": 5500000,
+    "publisher_test_E169": {
+      "fps": 50,
+      "sign_iou": 0.652,
+      "phrase_iou": 0.925,
+      "harmonic_mean": 0.764
+    },
+    "caveat": "Old README reports E169 best.ckpt; current packaged safetensors equivalence not verified. DGS training, MIT repo code, per-act weight/data rights and pose dependency unresolved. GitHub only source not current approved discovery schema.",
+    "decision": "research hold"
+  },
+  "signclip": {
+    "paper": "https://doi.org/10.18653/v1/2024.emnlp-main.518",
+    "training_video_text_pairs_approx": 500000,
+    "sign_languages_up_to": 44,
+    "decision": "research hold",
+    "caveat": "Exact approved-schema public model ID not confirmed."
+  },
+  "decisions": [
+    {
+      "repo_id": "CrocoSign/pjm-models",
+      "decision": "ADD_CONDITIONAL",
+      "reason": "Independent PJM sign-language-video-to-English transfer-trained Uni-Sign OpenASL SI learned state. Pose-based graph encoders and mT5, unlike incumbent general VLM/image embedding/text translation/point tracking. Publisher dataset 29,928 pairs from 151 signers, separate unseen-signer evaluation. Preserve ONE original research candidate, not all 158 GB of repository, and not an additional model for ONNX export. No matched substitute identified. No inference/rights/withdrawal probability claim."
+    },
+    {
+      "repo_id": "Qwen/Qwen3-VL-2B-Instruct",
+      "decision": "KEEP",
+      "reason": "General visual instruction model; no matched continuous PJM-to-text evidence."
+    },
+    {
+      "repo_id": "google/siglip2-base-patch16-224",
+      "decision": "KEEP",
+      "reason": "General image-text embedding, not translation of signed sequences."
+    },
+    {
+      "repo_id": "facebook/vjepa2-vitg-fpc64-384",
+      "decision": "KEEP",
+      "reason": "Video representation/forecasting, not sign-language translation."
+    },
+    {
+      "repo_id": "pfnet/plamo-3-translate-0.8b",
+      "decision": "KEEP",
+      "reason": "Text-to-text translation, distinct input."
+    },
+    {
+      "repo_id": "allenai/RoboTracker",
+      "decision": "KEEP",
+      "reason": "Point tracking, complementary rather than language decoding."
+    },
+    {
+      "repo_id": "sign-language-processing/segmentation",
+      "decision": "RESEARCH_HOLD_NOT_CATALOG",
+      "reason": "Distinct ~5.5M pose temporal sign/sentence segmentation; GitHub-only verified source conflicts with current discovery schema requiring HF/Civitai ID. Do not alter policy. Exact checkpoint parity/learned preprocessing/rights unclosed."
+    },
+    {
+      "repo_id": "SignCLIP",
+      "decision": "RESEARCH_HOLD_NOT_CATALOG",
+      "reason": "Distinct multilingual contrastive sign retrieval/isolated recognition; verified paper but approved-schema exact model ID/file set not resolved."
+    },
+    {
+      "repo_id": "CrocoSign/pjm-models",
+      "variant": "other transfer variants, ONNX representation, ensemble",
+      "decision": "RESEARCH_HOLD_OR_SAME_STATE_RUNTIME_OPTION",
+      "reason": "No blanket repo capture; weaker/matched uncertainty or additional learned states deferred; ONNX of same checkpoint is runtime representation, not a separate archival model; parity not verified."
+    },
+    {
+      "repo_id": "CrocoSign/pjm-models",
+      "variant": "SpaMo/Mod-SpaMo PHOENIX SI",
+      "decision": "DO_NOT_SELECT",
+      "reason": "Publisher withdrew ONNX exports for signer leakage. Remaining checkpoint references do not justify acquisition."
+    }
+  ],
+  "ledger": {
+    "path": "catalog/execution/2026-11-19-acquisition-ledger.json",
+    "generated_at": "2026-12-01T04:18:34.881100+00:00",
+    "summary": {
+      "models_total": 185,
+      "models_verified": 181,
+      "models_partial": 0,
+      "models_failed": 0,
+      "models_held": 4,
+      "files_verified_total": 3203,
+      "bytes_verified_total": 2676616027626,
+      "minimum_free_bytes_observed": 202869846016,
+      "minimum_free_floor_bytes": 200000000000,
+      "free_floor_maintained": true
+    },
+    "verified_repo_ids_matching_v102": 160,
+    "unmatched_verified_repo_ids": [
+      "elyza/ELYZA-tasks-100",
+      "CohereLabs/aya_dataset",
+      "OpenIntelligenceNet/Aion-1.0-Instruct-2.3B-Abliterated",
+      "MC7ever/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16-heretic",
+      "openbmb/MiniCPM5-2B-Base",
+      "Aleph-Alpha/Kolibri-1.1",
+      "lerobot/aloha_sim_insertion_human",
+      "llm-jp/magpie-sft-v1.0",
+      "EPFLiGHT/fully-open-meditron",
+      "HuggingFaceH4/ultrafeedback_binarized",
+      "allenai/pixmo-cap",
+      "allenai/tulu-3-sft-mixture",
+      "nvidia/Nemotron-Cascade-2-RL-data",
+      "laion/emotional-roleplay-finetuning-dataset",
+      "nvidia/OpenCodeInstruct",
+      "nvidia/OpenMathInstruct-2",
+      "apple/DepthPro2-focal",
+      "apple/DepthPro2-S",
+      "datalab-to/indra-ocr",
+      "google/timesfm-3.0-pytorch",
+      "tencent/WePocketModel1.0-2B"
+    ],
+    "match_is_repo_id_only": true,
+    "owner_rehashed": false
+  },
+  "known_limitations": [
+    "immutable revision-specific pointer recheck and complete file scope",
+    "exact learned total incl. RTMPose/MediaPipe/detector dependencies",
+    "original checkpoint safe-format/serialization review; do not deserialize untrusted .pth",
+    "mT5 base lineage/config/tokenizer and learned preprocessing assets",
+    "pinned signsdk/training code plus ONNX Runtime/PyTorch ABI and wheelhouse; no online first-use fetch",
+    "CC BY-NC-SA 4.0, corpus, inherited checkpoint and individual intended-act rights/consent",
+    "matched independent unseen-signer test and complete owner RAM/latency",
+    "owner HDD live free space, SHA union, staging and explicit separate manifest authorization"
+  ]
+}

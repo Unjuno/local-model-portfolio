@@ -1,3 +1,7 @@
+## 現行 v103 / R199（2026-12-04）
+
+298登録・242有効（SELECT 56、CONDITIONAL 186）。CrocoSign Uni-Sign OpenASL SI 手話翻訳原本1構成を研究限定CONDITIONAL追加。既存297行を変更せず、全242取得STOP。原本チェックポイント配布元参照1,175,634,096 B、依存込み・owner増分未確定。12月1日付取得台帳の181 VERIFIED / 4 HELDは報告値（実機再検証なし）。承認・重みDL・実行・物理削除0。[研究報告](docs/strategy/199-v103-sign-language-specialists.md)。正式正本は `catalog/CURRENT.json`。以下は履歴。
+
 ## 現行 v102 / R198（2026-11-28）
 
 288登録・232有効（SELECT 56、CONDITIONAL 185）。独立全パラメータ後学習Tofazzol v2.1 1.544B検索計画生成を研究限定CONDITIONAL追加。既存287行・133取得報告保持。候補原本34ファイル3,099,316,333 B、依存込み・owner増分未確定。全232取得STOP、承認・重みDL・実行・物理削除0。[研究報告](docs/strategy/198-v102-tofazzol-local-search-plan-specialist.md)。

@@ -1,0 +1,27 @@
+# R199 / v103 — sign-language research preservation (2026-12-04 JST)
+
+## Selection
+
+Independent PJM sign-language-video-to-English transfer-trained Uni-Sign OpenASL SI learned state. Pose-based graph encoders and mT5, unlike incumbent general VLM/image embedding/text translation/point tracking. Publisher dataset 29,928 pairs from 151 signers, separate unseen-signer evaluation. Preserve ONE original research candidate, not all 158 GB of repository, and not an additional model for ONNX export. No matched substitute identified. No inference/rights/withdrawal probability claim.
+
+Positive: Publisher single-run SI BLEU-4/BLEURT20 scaled 0–100: OpenASL 6.09/38.16, How2Sign 5.91/37.83, CSL-News 2.41/31.31, scratch 0.85/30.08, SpaMo scratch 0.93/27.97 (approximate SI comparison due earlier filter). PyTorch 6.6-s clip ~11 s CPU Ryzen 9 9900X/~1.6 s RTX 3090, clock/batch/repetitions not given for timings. Publisher reports fp32 batch-1 ONNX/PyTorch parity on 160 clips across models, not independently replicated or specific to all data.
+
+Negative: Low absolute BLEU, translated references (DeepL), mostly one seed per setting, paper in preparation; ONNX and original checkpoint identity/parity for exact pinned versions unverified. Publisher withdrew SpaMo/Mod-SpaMo PHOENIX SI ONNX due to signer contamination; do not select these or recover withdrawn exports. No Japanese sign-language coverage proven. Total learned parameter census, dependencies, per-act rights, ABI, user peak memory/latency, storage and offline restoration unresolved.
+
+- Original candidate: checkpoints/unisign/pjm_phase3_full_si_openasl/best_checkpoint.pth, 1175634096 B, publisher LFS SHA256 e1b4278ca5a947f6031df58feb922ff70b6cf7f77c5815b171962dccbaa42420. Main pointer observed, file-change commit 72269e29d66b9f094e4af94f7e504128fb47bd22, repo head 03d28129f42192a7534b980bc726b06d5128b4f1. Revision-specific raw URL inaccessible; no fixed lock claimed. Alternate ONNX export 2351697153 B (five files, four pointer hashes, one size only) is not selected as separate learned asset. Full repo display 158 GB rounded; do not bulk download. SDK first use downloads; local dependencies require pinned offline restoration. Publisher SDK estimates ~3.5 GB for its MS example including dependencies, not the selected SI original or complete offline budget.
+- Source: https://huggingface.co/CrocoSign/pjm-models; https://github.com/crocosign/pjm-models/tree/6ea0a80a5e8459286c4f95f4f4c754d8216f6017.
+- Segmentation: https://github.com/sign-language-processing/segmentation/tree/a4596048fadf22864e2fdd6a2ef3ca1004835737; approximate 5.5M params, 11,485,662 B safetensors; E169 publisher test at 50fps sign IoU .652/phrase .925/HM .764; current safe-format parity not confirmed. GitHub-only HOLD under present source identity schema; no policy override.
+- SignCLIP: https://doi.org/10.18653/v1/2024.emnlp-main.518; 500k pairs/up to 44 sign languages; HOLD pending exact approved-schema source.
+- Keep 297 existing rows, especially Qwen VLM, SigLIP2, V-JEPA2, PLaMo translator and RoboTracker: no matched replacement evidence. No forced exclusions.
+
+## Access evidence, separate from capability
+
+BIS FAQ https://www.bis.gov/media/documents/faq-12.1.2026.pdf documents Nov 19 effective targeted remote access rule; not universal local-AI restriction. https://huggingface.co/docs/hub/models-gated documents access revocation. DeepMind Aug 12 SL2T https://deepmind.google/blog/putting-sign-language-ai-into-users-hands/ uses local landmark extraction and server translation; weights not confirmed public in announcement. CrocoSign SDK README https://github.com/crocosign/pjm-models/tree/6ea0a80a5e8459286c4f95f4f4c754d8216f6017 states PHOENIX SI SpaMo and Mod-SpaMo exports withdrawn for test-signer contamination; HF card still lists checkpoints. Do not recover withdrawn exports. No candidate-specific legal restriction or future probability measured.
+
+## Storage and acquisition
+
+Ledger catalog/execution/2026-11-19-acquisition-ledger.json generated 2026-12-01T04:18:34.881100+00:00: 181 VERIFIED / 4 HELD, 3,203 files, 2,676,616,027,626 B, historical minimum free 202,869,846,016 B (2,869,846,016 B above floor). 133 summary was stale; update current summary only, retain snapshot, ledger unchanged. 160 verified repo-ID matches and 21 unmatched; not exact version or local SHA proof. No current HDD measure, no final capacity total. New source reference 1175634096 B, full dependency-inclusive and owner incremental bytes null. Reservation delta 0; actual acquisition/deletion/authorization 0. 4 TB cap and 200 GB floor preserved. All 242 active STOP. No model code executed.
+
+## Verification
+
+Pre-commit JavaScript static checks executed: 16 assertions passed (all 297 prior rows unchanged; 298 unique catalog IDs; 242 active / 186 conditional / 56 select; actual decision counts; actual tier counts; all active IDs equal queue/prep/readiness; all conditional IDs equal access; all active STOP and no approvals; unknown parameter counts 49/35; new unknown candidate fails closed; readiness gate summary matches; current pointers and all revision status ledgers agree; source pointer and no selected bytes fabricated; budget and policy preserved; historical v19 identities preserved; ledger reported counts and owner caveat). Added regression test; full Python suite not run in this session; historical tests with fixed live-ledger count 133 can fail on already-updated ledger. Independent runtime and owner disk unverified. No statement of CI pass.

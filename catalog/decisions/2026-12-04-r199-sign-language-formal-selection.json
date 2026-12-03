@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "round": "R199",
+  "date_jst": "2026-12-04",
+  "previous_revision": "v102-20261128",
+  "new_revision": "v103-20261204",
+  "parent_commit": "0b0e3003aac803a5b3bfde8c7c136aebf198fb8e",
+  "decisions": [
+    {
+      "repo_id": "CrocoSign/pjm-models",
+      "decision": "ADD_CONDITIONAL",
+      "reason": "Independent PJM sign-language-video-to-English transfer-trained Uni-Sign OpenASL SI learned state. Pose-based graph encoders and mT5, unlike incumbent general VLM/image embedding/text translation/point tracking. Publisher dataset 29,928 pairs from 151 signers, separate unseen-signer evaluation. Preserve ONE original research candidate, not all 158 GB of repository, and not an additional model for ONNX export. No matched substitute identified. No inference/rights/withdrawal probability claim."
+    },
+    {
+      "repo_id": "Qwen/Qwen3-VL-2B-Instruct",
+      "decision": "KEEP",
+      "reason": "General visual instruction model; no matched continuous PJM-to-text evidence."
+    },
+    {
+      "repo_id": "google/siglip2-base-patch16-224",
+      "decision": "KEEP",
+      "reason": "General image-text embedding, not translation of signed sequences."
+    },
+    {
+      "repo_id": "facebook/vjepa2-vitg-fpc64-384",
+      "decision": "KEEP",
+      "reason": "Video representation/forecasting, not sign-language translation."
+    },
+    {
+      "repo_id": "pfnet/plamo-3-translate-0.8b",
+      "decision": "KEEP",
+      "reason": "Text-to-text translation, distinct input."
+    },
+    {
+      "repo_id": "allenai/RoboTracker",
+      "decision": "KEEP",
+      "reason": "Point tracking, complementary rather than language decoding."
+    },
+    {
+      "repo_id": "sign-language-processing/segmentation",
+      "decision": "RESEARCH_HOLD_NOT_CATALOG",
+      "reason": "Distinct ~5.5M pose temporal sign/sentence segmentation; GitHub-only verified source conflicts with current discovery schema requiring HF/Civitai ID. Do not alter policy. Exact checkpoint parity/learned preprocessing/rights unclosed."
+    },
+    {
+      "repo_id": "SignCLIP",
+      "decision": "RESEARCH_HOLD_NOT_CATALOG",
+      "reason": "Distinct multilingual contrastive sign retrieval/isolated recognition; verified paper but approved-schema exact model ID/file set not resolved."
+    },
+    {
+      "repo_id": "CrocoSign/pjm-models",
+      "variant": "other transfer variants, ONNX representation, ensemble",
+      "decision": "RESEARCH_HOLD_OR_SAME_STATE_RUNTIME_OPTION",
+      "reason": "No blanket repo capture; weaker/matched uncertainty or additional learned states deferred; ONNX of same checkpoint is runtime representation, not a separate archival model; parity not verified."
+    },
+    {
+      "repo_id": "CrocoSign/pjm-models",
+      "variant": "SpaMo/Mod-SpaMo PHOENIX SI",
+      "decision": "DO_NOT_SELECT",
+      "reason": "Publisher withdrew ONNX exports for signer leakage. Remaining checkpoint references do not justify acquisition."
+    }
+  ],
+  "formal_additions": [
+    "CrocoSign/pjm-models"
+  ],
+  "formal_replacements": [],
+  "formal_exclusions": [],
+  "formal_prior_rows_unchanged": 297,
+  "source_scope": "manifests/drafts/r199-2026-12-04-crocosign-unisign-original-partial.candidate.json",
+  "source_candidate_delta_bytes": 1175634096,
+  "owner_incremental_bytes": null,
+  "download_approved": 0,
+  "physical_files_deleted": 0
+}
