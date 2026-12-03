@@ -1,4 +1,8 @@
-## 現行 v103 / R199（2026-12-04）
+## 現行 v104 / R200（2026-12-04）
+
+299登録・243有効（SELECT 56、CONDITIONAL 187）。VeriSpoof-Plusを研究限定CONDITIONAL追加、並行v103のCrocoSignを含む既存298行保持。取得台帳の最新履歴報告181 VERIFIED・4 HOLD（2,676,616,027,626 B）。全243取得STOP、承認・重みDL・実行・物理削除0。配布元表示6.41GB、完全依存・owner増分未確定。[研究報告](docs/strategy/200-v104-verispoof-audio-authenticity.md)、正式参照は `catalog/CURRENT.json`。以下の旧版記述は履歴。
+
+## 旧版 v103 / R199（2026-12-04）
 
 298登録・242有効（SELECT 56、CONDITIONAL 186）。CrocoSign Uni-Sign OpenASL SI 手話翻訳原本1構成を研究限定CONDITIONAL追加。既存297行を変更せず、全242取得STOP。原本チェックポイント配布元参照1,175,634,096 B、依存込み・owner増分未確定。12月1日付取得台帳の181 VERIFIED / 4 HELDは報告値（実機再検証なし）。承認・重みDL・実行・物理削除0。[研究報告](docs/strategy/199-v103-sign-language-specialists.md)。正式正本は `catalog/CURRENT.json`。以下は履歴。
 

@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "round": "R200",
+  "date_jst": "2026-12-04",
+  "baseline_commit": "ab418c1af944ec53da2aebcc70de0c2a971aea5f",
+  "source_revision": "v104-20261204",
+  "research_scope": "Defensive authenticity verification and local reproducibility",
+  "regulation": [
+    {
+      "source": "https://ai-act-service-desk.ec.europa.eu/en/faq",
+      "observation": "GPAI provider obligations 2025-08-02; enforcement 2026-08-02. Synthetic-content transparency transition and specific prohibitions effective 2026-12-02 under revised rules; not universal open-weight bans.",
+      "type": "official legal guidance"
+    },
+    {
+      "source": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/",
+      "observation": "Council adoption of AI Omnibus; revised timetable.",
+      "type": "official institutional release"
+    },
+    {
+      "source": "https://huggingface.co/docs/hub/en/models-gated",
+      "observation": "Publisher can control and revoke gated access; mechanism, not new individual takedown.",
+      "type": "current platform policy"
+    }
+  ],
+  "candidates": [
+    {
+      "repo_id": "AustinXiao/VeriSpoof-Plus",
+      "decision": "CONDITIONAL_RESEARCH_ONLY",
+      "reason": "Independent learned audio authenticity and multi-task forensic analysis outcome, not equivalent to existing ASR, speaker recognition, diarization, source separation or TTS. Author reports approx. 2.85B full model / 29.7M updated parameters. Non-commercial legitimate research on consented or synthetic audio; no evasion, identification or high-stakes automated judgment. Exact full trained dependency census unknown; research-only.",
+      "positive": "Publisher-reported speech deepfake EER (%) on Speech-DF-Arena: Plus 2.14, Base 4.43, DF Arena 1B 9.52; SpoofRadar v1.0: Plus 4.04, Base 4.23, DF Arena 500M V1 9.96. Multi-task audio authenticity, temporal localization, source attribution, recording condition and explanation. Not independently replicated or owner-runtime measurements.",
+      "negative": "Not uniformly superior to Base across conditions; open-set and shifted-domain errors and calibration remain; language and recording conditions affect generalization. Explanations and source labels are not forensic proof. No claim of owner speed or deployable runtime.",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.04634",
+        "https://huggingface.co/AustinXiao/VeriSpoof-Plus",
+        "https://huggingface.co/AustinXiao/VeriSpoof-Plus/tree/ef5b12112da17e0949b5e19fe0f9f198c9570fd9",
+        "https://github.com/swagshaw/verispoof",
+        "https://huggingface.co/AustinXiao/VeriSpoof-Plus/blob/ef5b12112da17e0949b5e19fe0f9f198c9570fd9/audio_encoder.safetensors",
+        "https://huggingface.co/AustinXiao/VeriSpoof-Plus/blob/ef5b12112da17e0949b5e19fe0f9f198c9570fd9/audio_tokenizer.safetensors",
+        "https://huggingface.co/AustinXiao/VeriSpoof-Plus/blob/ef5b12112da17e0949b5e19fe0f9f198c9570fd9/NOTICE"
+      ],
+      "publisher_display_repo_gb": 6.41,
+      "exact_total": null,
+      "exact_selected_bytes": null,
+      "license": "CC BY-NC 4.0; specific acts and parent/NOTICE closure unresolved"
+    },
+    {
+      "repo_id": "AustinXiao/VeriSpoof-Base",
+      "decision": "HOLD_RESEARCH_ONLY_NOT_ADDED",
+      "reason": "Separate training state, useful controlled comparator; overlap with Plus; independent incremental evidence and source/license/cost closure lacking.",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.04634",
+        "https://huggingface.co/AustinXiao/VeriSpoof-Base"
+      ]
+    },
+    {
+      "name": "VeriSpoof-Plus-MLX-8bit",
+      "decision": "NO_INDEPENDENT_ADDITION",
+      "reason": "Quantized representation of same model; runtime alternative only, parity and rights unverified.",
+      "evidence_urls": [
+        "https://huggingface.co/AustinXiao/VeriSpoof-Plus"
+      ]
+    },
+    {
+      "name": "MAFDNet",
+      "decision": "HOLD_RESEARCH_ONLY_NOT_ADDED",
+      "reason": "Approx 1.04M image authenticity detector; trained checkpoint availability and complete reproducible source not established.",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.30236",
+        "https://github.com/Dingding250/AIGI-26"
+      ]
+    },
+    {
+      "name": "CamTrace-6M",
+      "decision": "HOLD_RESEARCH_ONLY_NOT_ADDED",
+      "reason": "Image provenance detection distinct from audio; CLIP-inclusive graph approx 310M, not just 6M head. Weight terms, external CLIP and matched validation unresolved.",
+      "evidence_urls": [
+        "https://github.com/mathenaangeles/AIGC-Detector"
+      ]
+    }
+  ],
+  "existing_comparators": [
+    {
+      "repo_id": "openai/whisper-large-v3-turbo",
+      "prior_decision": "select",
+      "decision": "KEEP",
+      "reason": "Different learned function or parent; no matched equivalence or immutable local component reuse proven."
+    },
+    {
+      "repo_id": "Qwen/Qwen3-ASR-1.7B",
+      "prior_decision": "select",
+      "decision": "KEEP",
+      "reason": "Different learned function or parent; no matched equivalence or immutable local component reuse proven."
+    },
+    {
+      "repo_id": "nvidia/Nemotron-3-Diarization",
+      "prior_decision": "conditional",
+      "decision": "KEEP",
+      "reason": "Different learned function or parent; no matched equivalence or immutable local component reuse proven."
+    },
+    {
+      "repo_id": "speechbrain/spkrec-ecapa-voxceleb",
+      "prior_decision": "conditional",
+      "decision": "KEEP",
+      "reason": "Different learned function or parent; no matched equivalence or immutable local component reuse proven."
+    },
+    {
+      "repo_id": "openbmb/MiniCPM5-2B",
+      "prior_decision": "conditional",
+      "decision": "KEEP",
+      "reason": "Different learned function or parent; no matched equivalence or immutable local component reuse proven."
+    },
+    {
+      "repo_id": "inworld/voice-isolator",
+      "prior_decision": "conditional",
+      "decision": "KEEP",
+      "reason": "Different learned function or parent; no matched equivalence or immutable local component reuse proven."
+    }
+  ],
+  "not_claimed": [
+    "new individual takedown",
+    "independent benchmark replication",
+    "download/execution rights",
+    "complete source scope",
+    "current physical free space"
+  ],
+  "independent_eval_plan": {
+    "scope": "Consent-cleared genuine and synthetic audio; held-out speakers, codecs, languages, recording conditions and generators; Base vs Plus on same protocol",
+    "metrics": [
+      "EER",
+      "FPR at predetermined TPR",
+      "calibration",
+      "temporal localization F1",
+      "speaker-cluster bootstrap confidence intervals",
+      "same-hardware peak RAM and latency"
+    ],
+    "decision": "Human review and inconclusive outcome; no standalone truth guarantee; promote only with independent incremental value and all gates satisfied."
+  },
+  "source_manifest": "manifests/drafts/r200-2026-12-04-verispoof-partial-source.candidate.json",
+  "concurrent_research_preserved": "CrocoSign/pjm-models v103; exact prior row retained"
+}
