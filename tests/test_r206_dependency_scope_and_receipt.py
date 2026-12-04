@@ -1,6 +1,7 @@
 """R206 publisher-metadata regression. No network or model loading."""
 import json
 import unittest
+from collections import Counter
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 def read(p): return json.loads((ROOT/p).read_text(encoding="utf-8"))
@@ -38,7 +39,10 @@ class R206(unittest.TestCase):
             self.assertRegex(x.get("text_sha256") or x.get("publisher_lfs_sha256"),r"^[0-9a-f]{64}$")
     def test_stop_and_join(self):
         old=read("catalog/readiness/v108-2026-12-04-r205-all247-gates.json")["records"]
-        new=read("catalog/readiness/v108-2026-12-05-r206-all247-gates.json")["records"]
+        ledger=read("catalog/readiness/v108-2026-12-05-r206-all247-gates.json")
+        new=ledger["records"]
+        self.assertEqual(ledger["summary"]["first_blocker_counts"],dict(Counter(x["first_blocker"] for x in new)))
+        self.assertEqual(ledger["summary"]["blocking_gate_counts"],dict(Counter(g for x in new for g in x["blocking_gates"])))
         p=read("catalog/preparation/2026-12-05-insurance-bundles-v108-r206.json")["items"]
         q=read("queues/proposed-v108-2026-12-05-r206.json")["candidates"]
         self.assertEqual(len(new),247)
