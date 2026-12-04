@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "round": "R208",
+  "date_jst": "2026-12-05",
+  "base_main_sha": "ea6f4189e3f83d5b2f4ffb3c85005965fa8215ff",
+  "selection_revision": "v108-20261204",
+  "selection_changed": false,
+  "decisions": [
+    {
+      "repo_id": "iapp/OpenThai2.2-OCR-Text-20261127",
+      "decision": "KEEP_CONDITIONAL",
+      "scope": "L2 source expanded; checksum contradiction explained with historical immutable text, Python wheel metadata closure is partial L3",
+      "manifest": "manifests/drafts/r208-2026-12-05-openthai-source-runtime-delta.candidate.json"
+    },
+    {
+      "repo_id": "iapp/OpenThai2.3-OCR-Text-20261203",
+      "decision": "SAME_LEARNED_STATE_RUNTIME_DELTA_REFERENCE_ONLY",
+      "revision": "239aca2698a79229eb5bd76d5f8e9e4c245055e5",
+      "repo_identity_note": "v2.3 branch of existing OpenThai2.2 repository pinned; new card name not independent weight source",
+      "bytes": 123239,
+      "avoided_duplicate_reference_bytes": 15349041,
+      "reason": "All six LFS objects unchanged; four code/config/document changes. Retain incumbent and evaluate delta separately, no second learned asset."
+    },
+    {
+      "repo_id": "Kellenok/PP-OCRv6_manga",
+      "decision": "HOLD_UNSELECTED",
+      "revision": "d65838996a00ef6b1c73ca3a700d7a8c5fbbef8a",
+      "fp32_core_bytes": 23151660,
+      "fp16_core_bytes": 11677792,
+      "weight_sha256": [
+        "97c434ae8deaad83513fb132b605d5085a3af8ffac2cb15e2aa096815c206172",
+        "5288bd221a9a047c6b7d1ff56bb98de8c875fb613df98ebe8754946448bda540"
+      ],
+      "publisher_metrics": {
+        "test_pages": 459,
+        "end_to_end_cer_v03_percent": 7.57,
+        "end_to_end_cer_v02_percent": 8.27,
+        "recognition_jmangabench_cer_percent": 1.65,
+        "comparison_ar_exp_cer_percent": 0.82
+      },
+      "reason": "Japanese/Chinese manga distinct from Thai printed text, independent specialized fine-tune worth research; no matched portfolio OCR comparison, exact trained census, dataset act rights or complete runtime closure; no independent measured performance. Mirror neavo states identical lineage, not new trained state.",
+      "sources": [
+        "https://huggingface.co/Kellenok/PP-OCRv6_manga/tree/d65838996a00ef6b1c73ca3a700d7a8c5fbbef8a",
+        "https://huggingface.co/neavo/PP-OCRv6-Manga"
+      ]
+    }
+  ],
+  "regulatory_review": {
+    "date": "2026-12-01",
+    "kind": "OFFICIAL_AGENCY_FAQ_EXPLAINS_EXISTING_INTERIM_FINAL_RULE",
+    "source": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+    "summary": "December 1 FAQ clarifies 90-day authorization period for specified pre-existing covered remote-computing activities; not general local-model download/possession ban. No newly observed candidate-specific prohibition. PDF search index excerpts available; opening and screenshot failed, not full legal review."
+  },
+  "model_payload_transfer_bytes": 0,
+  "physical_deletion_bytes": 0,
+  "approval_added": 0,
+  "reservation_cap_change_bytes": 0
+}

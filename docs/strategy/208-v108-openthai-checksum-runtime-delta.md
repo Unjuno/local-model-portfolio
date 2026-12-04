@@ -1,0 +1,15 @@
+# R208 — OpenThai OCR checksum, runtime delta and reference wheel closure (2026-12-05 JST)
+
+v108 remains 303 tracked / 247 active, all STOP; no selected model change or new approval. Existing 181 VERIFIED reports retained. Owner D drive unavailable; connected Linux is not owner archive.
+
+R177's README checksum discrepancy is historically explained: main fixed 81237a7e44cee9588ca31bea0f0abdf0653adcb1 and old tag requested 7205dd766e09836e55db4e8de0e975d5e3d7f80b (API returned 5ba5795cb210029af4d4bec3497c62e5c2442d97, independently fetched same 18 rows) differ only README. All 17 other files identical. Main checksum names exactly old README SHA256 c502290bc94a1cf653e432446ea131b5c5556eb7f65209ab1796bf8ab0633baf; main README ff69afe6fbb58e7a4f03b05cdb6e69ddc241957a8a9dfef676c24e58bac64e2c. Preserve publisher checksum, never rewrite history. Receipt revision/bytes/all six LFS SHA match; count 17 vs publisher 18, empty runtime/__init__.py possible explanation not verified. Keep count and physical rehash gates. All 12 text blobs independently checked; six payload hashes from metadata only.
+
+New Dec 4 v2.3 branch 239aca2698a79229eb5bd76d5f8e9e4c245055e5 changes four text/code files 123239 B; six payloads unchanged, no second learned asset. Full v2.3 repo 15472280 B; delta reuse avoids 15349041 B duplicate reference, not physical savings. Base retained, no runtime update executed. PP-OCRv6 manga new comparison HOLD: published Japanese/Chinese task gain, no matched portfolio or full rights/ABI/count; mirror no distinct state.
+
+Windows x64 CPython 3.11.9 ONNX CPU reference (image input, no dewarp/OpenVINO/PIL/PDF), 13 exact wheel refs 79619221 B. PEP 658 wheel-specific metadata and PyPI hashes read, no payload. Five byte-identical TinyCast refs 21540808 B; remaining candidate wheel refs 58078413 B before owner reuse. No native runtime/installer lock, installation or ABI test; no matched benchmark. Separate envs, shared wheel blobs only. CPU route not OpenVINO AMX performance replication. 4TB/200GB/512GB/150B policy unchanged, complete dependency-inclusive bytes and actual owner increment null; no reservation, weight transfer, deletion or model execution.
+
+BIS Dec 1 FAQ explains Nov 19 remote access rule and narrow 90-day authorization period, no general local-weight prohibition. PDF indexed excerpts obtained; PDF open/screenshot failed, no full legal review. No new candidate-specific access prohibition. 
+
+Static JS checks 101 passed; committed regression uses packaging PEP 508/440/tag evaluation on already installed test environment; run against pinned snapshot after commit. No model execution.
+
+[Manifest](../../manifests/drafts/r208-2026-12-05-openthai-source-runtime-delta.candidate.json) / [Wheel reference](../../manifests/drafts/r208-2026-12-05-openthai-win-cp311-wheel-references.txt) / [Revision evidence](../../catalog/research/2026-12-05-r208-openthai-revision-evidence.json) / [Wheel metadata](../../catalog/research/2026-12-05-r208-openthai-wheel-metadata.json) / [Decision](../../catalog/decisions/2026-12-05-r208-openthai-delta-and-manga-hold.json) / [Regression](../../tests/test_r208_openthai_runtime_delta.py)
