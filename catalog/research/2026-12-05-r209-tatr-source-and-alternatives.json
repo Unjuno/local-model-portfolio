@@ -1,0 +1,117 @@
+{
+  "date_jst": "2026-12-05",
+  "base_main_sha": "748943dcfb5126aaf505749f1171583c3a221ca2",
+  "repo_id": "microsoft/table-transformer-structure-recognition-v1.1-all",
+  "primary_sources": [
+    "https://huggingface.co/api/models/microsoft/table-transformer-structure-recognition-v1.1-all/revision/7587a7ef111d9dcbf8ac695f1376ab7014340a0c?blobs=true",
+    "https://arxiv.org/abs/2303.00716",
+    "https://github.com/microsoft/table-transformer",
+    "https://raw.githubusercontent.com/microsoft/table-transformer/16d124f616109746b7785f03085100f1f6247575/LICENSE",
+    "https://www.paddleocr.ai/latest/en/version3.x/module_usage/table_structure_recognition.html",
+    "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  ],
+  "publisher_public": true,
+  "publisher_gated": false,
+  "publisher_license_tag": "mit",
+  "publisher_safetensors_serialized_elements": 28847819,
+  "exact_trained_parameter_count": null,
+  "config": {
+    "architecture": "TableTransformerForObjectDetection",
+    "use_timm_backbone": false,
+    "embedded_resnet_depths": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "transformers_version": "4.36.0.dev0",
+    "num_queries": 125,
+    "auto_map": null
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 1519,
+      "git_blob_sha1": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1056,
+      "git_blob_sha1": "527e6d35df58dd4c684d1a0fb3c17f807f5b7afc",
+      "sha256": "01eed360e0f54ad297ab347cfef208d68d8ac2c108b808147bb7af9f8d9132c8"
+    },
+    {
+      "path": "config.json",
+      "bytes": 76761,
+      "git_blob_sha1": "5ad600679662798040286d4d17c626cbffddd755",
+      "sha256": "17a8a6edfb9e394263fa6ba9b82176ebccdfcc5d6cd29121ec91572c7d6be22c"
+    },
+    {
+      "path": "model.safetensors",
+      "bytes": 115437156,
+      "git_blob_sha1": null,
+      "sha256": "9df416575a3a36ebd0129342d4f597f14d6e5170268f3d52d28584ab4466a501"
+    },
+    {
+      "path": "preprocessor_config.json",
+      "bytes": 374,
+      "git_blob_sha1": "f8a7f45eb6b981d5e410303665181f0f3e34d4fa",
+      "sha256": "eead409bb80e36ae85b8377642c54550f0504f65688ba3a4967950cafe461df2"
+    }
+  ],
+  "receipt": {
+    "ledger": "catalog/execution/2026-11-19-acquisition-ledger.json",
+    "revision": "7587a7ef111d9dcbf8ac695f1376ab7014340a0c",
+    "status": "VERIFIED",
+    "files_verified": 5,
+    "source_bytes": 115516866,
+    "weight_files_sha256": [
+      {
+        "path": "model.safetensors",
+        "sha256": "9df416575a3a36ebd0129342d4f597f14d6e5170268f3d52d28584ab4466a501"
+      }
+    ],
+    "owner_live_reverified": false,
+    "no_automatic_retransfer": true
+  },
+  "license": {
+    "url": "https://raw.githubusercontent.com/microsoft/table-transformer/16d124f616109746b7785f03085100f1f6247575/LICENSE",
+    "revision": "16d124f616109746b7785f03085100f1f6247575",
+    "bytes": 1141,
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "scope": "upstream code MIT only; not full model/data/act-rights determination"
+  },
+  "alternatives": [
+    {
+      "repo_id": "PaddlePaddle/SLANet_plus",
+      "revision": "bae6e5f8c3c4e7da0c0b7639fdf3228fe76184e2",
+      "source_bytes": 8006029,
+      "weight_bytes": 7666515,
+      "weight_sha256": "012986b0e2bfe90410618bfb4b7cf4fcb6c978caefd84c63c2934f8387b09ab8",
+      "decision": "HOLD research outside formal catalog; compact structure decoder, no matched benchmark/runtime or incremental capacity evidence"
+    },
+    {
+      "repo_id": "PaddlePaddle/SLANeXt_wired",
+      "revision": "763069fcda6a065f2171753205a32bf899a88d15",
+      "source_bytes": 365752316,
+      "weight_bytes": 364771513,
+      "weight_sha256": "ff0362a30f707fa7d27d8453c4396b992fca287377a42d01515bca6eeb3908f5",
+      "decision": "HOLD research outside formal catalog; wired-table specialization; unmatched comparison"
+    },
+    {
+      "repo_id": "microsoft/table-transformer-detection",
+      "revision": "2357cbe2b5a5d1c03e54f32764f06058933b65ab",
+      "source_bytes": 230714874,
+      "decision": "Optional page locator; not mandatory for pre-cropped input; no new selection or duplicate serialization without matched need"
+    }
+  ],
+  "regulatory": "EU AI Act Articles 51/53/55 concern GPAI provider obligations and systemic-risk classification; not evidence of a blanket possession ban or a TATR-specific restriction. No new model-specific restriction verified.",
+  "unresolved": [
+    "Full learned tensor census and dependency scope",
+    "Pinned owner OS/Python/Torch/Transformers/image processing and OCR/locator if needed",
+    "Applicable model/dataset/act rights",
+    "Owner HDD, local hash and offline runtime evaluation"
+  ],
+  "model_downloaded": false
+}
