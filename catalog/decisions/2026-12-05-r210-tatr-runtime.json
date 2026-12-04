@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "round": "R210",
+  "date_jst": "2026-12-05",
+  "base_main_sha": "6bb0d3ed0e170a69ccc1d1cd1ed9760e635479fb",
+  "catalog_revision": "v109-20261205",
+  "repo_id": "microsoft/table-transformer-structure-recognition-v1.1-all",
+  "decision": "KEEP_CONDITIONAL",
+  "selection_changed": false,
+  "prior_completion": "L2",
+  "current_completion": "L2",
+  "l3_partial": true,
+  "reason": "Cropped-table geometry specialist; exact model receipt and metadata-defined Python wheel closure now fixed. Do not infer native ABI, owner availability or rights from metadata. No external pretrained backbone in declared reference.",
+  "alternative": {
+    "repo_id": "poloclub/UniTable",
+    "revision": "aee5f3dbee4ca97029c24d31d2e2537d7c07ad88",
+    "private": false,
+    "gated": false,
+    "license": "mit",
+    "files": [
+      {
+        "path": ".gitattributes",
+        "bytes": 1519,
+        "lfs_sha256": null
+      },
+      {
+        "path": "README.md",
+        "bytes": 21,
+        "lfs_sha256": null
+      },
+      {
+        "path": "ssp_1m_base.pt",
+        "bytes": 70452218,
+        "lfs_sha256": "6342e616b2c52bb4b9ec579def16ab981178f0fd5774a279ba2ee2d4a5823699"
+      },
+      {
+        "path": "ssp_1m_large.pt",
+        "bytes": 370243694,
+        "lfs_sha256": "921d8fc481d0263402a313ed84714d6446e77588bb91a42b4cdb169a88fc39c8"
+      },
+      {
+        "path": "ssp_2m_base.pt",
+        "bytes": 87262202,
+        "lfs_sha256": "355cfa86b07b9eeb94f9a8e3ac74020adedffac849eca83ad0fa81c0e873864b"
+      },
+      {
+        "path": "ssp_2m_large.pt",
+        "bytes": 395442286,
+        "lfs_sha256": "e8fb14c5bbc3b0429360e19a9cf2042978c2317efd2026cfd2abba74318b6380"
+      },
+      {
+        "path": "unitable_large_bbox.pt",
+        "bytes": 502508294,
+        "lfs_sha256": "6963a07e7ac2376b3977920457a9562595ee9e7dcdda0a8fc2a9ed733d25435c"
+      },
+      {
+        "path": "unitable_large_content.pt",
+        "bytes": 527470854,
+        "lfs_sha256": "c3b67ac25597903c0112b020f592f87a46e3daf360c7413cbb71609ba7f19730"
+      },
+      {
+        "path": "unitable_large_structure.pt",
+        "bytes": 496655878,
+        "lfs_sha256": "43780b0fdcab3ad9c2af64b72f124a86241a7c2f2f6a0bbcceaf4e327f4af339"
+      },
+      {
+        "path": "vqvae_1m.pt",
+        "bytes": 80341388,
+        "lfs_sha256": "e20acaaad23e7f2fafeb286238e48b478ccc42437ab7cff10769f85e584f941e"
+      },
+      {
+        "path": "vqvae_2m.pt",
+        "bytes": 270767500,
+        "lfs_sha256": "0a5b3260636e985f3a0c46f15ee850a1ee4dd6191fd5b917f75385f8ede8271a"
+      }
+    ],
+    "paper": "https://arxiv.org/abs/2403.04822",
+    "decision": "HOLD_OUTSIDE_CATALOG; three task heads plus separate SSL/VQ-VAE research states; no matched incumbent evaluation or complete runtime/rights evidence",
+    "code_revision": "af1163af653e0364843fd56e1eeeb378160c2a40",
+    "code_url": "https://github.com/poloclub/unitable",
+    "full_repo_reference_bytes": 2801145854,
+    "three_task_heads_reference_bytes": 1526635026
+  },
+  "capacity": {
+    "manifest": "manifests/drafts/r210-2026-12-05-tatr-runtime-reference.candidate.json",
+    "wheel_count": 44,
+    "shared_wheel_count": 30,
+    "new_wheel_count": 14,
+    "shared_wheel_reference_bytes": 160632592,
+    "new_wheel_reference_bytes": 30242061,
+    "gross_model_license_and_wheel_reference_bytes": 306392660,
+    "remaining_reference_bytes_if_model_and_all_shared_wheels_hash_match": 30243202,
+    "actual_owner_incremental_bytes": null,
+    "physical_savings_bytes": null,
+    "reservation_change_bytes": 0,
+    "approval_ready": false,
+    "native_abi_verified": false
+  },
+  "all_247_stop_preserved": true,
+  "authorization_added": false,
+  "unresolved": [
+    "Full model tensor census / parameter vs buffer distinction; no parameter gate change.",
+    "Legacy config and state dict compatibility with Transformers 5.26.0, Torch 2.15.0 / torchvision 0.29.2 native ABI; metadata compatibility only.",
+    "Interpreter, VC++ DLLs, installed/staging size, rights including package license texts, owner disk and file hashes; no model or runtime executed.",
+    "No-label cropped table geometry only: table detection, OCR and end-to-end cells require separately scoped evaluation; no guarantee of quality or offline runtime."
+  ],
+  "tests": {
+    "static_unit_passed": 7,
+    "empty_wheelhouse_fail_closed": "PASS",
+    "synthetic_match_and_hash_mismatch": "PASS",
+    "real_model_or_runtime_execution": "NOT_RUN",
+    "full_suite": "NOT_RUN"
+  },
+  "sources": [
+    "https://huggingface.co/microsoft/table-transformer-structure-recognition-v1.1-all/tree/7587a7ef111d9dcbf8ac695f1376ab7014340a0c",
+    "https://github.com/huggingface/transformers/tree/29794f6f32e02c53c7ef47e0435fe51e5dd569cb",
+    "https://pypi.org/simple/",
+    "https://huggingface.co/poloclub/UniTable/tree/aee5f3dbee4ca97029c24d31d2e2537d7c07ad88",
+    "https://arxiv.org/abs/2403.04822"
+  ],
+  "integration": {
+    "round": "R211",
+    "latest_main_sha": "f815faea58e3454eab8a93ca895f39b9db7ec17d",
+    "concurrent_round": "R210-symbolic-regression",
+    "prior_readiness": "catalog/readiness/v109-2026-12-05-r210-all247-gates.json",
+    "prior_prep": "catalog/preparation/2026-12-05-insurance-bundles-v109-r210.json",
+    "prior_queue": "queues/proposed-v109-2026-12-05-r210.json",
+    "selection_changed": false
+  }
+}
