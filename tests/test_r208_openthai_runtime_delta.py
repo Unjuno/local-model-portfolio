@@ -87,7 +87,7 @@ class R208(unittest.TestCase):
         lock=(ROOT/"manifests/drafts/r208-2026-12-05-openthai-win-cp311-wheel-references.txt").read_text(encoding="utf-8")
         self.assertEqual({x for x in lock.splitlines() if not x.startswith("#")},{x["name"]+"=="+x["version"]+" --hash=sha256:"+x["sha256"] for x in w.values()})
     def test_current_gates_and_histogram(self):
-        old=read("catalog/readiness/v108-2026-12-05-r208-all247-gates.json")["records"];new=read("catalog/readiness/v108-2026-12-05-r208-all247-gates.json")
+        old=read("catalog/readiness/v108-2026-12-05-r208-all247-gates.json")["records"];new=read("catalog/readiness/v108-2026-12-05-r208b-all247-gates.json")
         self.assertEqual(len(new["records"]),247)
         self.assertEqual(new["summary"]["first_blocker_counts"],dict(Counter(x["first_blocker"] for x in new["records"])))
         self.assertEqual(new["summary"]["blocking_gate_counts"],dict(Counter(g for x in new["records"] for g in x["blocking_gates"])))
