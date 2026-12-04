@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "round": "R212",
+  "date_jst": "2026-12-05",
+  "base_main_sha": "bc09f79391d6af83d04ee87f3f2fcf3c3ac08742",
+  "selection_changed": false,
+  "decisions": [
+    {
+      "repo_id": "ltlltl2006/seislm-base",
+      "decision": "KEEP_CONDITIONAL",
+      "reason": "Unique pretrained seismic waveform encoder; exact wheel metadata resolves incompatible NumPy/Hub reference stack. No trained downstream phase/detection head included."
+    },
+    {
+      "repo_id": "ltlltl2006/seislm-large",
+      "decision": "HOLD_OUTSIDE_CATALOG",
+      "reason": "Same family; 90,683,648 parameters versus 11,359,568; no new matched benefit justifying separate acquisition."
+    },
+    {
+      "candidate": "SeisBench EquiPol/RPNet",
+      "decision": "HOLD_OUTSIDE_CATALOG",
+      "reason": "Polarity estimation after phase picks complements, not replaces, pretrained representation; independent checkpoint availability, pinned bytes, rights and matched performance not established. GPLv3 package license does not by itself determine weight rights."
+    }
+  ],
+  "new_external_evidence": [
+    "https://seisbench.readthedocs.io/en/stable/pages/documentation/models/waveform_models.html",
+    "https://pypi.org/project/seisbench/0.13.0/",
+    "https://arxiv.org/abs/2410.15765",
+    "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-53",
+    "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act"
+  ],
+  "regulatory_assessment": "EU provider obligations and application-specific prohibitions are not a general local possession prohibition. No SeisLM-specific new restriction confirmed. Do not infer imminent removal.",
+  "manifest": "manifests/drafts/r212-2026-12-05-seislm-runtime-reference.candidate.json",
+  "new_source_reference_bytes": 16951535,
+  "physical_increment_bytes": null,
+  "physical_savings_bytes": null,
+  "approved_downloads": 0,
+  "reservation_change_bytes": 0
+}
