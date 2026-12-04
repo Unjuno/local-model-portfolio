@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "round": "R210-symbolic-regression",
+  "date_jst": "2026-12-05",
+  "base_main_sha": "6bb0d3ed0e170a69ccc1d1cd1ed9760e635479fb",
+  "selection_revision": "v109-20261205",
+  "selection_changed": false,
+  "decisions": [
+    {
+      "repo_id": "davidotte/RASR-94M-S",
+      "decision": "KEEP_CONDITIONAL",
+      "reason": "Distinct small learned symbolic regression; historical weight SHA equal across two different revisions; source dependency tree and exact package wheel now pinned; no full model-scope equivalence."
+    },
+    {
+      "repo_id": "ShwayW/shorter-formulae",
+      "decision": "KEEP_CONDITIONAL",
+      "reason": "Two independent learned states selected; historical all-six LFS receipt reconciled; four ablations remain held; no redundant retransmission or physical deletion."
+    },
+    {
+      "repo_id": "MOSAIC-SR (paper identity; deployable repo unconfirmed)",
+      "decision": "RESEARCH_HOLD_OUTSIDE_CATALOG",
+      "reason": "Pretrained transformer plus symbolic repair/constant fitting; author reports improved symbolic recovery; fixed downloadable weights/code, comparative RASR evidence and rights unconfirmed.",
+      "source": "https://arxiv.org/abs/2609.20997"
+    }
+  ],
+  "new_selected": 0,
+  "replacement": 0,
+  "excluded": 0,
+  "acquisition_approval_added": 0,
+  "physical_transfer_bytes": 0,
+  "physical_deleted_bytes": 0,
+  "reservation_delta_bytes": 0,
+  "owner_incremental_bytes": null,
+  "manifest": "manifests/drafts/r210-2026-12-05-symbolic-regression-existing-source.candidate.json",
+  "prior_paths": {
+    "readiness": "catalog/readiness/v109-2026-12-05-r209-all247-gates.json",
+    "prep": "catalog/preparation/2026-12-05-insurance-bundles-v109-r209.json",
+    "queue": "queues/proposed-v109-2026-12-05-r209.json"
+  },
+  "new_paths": {
+    "readiness": "catalog/readiness/v109-2026-12-05-r210-all247-gates.json",
+    "prep": "catalog/preparation/2026-12-05-insurance-bundles-v109-r210.json",
+    "queue": "queues/proposed-v109-2026-12-05-r210.json"
+  },
+  "regulatory_evidence": {
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/faq",
+    "classification": "EU Commission service desk guidance on rules in force, not a model-possession ban; Article 50 marking/detection deadline for certain pre-Aug-2 systems Dec 2 2026; no model-specific access restriction verified."
+  },
+  "limitations": [
+    "RASR complete 5-file publisher metadata, exact scalar census and source revision drift",
+    "SimpliPy engine fixed revision, file list/hash and offline behavior; wheel closure, interpreter and backend ABI",
+    "Shorter Formulae trusted tensor census, C++20/three extensions, matched evaluation",
+    "act-specific rights; owner HDD physical identity/free/staging, hash and offline restore; explicit authorization"
+  ]
+}

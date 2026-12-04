@@ -1,0 +1,2302 @@
+{
+  "schema_version": 1,
+  "kind": "NON_EXECUTABLE_EXISTING_SOURCE_AND_DEPENDENCY_REFERENCE",
+  "round": "R210-symbolic-regression",
+  "date_jst": "2026-12-05",
+  "selection_revision": "v109-20261205",
+  "base_main_sha": "6bb0d3ed0e170a69ccc1d1cd1ed9760e635479fb",
+  "download_approved": false,
+  "download_enabled": false,
+  "model_execution_authorized": false,
+  "owner_local_hash_verified": false,
+  "offline_restore_verified": false,
+  "model_payload_downloaded": false,
+  "minimum_free_bytes": 200000000000,
+  "complete_dependency_inclusive_bytes": null,
+  "actual_owner_incremental_bytes": null,
+  "scopes": [
+    {
+      "id": "rasr-weight",
+      "repo_id": "davidotte/RASR-94M-S",
+      "revision": "b764ebf857a20509de7ba86fa0dc90757b89f3e7",
+      "files": [
+        {
+          "path": "model.safetensors",
+          "bytes": 188351066,
+          "sha256": "ada6f12950507c70e86ee0c1b94783de6c6852e10c76214bb0c0f52a5e78acfa",
+          "git_blob_sha1": null
+        }
+      ],
+      "bytes": 188351066,
+      "file_count": 1
+    },
+    {
+      "id": "shorter-selected",
+      "repo_id": "ShwayW/shorter-formulae",
+      "revision": "f2eddcf91ca8b83c1fe5f4ef683e3f3e8c96c835",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 1519,
+          "sha256": null,
+          "git_blob_sha1": "a6344aac8c09253b3c630fb776ae94478aa0275b"
+        },
+        {
+          "path": "145M_80_simp1_float_ftnoise_48h_res/fixed_weights.pth",
+          "bytes": 583207807,
+          "sha256": "2e5340cb98fdadc84d3f82b208dd1996bf9456cd4dce9ef0bc5adb8ccedf0f0f",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "145M_80_simp1_float_res/fixed_weights.pth",
+          "bytes": 583218483,
+          "sha256": "6dd1684d6123ed1c0452820a6af245a8aa897ae477c2ac5e37d5ff8d085578a5",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "README.md",
+          "bytes": 2918,
+          "sha256": null,
+          "git_blob_sha1": "c71a8969cdbc91b6462473ec07d202075490dcab"
+        }
+      ],
+      "bytes": 1166430727,
+      "file_count": 4
+    }
+  ],
+  "historical_receipts": {
+    "rasr": {
+      "revision": "c5cea10300c1d62bd892ec981be9693b2e7fbaa9",
+      "source_bytes": 188361713,
+      "files_verified": 5,
+      "weight_sha256": "ada6f12950507c70e86ee0c1b94783de6c6852e10c76214bb0c0f52a5e78acfa",
+      "weight_only_matches": true,
+      "full_revision_matches": false,
+      "auxiliary_paths_and_hashes_verified": false,
+      "owner_live_reverified": false
+    },
+    "shorter": {
+      "revision": "f2eddcf91ca8b83c1fe5f4ef683e3f3e8c96c835",
+      "source_bytes": 5485162467,
+      "files_verified": 8,
+      "all_six_lfs_references_match": true,
+      "full_repo_report_matches": true,
+      "owner_live_reverified": false,
+      "held_ablation_reference_bytes": 4318731740
+    }
+  },
+  "source_code_dependency": {
+    "repo_id": "pytorch/torchtitan",
+    "revision": "81af8833ddeff9b5f1874dc7e20594aa17da6b86",
+    "tree_url": "https://api.github.com/repos/pytorch/torchtitan/git/trees/81af8833ddeff9b5f1874dc7e20594aa17da6b86?recursive=1",
+    "tree_not_truncated": true,
+    "gitlink_from": "https://github.com/automl/rasr/blob/f7bdf878a46f0a691d55146d7b4cf1ddac605db7/.gitmodules",
+    "files": [
+      {
+        "path": ".ci/docker/README.md",
+        "mode": "100644",
+        "bytes": 692,
+        "git_blob_sha1": "9be9151082987f37f0af34e5d67b29f4b1229516"
+      },
+      {
+        "path": ".ci/docker/build.sh",
+        "mode": "100755",
+        "bytes": 1108,
+        "git_blob_sha1": "e7f47d55155eadc7b30c24d9fa80814a8a9b5961"
+      },
+      {
+        "path": ".ci/docker/common/install_base.sh",
+        "mode": "100755",
+        "bytes": 827,
+        "git_blob_sha1": "cbca22cfa33947adb1bbf900553c89811d1672a1"
+      },
+      {
+        "path": ".ci/docker/common/install_clang.sh",
+        "mode": "100755",
+        "bytes": 1346,
+        "git_blob_sha1": "ea0848a8d31079a7c5358dac7f8415a2f32d59e6"
+      },
+      {
+        "path": ".ci/docker/common/install_conda.sh",
+        "mode": "100755",
+        "bytes": 2120,
+        "git_blob_sha1": "f47dc4cb8fc0aae38bbd7b3673d17b35de6ec9b8"
+      },
+      {
+        "path": ".ci/docker/common/install_gcc.sh",
+        "mode": "100755",
+        "bytes": 680,
+        "git_blob_sha1": "0a1f20259876c6cd9a239a602bc691732bb5c1ff"
+      },
+      {
+        "path": ".ci/docker/common/install_user.sh",
+        "mode": "100755",
+        "bytes": 631,
+        "git_blob_sha1": "f454c5d3ff618e721b387b49f163c4e982ff3393"
+      },
+      {
+        "path": ".ci/docker/common/utils.sh",
+        "mode": "100644",
+        "bytes": 1082,
+        "git_blob_sha1": "427f42010054679cf6f421c5083bc4ceefb36860"
+      },
+      {
+        "path": ".ci/docker/conda-env-ci.txt",
+        "mode": "100644",
+        "bytes": 26,
+        "git_blob_sha1": "9ebfe654da3459a69a937d566e81068ff4320254"
+      },
+      {
+        "path": ".ci/docker/requirements-dev.txt",
+        "mode": "100644",
+        "bytes": 100,
+        "git_blob_sha1": "0e5a6e491cadc0609b77e0a08f5f798c72c70745"
+      },
+      {
+        "path": ".ci/docker/requirements-flux.txt",
+        "mode": "100644",
+        "bytes": 35,
+        "git_blob_sha1": "8d6797a36bc8dacb8f09718bda69537710bcd9d9"
+      },
+      {
+        "path": ".ci/docker/requirements-transformers-modeling-backend.txt",
+        "mode": "100644",
+        "bytes": 21,
+        "git_blob_sha1": "76e8886ed010216edcb8ef6273cb90a9799c553c"
+      },
+      {
+        "path": ".ci/docker/requirements-vlm.txt",
+        "mode": "100644",
+        "bytes": 14,
+        "git_blob_sha1": "4187e55d2666de9033d7616ff4ca2f9e581ac242"
+      },
+      {
+        "path": ".ci/docker/requirements.txt",
+        "mode": "100644",
+        "bytes": 164,
+        "git_blob_sha1": "5925bfd1d3bbe0fd31a21012e9e7a5c39f67f29c"
+      },
+      {
+        "path": ".ci/docker/ubuntu/Dockerfile",
+        "mode": "100644",
+        "bytes": 1330,
+        "git_blob_sha1": "dfb753c1f4ad02f923b1f101cfe5819b2dfbd949"
+      },
+      {
+        "path": ".flake8",
+        "mode": "100644",
+        "bytes": 1061,
+        "git_blob_sha1": "8fb7c1063ee4363c7bf303e03e947c0bfd5bf762"
+      },
+      {
+        "path": ".github/CODEOWNERS",
+        "mode": "100644",
+        "bytes": 549,
+        "git_blob_sha1": "2075871fa0b6a28f688bfd344fee88359ae71b43"
+      },
+      {
+        "path": ".github/ISSUE_TEMPLATE/bug.yml",
+        "mode": "100644",
+        "bytes": 825,
+        "git_blob_sha1": "2c74da4dc804820271942b14affeba7b361c5471"
+      },
+      {
+        "path": ".github/ISSUE_TEMPLATE/config.yml",
+        "mode": "100644",
+        "bytes": 27,
+        "git_blob_sha1": "0086358db1eb971c0cfa8739c27518bbc18a5ff4"
+      },
+      {
+        "path": ".github/dependabot.yml",
+        "mode": "100644",
+        "bytes": 186,
+        "git_blob_sha1": "f6faee69383d2a03fad1d087614c597b084aa7fb"
+      },
+      {
+        "path": ".github/labeler.yml",
+        "mode": "100644",
+        "bytes": 104,
+        "git_blob_sha1": "ed5a23bf4e09c2b7c5585869af2b4d504f46f81f"
+      },
+      {
+        "path": ".github/pytorch-probot.yml",
+        "mode": "100644",
+        "bytes": 62,
+        "git_blob_sha1": "9eae404af49e8cdea7d043fe6d10d3b7e3133fb3"
+      },
+      {
+        "path": ".github/scripts/update_version.sh",
+        "mode": "100644",
+        "bytes": 409,
+        "git_blob_sha1": "0cb6009225af282db91dffc8a87c7aca5e6b5609"
+      },
+      {
+        "path": ".github/workflows/build_whl_and_publish.yaml",
+        "mode": "100644",
+        "bytes": 1107,
+        "git_blob_sha1": "0b9b0ebc8896e87ce03551d7271c5bdb5b5317d0"
+      },
+      {
+        "path": ".github/workflows/docker-builds.yml",
+        "mode": "100644",
+        "bytes": 1917,
+        "git_blob_sha1": "f30da0c223ab0828bb07ee795e6d10a681a50c91"
+      },
+      {
+        "path": ".github/workflows/integration_test_8gpu_autoparallel.yaml",
+        "mode": "100644",
+        "bytes": 1988,
+        "git_blob_sha1": "220a346714b211832dbd40b0323ee72e291b6708"
+      },
+      {
+        "path": ".github/workflows/integration_test_8gpu_compiler_toolkit.yaml",
+        "mode": "100644",
+        "bytes": 1903,
+        "git_blob_sha1": "815476e82c47dd6be6740c24aa3268d80ac6f26f"
+      },
+      {
+        "path": ".github/workflows/integration_test_8gpu_features.yaml",
+        "mode": "100644",
+        "bytes": 3765,
+        "git_blob_sha1": "de708f3cd564e40b023c5a5c810b66dab75ebcef"
+      },
+      {
+        "path": ".github/workflows/integration_test_8gpu_h100.yaml",
+        "mode": "100644",
+        "bytes": 1953,
+        "git_blob_sha1": "a4441b6789ed3ed2892812b91c47c966ca98adf7"
+      },
+      {
+        "path": ".github/workflows/integration_test_8gpu_models.yaml",
+        "mode": "100644",
+        "bytes": 2475,
+        "git_blob_sha1": "acdbe9cb0624baed7735dadf1a578aa1016f57b3"
+      },
+      {
+        "path": ".github/workflows/integration_test_8gpu_simple_fsdp.yaml",
+        "mode": "100644",
+        "bytes": 2028,
+        "git_blob_sha1": "9a1a0a2866f084f34f30b0c490d92f8689c251cb"
+      },
+      {
+        "path": ".github/workflows/integration_test_8gpu_torchcomms.yaml",
+        "mode": "100644",
+        "bytes": 1938,
+        "git_blob_sha1": "bda45cfc0137888a9bf5078f3b369192e6c986cb"
+      },
+      {
+        "path": ".github/workflows/integration_test_8gpu_torchft.yaml",
+        "mode": "100644",
+        "bytes": 2708,
+        "git_blob_sha1": "0931fa75b731256a2de5c9eb703728c7d1b38d3d"
+      },
+      {
+        "path": ".github/workflows/integration_test_8gpu_transformers_modeling_backend.yaml",
+        "mode": "100644",
+        "bytes": 1871,
+        "git_blob_sha1": "83ba588c684f02e7fbd0d46a0ad3326c628ae5a5"
+      },
+      {
+        "path": ".github/workflows/integration_test_8gpu_vlm.yaml",
+        "mode": "100644",
+        "bytes": 1938,
+        "git_blob_sha1": "a757660bd077c9964efefc19f3d595f74de4942a"
+      },
+      {
+        "path": ".github/workflows/lint.yaml",
+        "mode": "100644",
+        "bytes": 1178,
+        "git_blob_sha1": "dece6f080403d544c3cb3773fb1fa3a95bc36ed7"
+      },
+      {
+        "path": ".github/workflows/release.yml",
+        "mode": "100644",
+        "bytes": 1189,
+        "git_blob_sha1": "1664acdc58e8fca6fc3de596dfaff615356f5b5a"
+      },
+      {
+        "path": ".github/workflows/set-matrix.yaml",
+        "mode": "100644",
+        "bytes": 2705,
+        "git_blob_sha1": "3d6704641cb4ab7743a38dd4c2fe7ac66d5ffc7a"
+      },
+      {
+        "path": ".github/workflows/unit_test_cpu.yaml",
+        "mode": "100644",
+        "bytes": 1101,
+        "git_blob_sha1": "fa8c3a2799ef2e92239f18cb4a9cd787be9c315a"
+      },
+      {
+        "path": ".gitignore",
+        "mode": "100644",
+        "bytes": 496,
+        "git_blob_sha1": "415631ff9c998a105c6f48868f8b12d7f9f274b4"
+      },
+      {
+        "path": ".pre-commit-config.yaml",
+        "mode": "100644",
+        "bytes": 1806,
+        "git_blob_sha1": "6f8542fab425005d824cc52179e9a98aa5fa77cd"
+      },
+      {
+        "path": "CODE_OF_CONDUCT.md",
+        "mode": "100644",
+        "bytes": 3343,
+        "git_blob_sha1": "b91e23b17c023f10a34c7973c6f8614eed61ad1f"
+      },
+      {
+        "path": "CONTRIBUTING.md",
+        "mode": "100644",
+        "bytes": 5300,
+        "git_blob_sha1": "de6373236a3813b8b8df9fec66861b8583e5a9e4"
+      },
+      {
+        "path": "LICENSE",
+        "mode": "100644",
+        "bytes": 1495,
+        "git_blob_sha1": "6d1df98ff6031178472ac043e5b4e11ea39568b2"
+      },
+      {
+        "path": "README.md",
+        "mode": "100644",
+        "bytes": 10834,
+        "git_blob_sha1": "ec6ab30aad2b670756d723907d4b1cf5135af1fe"
+      },
+      {
+        "path": "assets/images/loss_curves.png",
+        "mode": "100644",
+        "bytes": 193652,
+        "git_blob_sha1": "9888a7440669769fed8d58856e24f0d267e25b08"
+      },
+      {
+        "path": "assets/images/mxfp8_with_loss.png",
+        "mode": "100644",
+        "bytes": 47012,
+        "git_blob_sha1": "47e2967aed57357bfa6ef2ab8d830f8cba7973f7"
+      },
+      {
+        "path": "assets/license_header.txt",
+        "mode": "100644",
+        "bytes": 199,
+        "git_blob_sha1": "dada37c71f061e4e95173fdf455805d92a805c9f"
+      },
+      {
+        "path": "assets/version.txt",
+        "mode": "100644",
+        "bytes": 6,
+        "git_blob_sha1": "0c62199f16ac1e2d7f7ae75b420c1231325dff4e"
+      },
+      {
+        "path": "benchmarks/README.md",
+        "mode": "100644",
+        "bytes": 1273,
+        "git_blob_sha1": "90dd23ceda8b83d3a48286295056499dd1176593"
+      },
+      {
+        "path": "benchmarks/asyncTP_llama3_h100_2025-06_torchtitan.md",
+        "mode": "100644",
+        "bytes": 2127,
+        "git_blob_sha1": "b70f25780ae2dc2532e9d92650b2d45625549e0f"
+      },
+      {
+        "path": "benchmarks/llama3-8b_h200_202506_trainy-whitefiber.md",
+        "mode": "100644",
+        "bytes": 2226,
+        "git_blob_sha1": "0ddfdbaf49a8b90e4f6090665d61ab13856f5b20"
+      },
+      {
+        "path": "benchmarks/llama3_h100_202412_torchtitan.md",
+        "mode": "100644",
+        "bytes": 4502,
+        "git_blob_sha1": "b294b6695494576a4cb31afaba2f56f249bb5727"
+      },
+      {
+        "path": "docs/checkpoint.md",
+        "mode": "100644",
+        "bytes": 5501,
+        "git_blob_sha1": "8aca58eb0662942753b47510071a87f9b56da747"
+      },
+      {
+        "path": "docs/composability.md",
+        "mode": "100644",
+        "bytes": 7868,
+        "git_blob_sha1": "1efe7bb9d47eb96e7bbe0545b1fe8492131cc248"
+      },
+      {
+        "path": "docs/converging.md",
+        "mode": "100644",
+        "bytes": 6149,
+        "git_blob_sha1": "3bb62d93538dcd18f132b4e292ea11b8388ce121"
+      },
+      {
+        "path": "docs/datasets.md",
+        "mode": "100644",
+        "bytes": 2356,
+        "git_blob_sha1": "e1d00ef31b1227646d4ddf485abced7f6ae23760"
+      },
+      {
+        "path": "docs/debugging.md",
+        "mode": "100644",
+        "bytes": 8548,
+        "git_blob_sha1": "4deb20bbac5faa8f3d76d2a74e7e11fa81b24f1d"
+      },
+      {
+        "path": "docs/evaluation.md",
+        "mode": "100644",
+        "bytes": 2540,
+        "git_blob_sha1": "64306cdb3478708a788643b5420146b01e01bce3"
+      },
+      {
+        "path": "docs/extension.md",
+        "mode": "100644",
+        "bytes": 4470,
+        "git_blob_sha1": "74ef1bd8db2f4870811bfc1674da8ee3c1af4c7a"
+      },
+      {
+        "path": "docs/float8.md",
+        "mode": "100644",
+        "bytes": 6197,
+        "git_blob_sha1": "3264d4a29ba12166526e240397ac5686e163c856"
+      },
+      {
+        "path": "docs/fsdp.md",
+        "mode": "100644",
+        "bytes": 9580,
+        "git_blob_sha1": "3f2c7f5e6ef1da570d72baf49de41ca93a72ba64"
+      },
+      {
+        "path": "docs/metrics.md",
+        "mode": "100644",
+        "bytes": 1376,
+        "git_blob_sha1": "e4c92560e3f23d4158325b703e60bb74c32e8b61"
+      },
+      {
+        "path": "docs/mxfp8.md",
+        "mode": "100644",
+        "bytes": 10257,
+        "git_blob_sha1": "ad9f62ee3c274b613b8a094a5b831b065f2f25e9"
+      },
+      {
+        "path": "docs/release.md",
+        "mode": "100644",
+        "bytes": 2081,
+        "git_blob_sha1": "137ded3a3cfe5e5d8cc283fa2fb5751e8e6b40ae"
+      },
+      {
+        "path": "docs/torchft.md",
+        "mode": "100644",
+        "bytes": 6351,
+        "git_blob_sha1": "afcb50eee633df77f4f5eb735025e981e3aa806d"
+      },
+      {
+        "path": "multinode_trainer.slurm",
+        "mode": "100644",
+        "bytes": 1887,
+        "git_blob_sha1": "a6c3eb6a6c876377bab4367fe68f7e8ffff4df6a"
+      },
+      {
+        "path": "pyproject.toml",
+        "mode": "100644",
+        "bytes": 1721,
+        "git_blob_sha1": "7be33b0f7ac969292d8e079650d8fe6f88d70897"
+      },
+      {
+        "path": "requirements-dev.txt",
+        "mode": "120000",
+        "bytes": 31,
+        "git_blob_sha1": "82c8d447bff050774054f7a4db71f5b9f8d3d493"
+      },
+      {
+        "path": "requirements.txt",
+        "mode": "120000",
+        "bytes": 27,
+        "git_blob_sha1": "72b541c1ebfb66b23c531bb7cbdb75396eef9592"
+      },
+      {
+        "path": "run_train.sh",
+        "mode": "100755",
+        "bytes": 1513,
+        "git_blob_sha1": "87558a782da1caa45cc64d229812077ae95fcb03"
+      },
+      {
+        "path": "scripts/checkpoint_conversion/README.md",
+        "mode": "100644",
+        "bytes": 2673,
+        "git_blob_sha1": "78d580bcda516b43d18390b9d38b96b937249ade"
+      },
+      {
+        "path": "scripts/checkpoint_conversion/convert_from_hf.py",
+        "mode": "100644",
+        "bytes": 2304,
+        "git_blob_sha1": "77bfeddd5992e0a68cde324c3f2898f8db9b2aea"
+      },
+      {
+        "path": "scripts/checkpoint_conversion/convert_to_hf.py",
+        "mode": "100644",
+        "bytes": 3263,
+        "git_blob_sha1": "e68a6d2accf8a588fe3bac2f5b270391b87973f9"
+      },
+      {
+        "path": "scripts/checkpoint_conversion/numerical_tests_example.py",
+        "mode": "100644",
+        "bytes": 5172,
+        "git_blob_sha1": "f52851ef9b0b27db09aa4b30d636b4d3050473b0"
+      },
+      {
+        "path": "scripts/download_hf_assets.py",
+        "mode": "100644",
+        "bytes": 9555,
+        "git_blob_sha1": "dbe8ba98b69542891ba4ddbead3acc1c27f7ba9d"
+      },
+      {
+        "path": "scripts/estimate/estimation.py",
+        "mode": "100644",
+        "bytes": 8258,
+        "git_blob_sha1": "bfa9dddfd2ecef4205af06e036a9ce511ca90f8b"
+      },
+      {
+        "path": "scripts/estimate/run_memory_estimation.sh",
+        "mode": "100755",
+        "bytes": 767,
+        "git_blob_sha1": "9d766a07a2ee32c4f649b648b09cb83b7aacda59"
+      },
+      {
+        "path": "scripts/generate/README.md",
+        "mode": "100644",
+        "bytes": 1686,
+        "git_blob_sha1": "608bf0edcb716c48d5b6ac0220056fe0e8682fbb"
+      },
+      {
+        "path": "scripts/generate/_generation.py",
+        "mode": "100644",
+        "bytes": 2163,
+        "git_blob_sha1": "6cd3a844d77cf1aa8a76ad63cc2120dff910e91a"
+      },
+      {
+        "path": "scripts/generate/run_llama_generate.sh",
+        "mode": "100755",
+        "bytes": 1140,
+        "git_blob_sha1": "49b70535dd8d31f6c3f741610b0990304c1cf04a"
+      },
+      {
+        "path": "scripts/generate/test_generate.py",
+        "mode": "100644",
+        "bytes": 10129,
+        "git_blob_sha1": "ef310b5996d386febf22af0787ff091aff14c2da"
+      },
+      {
+        "path": "scripts/loss_compare.py",
+        "mode": "100644",
+        "bytes": 36045,
+        "git_blob_sha1": "a084880e0cd70d0dd21b5c85dfd2724ca31a7668"
+      },
+      {
+        "path": "tests/README.md",
+        "mode": "100644",
+        "bytes": 2423,
+        "git_blob_sha1": "e2f10fa0029f203dd35ef6dd2330a0c5abee295c"
+      },
+      {
+        "path": "tests/__init__.py",
+        "mode": "100644",
+        "bytes": 208,
+        "git_blob_sha1": "2e41cd717f6a439a9c08d76a9d0e4a54e190fc5a"
+      },
+      {
+        "path": "tests/assets/c4_test/data.json",
+        "mode": "100644",
+        "bytes": 4750981,
+        "git_blob_sha1": "3dac4f760dd949a4bbd4d0080a11ea122d90f831"
+      },
+      {
+        "path": "tests/assets/cc12m_test/cc12m-train-0000.tar",
+        "mode": "100644",
+        "bytes": 3102720,
+        "git_blob_sha1": "ad2bc4d1bb1a356394769b86fb99b70a6bb9f1d2"
+      },
+      {
+        "path": "tests/assets/cc12m_test/pack_test_dataset.py",
+        "mode": "100644",
+        "bytes": 2412,
+        "git_blob_sha1": "17040748be32e370e2e21bff48a2f6f815d6fba6"
+      },
+      {
+        "path": "tests/assets/custom_schedule.csv",
+        "mode": "100644",
+        "bytes": 384,
+        "git_blob_sha1": "91fa6065951fd2045e3b2bbe595267c73e75869e"
+      },
+      {
+        "path": "tests/assets/extended_job_config_example.py",
+        "mode": "100644",
+        "bytes": 747,
+        "git_blob_sha1": "e896a9df8aab3d45b454e4294d7799af03fcad0c"
+      },
+      {
+        "path": "tests/assets/flux_test_encoders/clip-vit-large-patch14/config.json",
+        "mode": "100644",
+        "bytes": 4519,
+        "git_blob_sha1": "2c19f6666e0e163c7954df66cb901353fcad088e"
+      },
+      {
+        "path": "tests/assets/flux_test_encoders/t5-v1_1-xxl/config.json",
+        "mode": "100644",
+        "bytes": 576,
+        "git_blob_sha1": "110d2f71a9b928b88f651323b4ce714c6bf3f395"
+      },
+      {
+        "path": "tests/assets/losses/llama3_cuda.txt",
+        "mode": "100644",
+        "bytes": 89,
+        "git_blob_sha1": "5ccea64b17befce5fb8f232694a5897c7682405f"
+      },
+      {
+        "path": "tests/assets/losses/llama3_rocm.txt",
+        "mode": "100644",
+        "bytes": 45,
+        "git_blob_sha1": "3aa7c24a1dfaab101977cbc202cb943fb0771240"
+      },
+      {
+        "path": "tests/assets/tokenizer/tokenizer.json",
+        "mode": "100644",
+        "bytes": 40255,
+        "git_blob_sha1": "7eed211ed092f413541518ba1bd0e71d3789502e"
+      },
+      {
+        "path": "tests/assets/tokenizer/tokenizer_config.json",
+        "mode": "100644",
+        "bytes": 1493,
+        "git_blob_sha1": "c2aad203a522950fa1c16d585680d4e2d6ee16a5"
+      },
+      {
+        "path": "tests/integration_tests/__init__.py",
+        "mode": "100644",
+        "bytes": 715,
+        "git_blob_sha1": "7d676090e04730c6ef4f7e8cd54f6aefe8f2e521"
+      },
+      {
+        "path": "tests/integration_tests/base_config.toml",
+        "mode": "100644",
+        "bytes": 1963,
+        "git_blob_sha1": "2bbc5b242462f734f188264f3fc94b7de34a4af5"
+      },
+      {
+        "path": "tests/integration_tests/features.py",
+        "mode": "100755",
+        "bytes": 18929,
+        "git_blob_sha1": "3662aa6bf61c6b6603a77f231ce8b81331ce7809"
+      },
+      {
+        "path": "tests/integration_tests/flux.py",
+        "mode": "100755",
+        "bytes": 5374,
+        "git_blob_sha1": "a7ed51832ff76bd05e278ee8351c978b8c92b40f"
+      },
+      {
+        "path": "tests/integration_tests/ft.py",
+        "mode": "100644",
+        "bytes": 4896,
+        "git_blob_sha1": "73807d7f4003cef312b0f65e7ff3ca9cf4c709af"
+      },
+      {
+        "path": "tests/integration_tests/h100.py",
+        "mode": "100755",
+        "bytes": 3038,
+        "git_blob_sha1": "cd75548e567cfd915fded5a9b011b20967af286a"
+      },
+      {
+        "path": "tests/integration_tests/models.py",
+        "mode": "100755",
+        "bytes": 4828,
+        "git_blob_sha1": "606ecfe4bda2e1becc995f28ab4ff940f50f9c2f"
+      },
+      {
+        "path": "tests/integration_tests/run_tests.py",
+        "mode": "100644",
+        "bytes": 5766,
+        "git_blob_sha1": "7081215c831305f814b4001d1ec2721cc1c5f873"
+      },
+      {
+        "path": "tests/unit_tests/__init__.py",
+        "mode": "100644",
+        "bytes": 208,
+        "git_blob_sha1": "2e41cd717f6a439a9c08d76a9d0e4a54e190fc5a"
+      },
+      {
+        "path": "tests/unit_tests/test_activation_checkpoint.py",
+        "mode": "100644",
+        "bytes": 11387,
+        "git_blob_sha1": "2b05505e4a9e448293353629d69ae5b4a10b1cd0"
+      },
+      {
+        "path": "tests/unit_tests/test_checkpoint.py",
+        "mode": "100644",
+        "bytes": 29383,
+        "git_blob_sha1": "39c7e83d68ab069e237f9503cd5819660be89f29"
+      },
+      {
+        "path": "tests/unit_tests/test_compile_moe.py",
+        "mode": "100644",
+        "bytes": 2527,
+        "git_blob_sha1": "52a6b99ef5b642aea94573a58bc48777a59c1a57"
+      },
+      {
+        "path": "tests/unit_tests/test_dataloader.py",
+        "mode": "100644",
+        "bytes": 4991,
+        "git_blob_sha1": "82625e5e06d94926180a70a2a35de939674e378a"
+      },
+      {
+        "path": "tests/unit_tests/test_dataset_checkpointing.py",
+        "mode": "100644",
+        "bytes": 2940,
+        "git_blob_sha1": "4a54c4d0431a90143ed89d50331c8801f127ea70"
+      },
+      {
+        "path": "tests/unit_tests/test_dataset_flux.py",
+        "mode": "100644",
+        "bytes": 5073,
+        "git_blob_sha1": "0df28b12671f4c116a47088c95ba0e8437cdbe54"
+      },
+      {
+        "path": "tests/unit_tests/test_download_hf_assets.py",
+        "mode": "100644",
+        "bytes": 10312,
+        "git_blob_sha1": "f4e3a44298ef98b476f125393c1fd8581486544d"
+      },
+      {
+        "path": "tests/unit_tests/test_job_config.py",
+        "mode": "100644",
+        "bytes": 12268,
+        "git_blob_sha1": "856881cc40eb513f6328c8dbdbfebbb46e710379"
+      },
+      {
+        "path": "tests/unit_tests/test_lr_scheduler.py",
+        "mode": "100644",
+        "bytes": 11315,
+        "git_blob_sha1": "00c817a46a3ff0f7bcfc487e96dc210cee378de1"
+      },
+      {
+        "path": "tests/unit_tests/test_model_converter.py",
+        "mode": "100644",
+        "bytes": 2099,
+        "git_blob_sha1": "571ba71c8d8575a2681b84174e57e87ff1405c39"
+      },
+      {
+        "path": "tests/unit_tests/test_parallel_dims.py",
+        "mode": "100644",
+        "bytes": 21577,
+        "git_blob_sha1": "86b860065eb1a3e993d1c425614f1543031c2558"
+      },
+      {
+        "path": "tests/unit_tests/test_permute_indices_kernel.py",
+        "mode": "100644",
+        "bytes": 19415,
+        "git_blob_sha1": "210fca380077c6be97cc1b17135f97ce77ef9940"
+      },
+      {
+        "path": "tests/unit_tests/test_set_determinism.py",
+        "mode": "100644",
+        "bytes": 11506,
+        "git_blob_sha1": "2be196b7e16d20df735d463bca323f66ecb1eb04"
+      },
+      {
+        "path": "tests/unit_tests/test_tokenizer.py",
+        "mode": "100644",
+        "bytes": 11983,
+        "git_blob_sha1": "a0306fde36c173ee3d793fe8a92b81f2c493bcf4"
+      },
+      {
+        "path": "tests/unit_tests/test_train_spec.py",
+        "mode": "100644",
+        "bytes": 4516,
+        "git_blob_sha1": "2f8986705ea20d1ec83997af8383a0dd918899f4"
+      },
+      {
+        "path": "torchtitan/__init__.py",
+        "mode": "100644",
+        "bytes": 451,
+        "git_blob_sha1": "52c3ff3e224ff046c9958c60534b2272fdebf335"
+      },
+      {
+        "path": "torchtitan/components/checkpoint.py",
+        "mode": "100644",
+        "bytes": 33848,
+        "git_blob_sha1": "7a7149a06196b0704c57d3dba026eb40cbb58832"
+      },
+      {
+        "path": "torchtitan/components/dataloader.py",
+        "mode": "100644",
+        "bytes": 5227,
+        "git_blob_sha1": "a1fc08e39fcd7b873d3ff41a1eba5dce6ba71d15"
+      },
+      {
+        "path": "torchtitan/components/ft/__init__.py",
+        "mode": "100644",
+        "bytes": 404,
+        "git_blob_sha1": "308025d39da491e3c1723d8bed1a8e957dfa6e27"
+      },
+      {
+        "path": "torchtitan/components/ft/config/__init__.py",
+        "mode": "100644",
+        "bytes": 345,
+        "git_blob_sha1": "4936e3303e70b102b6f01d265d29050a1c70ea4d"
+      },
+      {
+        "path": "torchtitan/components/ft/config/job_config.py",
+        "mode": "100644",
+        "bytes": 2824,
+        "git_blob_sha1": "df33c049a4cce343be0bc288717ef0058f385833"
+      },
+      {
+        "path": "torchtitan/components/ft/diloco/__init__.py",
+        "mode": "100644",
+        "bytes": 413,
+        "git_blob_sha1": "d99772a2742df644aa5fc66de96e3c57c18fd0b3"
+      },
+      {
+        "path": "torchtitan/components/ft/diloco/protocol.py",
+        "mode": "100644",
+        "bytes": 524,
+        "git_blob_sha1": "15c218ffe224583cef4d50335664cd86d8960797"
+      },
+      {
+        "path": "torchtitan/components/ft/diloco/utils.py",
+        "mode": "100644",
+        "bytes": 5063,
+        "git_blob_sha1": "766ecab64bf4a2f7a1aab35b867ffadbf5ccc820"
+      },
+      {
+        "path": "torchtitan/components/ft/manager.py",
+        "mode": "100644",
+        "bytes": 5985,
+        "git_blob_sha1": "d95470c47dc25babcca0e12efc797c0d260e864f"
+      },
+      {
+        "path": "torchtitan/components/loss.py",
+        "mode": "100644",
+        "bytes": 2839,
+        "git_blob_sha1": "6fb80f39cba96b8ab0cce7cdbc5e72de5554c5a7"
+      },
+      {
+        "path": "torchtitan/components/lr_scheduler.py",
+        "mode": "100644",
+        "bytes": 7997,
+        "git_blob_sha1": "15a3fc6bd1c899e5b1e74c5fef4fb994037206b8"
+      },
+      {
+        "path": "torchtitan/components/metrics.py",
+        "mode": "100644",
+        "bytes": 18623,
+        "git_blob_sha1": "93c1e3b10f854f3af2c90dfcc5613d7a79437251"
+      },
+      {
+        "path": "torchtitan/components/optimizer.py",
+        "mode": "100644",
+        "bytes": 16840,
+        "git_blob_sha1": "5ddc80852acfe84acd608684872bf37b74396d25"
+      },
+      {
+        "path": "torchtitan/components/quantization/__init__.py",
+        "mode": "100644",
+        "bytes": 2599,
+        "git_blob_sha1": "49faf607337755c61bb9d6bca98aac79779e48b7"
+      },
+      {
+        "path": "torchtitan/components/quantization/float8.py",
+        "mode": "100644",
+        "bytes": 9627,
+        "git_blob_sha1": "9b575876e7311b5e021746630e90902ccdee326c"
+      },
+      {
+        "path": "torchtitan/components/quantization/mx.py",
+        "mode": "100644",
+        "bytes": 6848,
+        "git_blob_sha1": "f1c0e09574f7056719203501d48e67a118cd5548"
+      },
+      {
+        "path": "torchtitan/components/quantization/utils.py",
+        "mode": "100644",
+        "bytes": 1002,
+        "git_blob_sha1": "b3ce9ab84dcd546b9ea5f58437d919ce94212751"
+      },
+      {
+        "path": "torchtitan/components/tokenizer.py",
+        "mode": "100644",
+        "bytes": 16947,
+        "git_blob_sha1": "aca2300abe42159fa468ed8ad6f365886ca41469"
+      },
+      {
+        "path": "torchtitan/components/validate.py",
+        "mode": "100644",
+        "bytes": 8192,
+        "git_blob_sha1": "3beae2e2164332d0c5568b2ec8c2b67208510c1d"
+      },
+      {
+        "path": "torchtitan/config/__init__.py",
+        "mode": "100644",
+        "bytes": 970,
+        "git_blob_sha1": "53f390149acf27dc427f5483706b5ed854fd7734"
+      },
+      {
+        "path": "torchtitan/config/job_config.py",
+        "mode": "100644",
+        "bytes": 38974,
+        "git_blob_sha1": "108c38efba7143c57eaf9e814a6e6a9fd9e68217"
+      },
+      {
+        "path": "torchtitan/config/manager.py",
+        "mode": "100644",
+        "bytes": 9986,
+        "git_blob_sha1": "79d95c350e279b1c3d4a420adeb3a83f9aa343af"
+      },
+      {
+        "path": "torchtitan/distributed/__init__.py",
+        "mode": "100644",
+        "bytes": 2949,
+        "git_blob_sha1": "72d129864826a7f3babc20180c5d2e612dbfa578"
+      },
+      {
+        "path": "torchtitan/distributed/activation_checkpoint.py",
+        "mode": "100644",
+        "bytes": 8747,
+        "git_blob_sha1": "c0b550a5c11c1f7daacee846f5ca39ba8c2f6904"
+      },
+      {
+        "path": "torchtitan/distributed/deepep/__init__.py",
+        "mode": "100644",
+        "bytes": 417,
+        "git_blob_sha1": "53001938a8c8507f120e24ca426295fe3eb4af08"
+      },
+      {
+        "path": "torchtitan/distributed/deepep/deepep.py",
+        "mode": "100644",
+        "bytes": 14706,
+        "git_blob_sha1": "9389fac5c5920b0f0521e395f6a5d6dd8e5ff029"
+      },
+      {
+        "path": "torchtitan/distributed/dual_pipe_v.py",
+        "mode": "100644",
+        "bytes": 11708,
+        "git_blob_sha1": "5def0e40e670bb3408bb3c7af2e2c0f27c19ee3f"
+      },
+      {
+        "path": "torchtitan/distributed/expert_parallel.py",
+        "mode": "100644",
+        "bytes": 15114,
+        "git_blob_sha1": "8ee53e754e44784e7c171046335488ef6c7e5640"
+      },
+      {
+        "path": "torchtitan/distributed/parallel_dims.py",
+        "mode": "100644",
+        "bytes": 13909,
+        "git_blob_sha1": "86173ba78a3f3f439927b1b91bee9b36611cc96b"
+      },
+      {
+        "path": "torchtitan/distributed/pipeline_parallel.py",
+        "mode": "100644",
+        "bytes": 19747,
+        "git_blob_sha1": "d9b6d29a09925ce46030d6b1c12786f8328da7ab"
+      },
+      {
+        "path": "torchtitan/distributed/tensor_parallel.py",
+        "mode": "100644",
+        "bytes": 987,
+        "git_blob_sha1": "59fffc86a2bb13ccf3797c7466af1e2a497b3fd0"
+      },
+      {
+        "path": "torchtitan/distributed/utils.py",
+        "mode": "100644",
+        "bytes": 21089,
+        "git_blob_sha1": "7790ab66838bae8d5bece6014cfbeb3f372e9152"
+      },
+      {
+        "path": "torchtitan/experiments/README.md",
+        "mode": "100644",
+        "bytes": 6329,
+        "git_blob_sha1": "53df45dd84494390ad5815b895c1c009e710a5aa"
+      },
+      {
+        "path": "torchtitan/experiments/__init__.py",
+        "mode": "100644",
+        "bytes": 587,
+        "git_blob_sha1": "10f9030c1d4c1c17a896ae93e89543052c9c2b5c"
+      },
+      {
+        "path": "torchtitan/experiments/autoparallel/README.md",
+        "mode": "100644",
+        "bytes": 1593,
+        "git_blob_sha1": "570237b4d9f941b0cc864d24a58bfacf16063181"
+      },
+      {
+        "path": "torchtitan/experiments/autoparallel/deepseek_v3/__init__.py",
+        "mode": "100644",
+        "bytes": 1898,
+        "git_blob_sha1": "b90583c86bcd664d502be677384bb386732ff47a"
+      },
+      {
+        "path": "torchtitan/experiments/autoparallel/deepseek_v3/parallelize_deepseekv3.py",
+        "mode": "100644",
+        "bytes": 17070,
+        "git_blob_sha1": "68adb3c038705ed773c586aeaa075c751dafe4ee"
+      },
+      {
+        "path": "torchtitan/experiments/autoparallel/job_config.py",
+        "mode": "100644",
+        "bytes": 597,
+        "git_blob_sha1": "b481318562f5f0c43ca06fa2027c05f894a1e93d"
+      },
+      {
+        "path": "torchtitan/experiments/autoparallel/llama3/__init__.py",
+        "mode": "100644",
+        "bytes": 1517,
+        "git_blob_sha1": "ea38ac631aca2987571d8042b445f1d5472e6fc3"
+      },
+      {
+        "path": "torchtitan/experiments/autoparallel/llama3/parallelize_llama.py",
+        "mode": "100644",
+        "bytes": 6005,
+        "git_blob_sha1": "27149f67f072928a7cb1f07bbac494f45f8576a2"
+      },
+      {
+        "path": "torchtitan/experiments/autoparallel/local_map_deepseek_v3/__init__.py",
+        "mode": "100644",
+        "bytes": 2112,
+        "git_blob_sha1": "fdd8435ebc6d325b502741ee96b73887306baa57"
+      },
+      {
+        "path": "torchtitan/experiments/autoparallel/local_map_deepseek_v3/args.py",
+        "mode": "100644",
+        "bytes": 1295,
+        "git_blob_sha1": "7f1f84f45a542d363aebbffef613383546856156"
+      },
+      {
+        "path": "torchtitan/experiments/autoparallel/local_map_deepseek_v3/model.py",
+        "mode": "100644",
+        "bytes": 655,
+        "git_blob_sha1": "f4915fb7089a859ef2c0c177f1d3f7bac9735259"
+      },
+      {
+        "path": "torchtitan/experiments/autoparallel/local_map_deepseek_v3/parallelize_deepseekv3.py",
+        "mode": "100644",
+        "bytes": 6748,
+        "git_blob_sha1": "eb400484f6bd07317f2e7783219ec6d1d02a46f4"
+      },
+      {
+        "path": "torchtitan/experiments/autoparallel/tests/__init__.py",
+        "mode": "100644",
+        "bytes": 208,
+        "git_blob_sha1": "2e41cd717f6a439a9c08d76a9d0e4a54e190fc5a"
+      },
+      {
+        "path": "torchtitan/experiments/autoparallel/tests/integration_tests.py",
+        "mode": "100644",
+        "bytes": 2825,
+        "git_blob_sha1": "8425d2325459271e7fdcc22e2b1d10a9bbbe159c"
+      },
+      {
+        "path": "torchtitan/experiments/compiler_toolkit/README.md",
+        "mode": "100644",
+        "bytes": 4352,
+        "git_blob_sha1": "620911ce602cc9155693d2032d929950880887e5"
+      },
+      {
+        "path": "torchtitan/experiments/compiler_toolkit/common_utils.py",
+        "mode": "100644",
+        "bytes": 2016,
+        "git_blob_sha1": "2b2a1f52441df0003b2076b181d63839ba8b0a65"
+      },
+      {
+        "path": "torchtitan/experiments/compiler_toolkit/cudagraph.py",
+        "mode": "100644",
+        "bytes": 5996,
+        "git_blob_sha1": "d008e5d45566dc6cd96ddde943f02ce65a6bd52c"
+      },
+      {
+        "path": "torchtitan/experiments/compiler_toolkit/deepseek_v3/__init__.py",
+        "mode": "100644",
+        "bytes": 1384,
+        "git_blob_sha1": "1c660f1a3a0c08530bcbf37549b20f47fb896ed3"
+      },
+      {
+        "path": "torchtitan/experiments/compiler_toolkit/deepseek_v3/parallelize.py",
+        "mode": "100644",
+        "bytes": 3399,
+        "git_blob_sha1": "011bbe402a13674e1b9e8c14df236e990b5031c4"
+      },
+      {
+        "path": "torchtitan/experiments/compiler_toolkit/graph_utils.py",
+        "mode": "100644",
+        "bytes": 13298,
+        "git_blob_sha1": "551bf695c5b526c6f88f461839dd49ac85cd11e9"
+      },
+      {
+        "path": "torchtitan/experiments/compiler_toolkit/job_config.py",
+        "mode": "100644",
+        "bytes": 618,
+        "git_blob_sha1": "ec5829a6c93cc94409d32f120ec70a2adb98916b"
+      },
+      {
+        "path": "torchtitan/experiments/compiler_toolkit/llama3/__init__.py",
+        "mode": "100644",
+        "bytes": 1291,
+        "git_blob_sha1": "a3c3acf3b41fd9e6e4637ad55df65afb1a406a9c"
+      },
+      {
+        "path": "torchtitan/experiments/compiler_toolkit/llama3/parallelize.py",
+        "mode": "100644",
+        "bytes": 2877,
+        "git_blob_sha1": "68fa7443f4cc2a93649c44a64e81d31eb4709231"
+      },
+      {
+        "path": "torchtitan/experiments/compiler_toolkit/passes.py",
+        "mode": "100644",
+        "bytes": 3940,
+        "git_blob_sha1": "5657eb2b2bc2857d5d3c1ff6b3ecc5de5e6f1387"
+      },
+      {
+        "path": "torchtitan/experiments/compiler_toolkit/scripts/check_numerics.py",
+        "mode": "100644",
+        "bytes": 3186,
+        "git_blob_sha1": "06c1717957e4af5331b57f0dede701bba7856f96"
+      },
+      {
+        "path": "torchtitan/experiments/compiler_toolkit/tests/__init__.py",
+        "mode": "100644",
+        "bytes": 208,
+        "git_blob_sha1": "2e41cd717f6a439a9c08d76a9d0e4a54e190fc5a"
+      },
+      {
+        "path": "torchtitan/experiments/compiler_toolkit/tests/integration_tests.py",
+        "mode": "100644",
+        "bytes": 7678,
+        "git_blob_sha1": "9527d7dd23b7606ca940030a589d2e9c07e82f60"
+      },
+      {
+        "path": "torchtitan/experiments/compiler_toolkit/tests/numerics_utils.py",
+        "mode": "100644",
+        "bytes": 7515,
+        "git_blob_sha1": "0d7741b1a2ac3c322a05f819c33587d72b8e5063"
+      },
+      {
+        "path": "torchtitan/experiments/compiler_toolkit/tests/test_numerics.py",
+        "mode": "100644",
+        "bytes": 3360,
+        "git_blob_sha1": "1421ca3bca55fba3cf41e89eb59494b862b93583"
+      },
+      {
+        "path": "torchtitan/experiments/compiler_toolkit/train.py",
+        "mode": "100644",
+        "bytes": 876,
+        "git_blob_sha1": "7b0d58aa5afbb83ac34d23055eaf376da1a67a6e"
+      },
+      {
+        "path": "torchtitan/experiments/forge/README.md",
+        "mode": "100644",
+        "bytes": 1304,
+        "git_blob_sha1": "83f0e4eb96aaf9bd6cbb429ae07cc2790107a2b0"
+      },
+      {
+        "path": "torchtitan/experiments/forge/__init__.py",
+        "mode": "100644",
+        "bytes": 426,
+        "git_blob_sha1": "1654959ceea30cf7eab6f9419e6e23ddecba5506"
+      },
+      {
+        "path": "torchtitan/experiments/forge/engine.py",
+        "mode": "100644",
+        "bytes": 9250,
+        "git_blob_sha1": "e9818ba19f85ae36ac94512d7371f2ea7a2cfcf9"
+      },
+      {
+        "path": "torchtitan/experiments/forge/example_train.py",
+        "mode": "100644",
+        "bytes": 13510,
+        "git_blob_sha1": "6530eb18bb9251c9e5d837b3791753a40b706437"
+      },
+      {
+        "path": "torchtitan/experiments/forge/job_config.py",
+        "mode": "100644",
+        "bytes": 1828,
+        "git_blob_sha1": "efc6e6c074463ed859b6c9118a121a91cf156ba8"
+      },
+      {
+        "path": "torchtitan/experiments/forge/train_spec.py",
+        "mode": "100644",
+        "bytes": 2788,
+        "git_blob_sha1": "f9ad1d65f35cc37e8140ff5c815b388159e6648b"
+      },
+      {
+        "path": "torchtitan/experiments/ft/train.py",
+        "mode": "100644",
+        "bytes": 1825,
+        "git_blob_sha1": "891f6c555452999bee6657612c31d8228c0a5b36"
+      },
+      {
+        "path": "torchtitan/experiments/gpt_oss/README.md",
+        "mode": "100644",
+        "bytes": 400,
+        "git_blob_sha1": "a8283ab7b6869e12ccc2be9c007009b8fac01c58"
+      },
+      {
+        "path": "torchtitan/experiments/gpt_oss/__init__.py",
+        "mode": "100644",
+        "bytes": 2688,
+        "git_blob_sha1": "0ebc20645f09090a83852bbb7ace88c7cfc2cd46"
+      },
+      {
+        "path": "torchtitan/experiments/gpt_oss/infra/expert_parallel.py",
+        "mode": "100644",
+        "bytes": 2480,
+        "git_blob_sha1": "1e8054a481b57c40f022e368cc5325fb86bf07a2"
+      },
+      {
+        "path": "torchtitan/experiments/gpt_oss/infra/parallelize.py",
+        "mode": "100644",
+        "bytes": 11569,
+        "git_blob_sha1": "4768dab6597c43b76c7c07e5bc03b9ea391b515a"
+      },
+      {
+        "path": "torchtitan/experiments/gpt_oss/model/args.py",
+        "mode": "100644",
+        "bytes": 3696,
+        "git_blob_sha1": "af4c51eadcf1fd7d3ffe34ead369eef571a1312c"
+      },
+      {
+        "path": "torchtitan/experiments/gpt_oss/model/model.py",
+        "mode": "100644",
+        "bytes": 13833,
+        "git_blob_sha1": "1fcd12eaa992260cfabc5b6ebcffa083245ca2c0"
+      },
+      {
+        "path": "torchtitan/experiments/gpt_oss/model/moe.py",
+        "mode": "100644",
+        "bytes": 9443,
+        "git_blob_sha1": "94cd2667615f9916bf47ff1b76fc18e52b63d195"
+      },
+      {
+        "path": "torchtitan/experiments/gpt_oss/model/state_dict_adapter.py",
+        "mode": "100644",
+        "bytes": 5163,
+        "git_blob_sha1": "ca85789baf6d20f7ae3d42ec2a85bdc3f4fa1f2e"
+      },
+      {
+        "path": "torchtitan/experiments/gpt_oss/train_configs/debug_model.toml",
+        "mode": "100644",
+        "bytes": 1948,
+        "git_blob_sha1": "82b9d0e2edd0beef7f8bfaefdd4fea8e3e5c3267"
+      },
+      {
+        "path": "torchtitan/experiments/moe_symm_mem_kernels/combine.py",
+        "mode": "100644",
+        "bytes": 11046,
+        "git_blob_sha1": "34d38e9f1b63ea836b44623e6bd0900eea8a8445"
+      },
+      {
+        "path": "torchtitan/experiments/moe_symm_mem_kernels/dispatch.py",
+        "mode": "100644",
+        "bytes": 10250,
+        "git_blob_sha1": "118c487ae8716e75062922c244154cffe89eeb51"
+      },
+      {
+        "path": "torchtitan/experiments/rl/README.md",
+        "mode": "100644",
+        "bytes": 540,
+        "git_blob_sha1": "72b3d2ad11650fb269cd5c82bbf9c3f2f9123053"
+      },
+      {
+        "path": "torchtitan/experiments/rl/unified/README.md",
+        "mode": "100644",
+        "bytes": 4215,
+        "git_blob_sha1": "27550e977cd2b85c004faf7c115c74047697c00f"
+      },
+      {
+        "path": "torchtitan/experiments/rl/unified/__init__.py",
+        "mode": "100644",
+        "bytes": 3544,
+        "git_blob_sha1": "430df3f268ad418712f19053efc3ec79a67f5e6d"
+      },
+      {
+        "path": "torchtitan/experiments/rl/unified/actors/generator.py",
+        "mode": "100644",
+        "bytes": 16544,
+        "git_blob_sha1": "45d89095b77001ff902e2107044c0f0d972f87fd"
+      },
+      {
+        "path": "torchtitan/experiments/rl/unified/actors/trainer.py",
+        "mode": "100644",
+        "bytes": 4595,
+        "git_blob_sha1": "9ffb9f0f0a762a48efa93dead62a53517ad7b338"
+      },
+      {
+        "path": "torchtitan/experiments/rl/unified/infer.py",
+        "mode": "100755",
+        "bytes": 3560,
+        "git_blob_sha1": "43153fb70e6fabda68af90a5edc5972ed7837517"
+      },
+      {
+        "path": "torchtitan/experiments/rl/unified/infra/parallelism_utils.py",
+        "mode": "100644",
+        "bytes": 4738,
+        "git_blob_sha1": "cc57b5a85f0e34fa868731791573a733c0a15ae5"
+      },
+      {
+        "path": "torchtitan/experiments/rl/unified/infra/parallelize.py",
+        "mode": "100644",
+        "bytes": 5649,
+        "git_blob_sha1": "8cbeeed783fe5a5754e72ed033c9644d30ce7eb2"
+      },
+      {
+        "path": "torchtitan/experiments/rl/unified/models/attention.py",
+        "mode": "100644",
+        "bytes": 2728,
+        "git_blob_sha1": "1a03b882cb19ad17bcb4dcfd9780e3022c1e3142"
+      },
+      {
+        "path": "torchtitan/experiments/rl/unified/models/utils.py",
+        "mode": "100644",
+        "bytes": 6281,
+        "git_blob_sha1": "0e5d6cde52e77c51f3ccd7109b509e546c2567e6"
+      },
+      {
+        "path": "torchtitan/experiments/rl/unified/models/vllm_wrapper.py",
+        "mode": "100644",
+        "bytes": 11841,
+        "git_blob_sha1": "f3ae7f348aacca87a5ea66ea31dd62f8e1c9c58e"
+      },
+      {
+        "path": "torchtitan/experiments/rl/unified/simple_rl_multiprocess.py",
+        "mode": "100644",
+        "bytes": 6056,
+        "git_blob_sha1": "3e914f3778aceb5786d8071371f20e2218e2bee7"
+      },
+      {
+        "path": "torchtitan/experiments/rl/vllm_compat/README.md",
+        "mode": "100644",
+        "bytes": 8034,
+        "git_blob_sha1": "bf56f4afbea194cb68dc7c3cd9bcc6cb28bdbcfd"
+      },
+      {
+        "path": "torchtitan/experiments/rl/vllm_compat/__init__.py",
+        "mode": "100644",
+        "bytes": 875,
+        "git_blob_sha1": "b86721fba5dc9a808ad796137b01a578733a7fd0"
+      },
+      {
+        "path": "torchtitan/experiments/rl/vllm_compat/batch_invariant_backward.py",
+        "mode": "100644",
+        "bytes": 12976,
+        "git_blob_sha1": "faccf8265d6445a814d25829c65cf6ab4d94199d"
+      },
+      {
+        "path": "torchtitan/experiments/rl/vllm_compat/models/__init__.py",
+        "mode": "100644",
+        "bytes": 421,
+        "git_blob_sha1": "2e7a5fa6afb8975f74e609a02a6cdada0a5e9771"
+      },
+      {
+        "path": "torchtitan/experiments/rl/vllm_compat/models/attention.py",
+        "mode": "100644",
+        "bytes": 7744,
+        "git_blob_sha1": "3bcbe3071afe853583bda983c9d0a57d42113379"
+      },
+      {
+        "path": "torchtitan/experiments/rl/vllm_compat/models/qwen3/__init__.py",
+        "mode": "100644",
+        "bytes": 373,
+        "git_blob_sha1": "10f49db8b5489869a211b1bcabe9e4bd9e3ec4c8"
+      },
+      {
+        "path": "torchtitan/experiments/rl/vllm_compat/models/qwen3/model_vllm_compat.py",
+        "mode": "100644",
+        "bytes": 12604,
+        "git_blob_sha1": "2c9742b1facfa86aa64064d21a010ab07160e54a"
+      },
+      {
+        "path": "torchtitan/experiments/rl/vllm_compat/simple_rl.py",
+        "mode": "100644",
+        "bytes": 42418,
+        "git_blob_sha1": "5e1fdd486b5e567ea6037e044da74e80bb1b1f22"
+      },
+      {
+        "path": "torchtitan/experiments/rl/vllm_compat/tests/__init__.py",
+        "mode": "100644",
+        "bytes": 261,
+        "git_blob_sha1": "138d5fc95ea4bc455eb70228e4c75756d9ac68d2"
+      },
+      {
+        "path": "torchtitan/experiments/rl/vllm_compat/tests/test_batch_invariant_backward.py",
+        "mode": "100644",
+        "bytes": 5123,
+        "git_blob_sha1": "ddf8b01514f7c06068080a39143d750b2fc2bcfe"
+      },
+      {
+        "path": "torchtitan/experiments/rl/vllm_compat/tests/test_exact_determinism.py",
+        "mode": "100644",
+        "bytes": 5786,
+        "git_blob_sha1": "2a9863ab2f90a5c1def207d64b5b2db9677dc987"
+      },
+      {
+        "path": "torchtitan/experiments/rl/vllm_compat/weights/README.md",
+        "mode": "100644",
+        "bytes": 3396,
+        "git_blob_sha1": "abaccd165b4d45b6a497eda6df631af32002184e"
+      },
+      {
+        "path": "torchtitan/experiments/rl/vllm_compat/weights/__init__.py",
+        "mode": "100644",
+        "bytes": 387,
+        "git_blob_sha1": "c64a48688ebf8ab8783f1f34db94e8089c0feae5"
+      },
+      {
+        "path": "torchtitan/experiments/rl/vllm_compat/weights/converter.py",
+        "mode": "100644",
+        "bytes": 8900,
+        "git_blob_sha1": "092af9c37db0e04c1110284f2f15e3aa0d881fa8"
+      },
+      {
+        "path": "torchtitan/experiments/rl/vllm_compat/weights_vllm_compat.py",
+        "mode": "100644",
+        "bytes": 4866,
+        "git_blob_sha1": "ed3293af78c5539fdaba557154fd1faf0c759741"
+      },
+      {
+        "path": "torchtitan/experiments/simple_fsdp/README.md",
+        "mode": "100644",
+        "bytes": 4070,
+        "git_blob_sha1": "a1d40cf2b162d4724e0dac2a90c23ed88bf25d3f"
+      },
+      {
+        "path": "torchtitan/experiments/simple_fsdp/backend.py",
+        "mode": "100644",
+        "bytes": 6528,
+        "git_blob_sha1": "7fc9d13bf47745c6a2edacdd8ed114ef35b44cb7"
+      },
+      {
+        "path": "torchtitan/experiments/simple_fsdp/deepseek_v3/__init__.py",
+        "mode": "100644",
+        "bytes": 1328,
+        "git_blob_sha1": "a6b2da0252d33f682263beecf17c6b07e265df69"
+      },
+      {
+        "path": "torchtitan/experiments/simple_fsdp/deepseek_v3/model.py",
+        "mode": "100644",
+        "bytes": 663,
+        "git_blob_sha1": "83c9fde5615e91e7876d5f3d08d0149d8645a64d"
+      },
+      {
+        "path": "torchtitan/experiments/simple_fsdp/deepseek_v3/parallelize.py",
+        "mode": "100644",
+        "bytes": 7888,
+        "git_blob_sha1": "3e2209dd6a4484a33d5b48f5508d74651ba3e7c7"
+      },
+      {
+        "path": "torchtitan/experiments/simple_fsdp/job_config.py",
+        "mode": "100644",
+        "bytes": 625,
+        "git_blob_sha1": "f752fa1170add3c2fe48dafbcadb9d1401fd197d"
+      },
+      {
+        "path": "torchtitan/experiments/simple_fsdp/llama3/__init__.py",
+        "mode": "100644",
+        "bytes": 1249,
+        "git_blob_sha1": "94ea27f40623e3480b51a96a3900a2883e7a053d"
+      },
+      {
+        "path": "torchtitan/experiments/simple_fsdp/llama3/model.py",
+        "mode": "100644",
+        "bytes": 620,
+        "git_blob_sha1": "b0c11f9a4404a7e605a21b098cd419e458594d5c"
+      },
+      {
+        "path": "torchtitan/experiments/simple_fsdp/llama3/parallelize.py",
+        "mode": "100644",
+        "bytes": 6809,
+        "git_blob_sha1": "d64a8b79fcc1bc77ffec05485612aa78d374aad3"
+      },
+      {
+        "path": "torchtitan/experiments/simple_fsdp/reshard_after_forward.py",
+        "mode": "100644",
+        "bytes": 3371,
+        "git_blob_sha1": "dac010bfcdba5992c9b61664d5ec45f5eed853f7"
+      },
+      {
+        "path": "torchtitan/experiments/simple_fsdp/simple_fsdp.py",
+        "mode": "100644",
+        "bytes": 12675,
+        "git_blob_sha1": "6597c45f9db933f1644e73cc2270b7575eb36523"
+      },
+      {
+        "path": "torchtitan/experiments/simple_fsdp/tests/__init__.py",
+        "mode": "100644",
+        "bytes": 208,
+        "git_blob_sha1": "2e41cd717f6a439a9c08d76a9d0e4a54e190fc5a"
+      },
+      {
+        "path": "torchtitan/experiments/simple_fsdp/tests/integration_tests.py",
+        "mode": "100755",
+        "bytes": 13206,
+        "git_blob_sha1": "c3cee7b52f714b0e8ca793456b993e93f4284152"
+      },
+      {
+        "path": "torchtitan/experiments/simple_fsdp/tests/test_numerics.py",
+        "mode": "100644",
+        "bytes": 6038,
+        "git_blob_sha1": "aaf94a502359c9822e9b32e286ed27eb81f1ddf2"
+      },
+      {
+        "path": "torchtitan/experiments/torchcomms/README.md",
+        "mode": "100644",
+        "bytes": 2625,
+        "git_blob_sha1": "06131f07c3a894a2ab9c90aaccbef616e9a1e049"
+      },
+      {
+        "path": "torchtitan/experiments/torchcomms/asserts/images/loss_curves.png",
+        "mode": "100644",
+        "bytes": 156447,
+        "git_blob_sha1": "33cf95556544d152843f9cdf0df0442831c0f625"
+      },
+      {
+        "path": "torchtitan/experiments/torchcomms/integration_tests.py",
+        "mode": "100755",
+        "bytes": 3045,
+        "git_blob_sha1": "5df527a06460e04fcd6155fb986c2adae07ab1c4"
+      },
+      {
+        "path": "torchtitan/experiments/torchcomms/parallel_dims.py",
+        "mode": "100644",
+        "bytes": 11098,
+        "git_blob_sha1": "fd8b860e3466eae2827b7220c810e51f2489dd0c"
+      },
+      {
+        "path": "torchtitan/experiments/torchcomms/requirements.txt",
+        "mode": "100644",
+        "bytes": 70,
+        "git_blob_sha1": "6904a7756ad4651598be04852f1e1a35245d2951"
+      },
+      {
+        "path": "torchtitan/experiments/torchcomms/train.py",
+        "mode": "100644",
+        "bytes": 1705,
+        "git_blob_sha1": "108bd5b2a0e51afc052cc7fcffd63eeee96362f7"
+      },
+      {
+        "path": "torchtitan/experiments/transformers_modeling_backend/README.md",
+        "mode": "100644",
+        "bytes": 2046,
+        "git_blob_sha1": "fb70d03a1ffdef6d7b6bb5fb49021390d6b506df"
+      },
+      {
+        "path": "torchtitan/experiments/transformers_modeling_backend/__init__.py",
+        "mode": "100644",
+        "bytes": 1669,
+        "git_blob_sha1": "aec28a0bddb77aef07c205ab8540f7bfeec707bc"
+      },
+      {
+        "path": "torchtitan/experiments/transformers_modeling_backend/configs/debug_model.toml",
+        "mode": "100644",
+        "bytes": 2122,
+        "git_blob_sha1": "0775ead39be72696d63d812278f029a4341c286f"
+      },
+      {
+        "path": "torchtitan/experiments/transformers_modeling_backend/configs/full.toml",
+        "mode": "100644",
+        "bytes": 2070,
+        "git_blob_sha1": "34ec994fb16406e62069536aac4a9cc868d0c0f2"
+      },
+      {
+        "path": "torchtitan/experiments/transformers_modeling_backend/infra/parallelize.py",
+        "mode": "100644",
+        "bytes": 17577,
+        "git_blob_sha1": "fcdb31f27d446c7ba28dc5503f50f95d53fe1772"
+      },
+      {
+        "path": "torchtitan/experiments/transformers_modeling_backend/infra/pipeline.py",
+        "mode": "100644",
+        "bytes": 16279,
+        "git_blob_sha1": "f27f884014145e13157a09bcb1f5ea490582ab79"
+      },
+      {
+        "path": "torchtitan/experiments/transformers_modeling_backend/job_config.py",
+        "mode": "100644",
+        "bytes": 480,
+        "git_blob_sha1": "f3b1667798893431539b9d65bffe62989250d781"
+      },
+      {
+        "path": "torchtitan/experiments/transformers_modeling_backend/model/args.py",
+        "mode": "100644",
+        "bytes": 7877,
+        "git_blob_sha1": "25ab328f156338b6f6b939544e87fcf72c686b2b"
+      },
+      {
+        "path": "torchtitan/experiments/transformers_modeling_backend/model/model.py",
+        "mode": "100644",
+        "bytes": 20662,
+        "git_blob_sha1": "b88fffc54b2e68dae568b6100a43a7dbf5652c63"
+      },
+      {
+        "path": "torchtitan/experiments/transformers_modeling_backend/tests/integration_tests.py",
+        "mode": "100644",
+        "bytes": 2469,
+        "git_blob_sha1": "35df7bb86adea4d26b5fcfe6aef8fec5bfa1537c"
+      },
+      {
+        "path": "torchtitan/experiments/vlm/README.md",
+        "mode": "100644",
+        "bytes": 3196,
+        "git_blob_sha1": "3e9d1215608e1b608ea48ed8b2484555a38d1832"
+      },
+      {
+        "path": "torchtitan/experiments/vlm/__init__.py",
+        "mode": "100644",
+        "bytes": 2000,
+        "git_blob_sha1": "49e3d89e72cde7c5ac6876f513a919dad66cbce4"
+      },
+      {
+        "path": "torchtitan/experiments/vlm/datasets/mm_collator_nld.py",
+        "mode": "100644",
+        "bytes": 7853,
+        "git_blob_sha1": "f9a4dc99dd64c84054b43755bcdbaa6f553bdce5"
+      },
+      {
+        "path": "torchtitan/experiments/vlm/datasets/mm_datasets.py",
+        "mode": "100644",
+        "bytes": 15384,
+        "git_blob_sha1": "2234496983ed735ea820302a6817085060862753"
+      },
+      {
+        "path": "torchtitan/experiments/vlm/datasets/utils/image.py",
+        "mode": "100644",
+        "bytes": 10295,
+        "git_blob_sha1": "ecc6e0545feb36835abe51a6839d3d084470f6b3"
+      },
+      {
+        "path": "torchtitan/experiments/vlm/datasets/utils/packing.py",
+        "mode": "100644",
+        "bytes": 4268,
+        "git_blob_sha1": "4a3490f2f53a49dc876518b25abe9f6ea8dbba32"
+      },
+      {
+        "path": "torchtitan/experiments/vlm/datasets/utils/text.py",
+        "mode": "100644",
+        "bytes": 4460,
+        "git_blob_sha1": "2a18721375ec2ba9bafe950ece2810a817130b7f"
+      },
+      {
+        "path": "torchtitan/experiments/vlm/infra/loss.py",
+        "mode": "100644",
+        "bytes": 4852,
+        "git_blob_sha1": "7a3a490fb79ecef862a5e777bb9727e31f5c0641"
+      },
+      {
+        "path": "torchtitan/experiments/vlm/infra/parallelize.py",
+        "mode": "100644",
+        "bytes": 7254,
+        "git_blob_sha1": "d87070bee645be274291bb0abc20b11723391a74"
+      },
+      {
+        "path": "torchtitan/experiments/vlm/job_config.py",
+        "mode": "100644",
+        "bytes": 1120,
+        "git_blob_sha1": "ba0c10a2b8bf5758734e7c7cd287102abcfe93eb"
+      },
+      {
+        "path": "torchtitan/experiments/vlm/model/args.py",
+        "mode": "100644",
+        "bytes": 1810,
+        "git_blob_sha1": "49ba31246b2876177818410d855f82ad24c33a30"
+      },
+      {
+        "path": "torchtitan/experiments/vlm/model/model.py",
+        "mode": "100644",
+        "bytes": 4629,
+        "git_blob_sha1": "0f868cb93c434d01e0b5f87f21a050b0927cdd7f"
+      },
+      {
+        "path": "torchtitan/experiments/vlm/model/siglip2.py",
+        "mode": "100644",
+        "bytes": 9226,
+        "git_blob_sha1": "69278350d118c2f074f8f5fa48410af4248c220d"
+      },
+      {
+        "path": "torchtitan/experiments/vlm/requirements-vlm.txt",
+        "mode": "120000",
+        "bytes": 40,
+        "git_blob_sha1": "7e6a889532a6106f8d429dfdf8342508a54abc7c"
+      },
+      {
+        "path": "torchtitan/experiments/vlm/tests/integration_tests.py",
+        "mode": "100644",
+        "bytes": 2164,
+        "git_blob_sha1": "9eade05e475e167769bbc3a732da28f3f17a9855"
+      },
+      {
+        "path": "torchtitan/experiments/vlm/train_configs/debug_model.toml",
+        "mode": "100644",
+        "bytes": 1801,
+        "git_blob_sha1": "256e713fc4a1029493a2bb8be6445dc94bab1a1c"
+      },
+      {
+        "path": "torchtitan/hf_datasets/__init__.py",
+        "mode": "100644",
+        "bytes": 401,
+        "git_blob_sha1": "1ffeb307aed107738cba8d9606e6970a2ff4090b"
+      },
+      {
+        "path": "torchtitan/hf_datasets/text_datasets.py",
+        "mode": "100644",
+        "bytes": 8573,
+        "git_blob_sha1": "586abf2bce53b674f53751667e05bc1c6cf711ca"
+      },
+      {
+        "path": "torchtitan/models/README.md",
+        "mode": "100644",
+        "bytes": 6460,
+        "git_blob_sha1": "456fe14b230f8d2869db4cc4c48825ba963665da"
+      },
+      {
+        "path": "torchtitan/models/__init__.py",
+        "mode": "100644",
+        "bytes": 312,
+        "git_blob_sha1": "f4afa71d97b3ee696f4e05affcfb948f5f1fd168"
+      },
+      {
+        "path": "torchtitan/models/attention.py",
+        "mode": "100644",
+        "bytes": 10979,
+        "git_blob_sha1": "b04a6a136e109f6819221aae4742dead847c97d6"
+      },
+      {
+        "path": "torchtitan/models/deepseek_v3/README.md",
+        "mode": "100644",
+        "bytes": 1745,
+        "git_blob_sha1": "76ca1f1bc388d83d5529d677145faf5c966759a0"
+      },
+      {
+        "path": "torchtitan/models/deepseek_v3/__init__.py",
+        "mode": "100644",
+        "bytes": 4947,
+        "git_blob_sha1": "31e450eb04e4e2d3028b8bad4ecd90e476c07684"
+      },
+      {
+        "path": "torchtitan/models/deepseek_v3/infra/parallelize.py",
+        "mode": "100644",
+        "bytes": 12247,
+        "git_blob_sha1": "374df4415789c45f596c86c80acfc30196c5e56c"
+      },
+      {
+        "path": "torchtitan/models/deepseek_v3/model/args.py",
+        "mode": "100644",
+        "bytes": 4516,
+        "git_blob_sha1": "f880a53384c5e0c32da84bb83c7c1f7feffaf412"
+      },
+      {
+        "path": "torchtitan/models/deepseek_v3/model/model.py",
+        "mode": "100644",
+        "bytes": 19927,
+        "git_blob_sha1": "fc846d4098ee521e4b850bea6fa14da804d7ab85"
+      },
+      {
+        "path": "torchtitan/models/deepseek_v3/model/state_dict_adapter.py",
+        "mode": "100644",
+        "bytes": 9423,
+        "git_blob_sha1": "7fd6743600e9abf93ccc30802c25ce3cc6427580"
+      },
+      {
+        "path": "torchtitan/models/deepseek_v3/train_configs/debug_model.toml",
+        "mode": "100644",
+        "bytes": 1961,
+        "git_blob_sha1": "1951cc43503574138e9208442c626c01007834bc"
+      },
+      {
+        "path": "torchtitan/models/deepseek_v3/train_configs/deepseek_v3_16b.toml",
+        "mode": "100644",
+        "bytes": 1920,
+        "git_blob_sha1": "00ec53310e5ea2d5b368b5364b889f5c1b94ede3"
+      },
+      {
+        "path": "torchtitan/models/deepseek_v3/train_configs/deepseek_v3_671b.toml",
+        "mode": "100644",
+        "bytes": 1926,
+        "git_blob_sha1": "dc2a0ef7cfad23c6af5b79f4e47622c425458732"
+      },
+      {
+        "path": "torchtitan/models/flux/README.md",
+        "mode": "100644",
+        "bytes": 1930,
+        "git_blob_sha1": "aa83b845dbf24505f66d275a851b904a726182e5"
+      },
+      {
+        "path": "torchtitan/models/flux/__init__.py",
+        "mode": "100644",
+        "bytes": 3412,
+        "git_blob_sha1": "d5ec94b1d6c25d368801aaaaee6b57bfa7599412"
+      },
+      {
+        "path": "torchtitan/models/flux/flux_datasets.py",
+        "mode": "100644",
+        "bytes": 15734,
+        "git_blob_sha1": "5b6492dff1297e8379c51219c4bb33f1087028d4"
+      },
+      {
+        "path": "torchtitan/models/flux/inference/infer.py",
+        "mode": "100644",
+        "bytes": 3468,
+        "git_blob_sha1": "bffdb2a2e7596f215dd01fb31bafa7940e382b91"
+      },
+      {
+        "path": "torchtitan/models/flux/inference/prompts.txt",
+        "mode": "100644",
+        "bytes": 1811,
+        "git_blob_sha1": "23a76c5a34303fde5eeb187be64eac1d060c910c"
+      },
+      {
+        "path": "torchtitan/models/flux/inference/sampling.py",
+        "mode": "100644",
+        "bytes": 9112,
+        "git_blob_sha1": "5ee48ab60f409a7ad5e0a72bbb15179d365a2429"
+      },
+      {
+        "path": "torchtitan/models/flux/infra/parallelize.py",
+        "mode": "100644",
+        "bytes": 6262,
+        "git_blob_sha1": "c12e6b0c78f5f48e30355b5908df420f5cf54781"
+      },
+      {
+        "path": "torchtitan/models/flux/job_config.py",
+        "mode": "100644",
+        "bytes": 3141,
+        "git_blob_sha1": "60422de2ee51b080c47953ddb69a72fb651fd594"
+      },
+      {
+        "path": "torchtitan/models/flux/model/args.py",
+        "mode": "100644",
+        "bytes": 1229,
+        "git_blob_sha1": "5b8506e27c0429988d7b52c86c8266d4fc0d034b"
+      },
+      {
+        "path": "torchtitan/models/flux/model/autoencoder.py",
+        "mode": "100644",
+        "bytes": 13274,
+        "git_blob_sha1": "9ca46dff9692d0a571b5a39ccb33312db9c7c7da"
+      },
+      {
+        "path": "torchtitan/models/flux/model/hf_embedder.py",
+        "mode": "100644",
+        "bytes": 2622,
+        "git_blob_sha1": "89bed4d24863ee1f35ef6d15f45f85d0ebef5230"
+      },
+      {
+        "path": "torchtitan/models/flux/model/layers.py",
+        "mode": "100644",
+        "bytes": 13105,
+        "git_blob_sha1": "30ba52d3a3dd6139108736166c90aea0bd7c955f"
+      },
+      {
+        "path": "torchtitan/models/flux/model/model.py",
+        "mode": "100644",
+        "bytes": 4600,
+        "git_blob_sha1": "d0f559287128cf38f704306e52a5c7b793eb72a4"
+      },
+      {
+        "path": "torchtitan/models/flux/model/state_dict_adapter.py",
+        "mode": "100644",
+        "bytes": 13773,
+        "git_blob_sha1": "2526bcd521737f7c736d3e79de6d6e01781f5bd0"
+      },
+      {
+        "path": "torchtitan/models/flux/requirements-flux.txt",
+        "mode": "120000",
+        "bytes": 41,
+        "git_blob_sha1": "3b6010dc51934c9810269d58ac7d66d5d939f302"
+      },
+      {
+        "path": "torchtitan/models/flux/run_infer.sh",
+        "mode": "100755",
+        "bytes": 843,
+        "git_blob_sha1": "bf1b4aa5a6a095e944adaaae728158646b857a79"
+      },
+      {
+        "path": "torchtitan/models/flux/run_train.sh",
+        "mode": "100755",
+        "bytes": 746,
+        "git_blob_sha1": "2661e026912cc7f6b4fcceaf54e8a4b026a66068"
+      },
+      {
+        "path": "torchtitan/models/flux/tokenizer.py",
+        "mode": "100644",
+        "bytes": 6089,
+        "git_blob_sha1": "06fbde2bbb7cb8a4a8cd8a5856f62fb7e2aea8e6"
+      },
+      {
+        "path": "torchtitan/models/flux/train.py",
+        "mode": "100644",
+        "bytes": 7112,
+        "git_blob_sha1": "b6fea6dbe78e5c020c78c7f1d35eddb936cf620d"
+      },
+      {
+        "path": "torchtitan/models/flux/train_configs/debug_model.toml",
+        "mode": "100644",
+        "bytes": 1882,
+        "git_blob_sha1": "b943925c1c5bc13741fab39904c095a00a61e954"
+      },
+      {
+        "path": "torchtitan/models/flux/train_configs/flux_dev_model.toml",
+        "mode": "100644",
+        "bytes": 1650,
+        "git_blob_sha1": "4bb90a1bf7850f911ab4063189f4a7818958565f"
+      },
+      {
+        "path": "torchtitan/models/flux/train_configs/flux_schnell_model.toml",
+        "mode": "100644",
+        "bytes": 1657,
+        "git_blob_sha1": "ff680ab4da2078c247605a7c480fbc7181e34097"
+      },
+      {
+        "path": "torchtitan/models/flux/utils.py",
+        "mode": "100644",
+        "bytes": 6099,
+        "git_blob_sha1": "8b4cb00d319e8de18daad9bf60948241890421b7"
+      },
+      {
+        "path": "torchtitan/models/flux/validate.py",
+        "mode": "100644",
+        "bytes": 12065,
+        "git_blob_sha1": "3bfa204e7496f8a09a76d90486d8c9526b02e8f7"
+      },
+      {
+        "path": "torchtitan/models/llama3/__init__.py",
+        "mode": "100644",
+        "bytes": 3342,
+        "git_blob_sha1": "75ab234ebcb77d5c6df7eb79d329690bb4971a3c"
+      },
+      {
+        "path": "torchtitan/models/llama3/infra/parallelize.py",
+        "mode": "100644",
+        "bytes": 13409,
+        "git_blob_sha1": "a77a87a9211ae398ef836ee9d64acf984ab37f22"
+      },
+      {
+        "path": "torchtitan/models/llama3/model/args.py",
+        "mode": "100644",
+        "bytes": 2291,
+        "git_blob_sha1": "79e97dab4c528834c4a14c5addd6ac0a9a809b81"
+      },
+      {
+        "path": "torchtitan/models/llama3/model/model.py",
+        "mode": "100644",
+        "bytes": 23537,
+        "git_blob_sha1": "40767c06d203f9f2d238e36977aac88902d6c9bb"
+      },
+      {
+        "path": "torchtitan/models/llama3/model/state_dict_adapter.py",
+        "mode": "100644",
+        "bytes": 5574,
+        "git_blob_sha1": "f951edd75a87b596763c175adf8e82b2d912e85f"
+      },
+      {
+        "path": "torchtitan/models/llama3/train_configs/debug_model.toml",
+        "mode": "100644",
+        "bytes": 1929,
+        "git_blob_sha1": "7760667edd1bb6f6f647c07939b4c223ed245446"
+      },
+      {
+        "path": "torchtitan/models/llama3/train_configs/llama3_405b.toml",
+        "mode": "100644",
+        "bytes": 1476,
+        "git_blob_sha1": "48c669e4043cf59777df266294489fcddd68e743"
+      },
+      {
+        "path": "torchtitan/models/llama3/train_configs/llama3_70b.toml",
+        "mode": "100644",
+        "bytes": 1410,
+        "git_blob_sha1": "37fd35b5cba849d3afc3f6ebbe4c127d6ca05930"
+      },
+      {
+        "path": "torchtitan/models/llama3/train_configs/llama3_8b.toml",
+        "mode": "100644",
+        "bytes": 1496,
+        "git_blob_sha1": "ef86d783bf4347d34f4b36530597229af8dc1634"
+      },
+      {
+        "path": "torchtitan/models/llama3_ft/__init__.py",
+        "mode": "100644",
+        "bytes": 1477,
+        "git_blob_sha1": "ef3a8920da45e3865b28d3f05a00f04267ee08be"
+      },
+      {
+        "path": "torchtitan/models/llama3_ft/train_configs/debug_model.toml",
+        "mode": "100644",
+        "bytes": 2184,
+        "git_blob_sha1": "883d08bcedc647f0e9a8521c48814046bb667f75"
+      },
+      {
+        "path": "torchtitan/models/llama4/README.md",
+        "mode": "100644",
+        "bytes": 184,
+        "git_blob_sha1": "f96bbaebe05829b09c10aa669685ec8710030da2"
+      },
+      {
+        "path": "torchtitan/models/llama4/__init__.py",
+        "mode": "100644",
+        "bytes": 3639,
+        "git_blob_sha1": "b8bd9a448401428917a182e4a18d0a3175317371"
+      },
+      {
+        "path": "torchtitan/models/llama4/infra/parallelize.py",
+        "mode": "100644",
+        "bytes": 28487,
+        "git_blob_sha1": "454679ff557f59ab2e9302d3bd0fedb00034c387"
+      },
+      {
+        "path": "torchtitan/models/llama4/model/args.py",
+        "mode": "100644",
+        "bytes": 3367,
+        "git_blob_sha1": "3520e7e519f784fad5bc2ef9e2215319c8b6ed79"
+      },
+      {
+        "path": "torchtitan/models/llama4/model/model.py",
+        "mode": "100644",
+        "bytes": 24491,
+        "git_blob_sha1": "8ee54cae5b7748c92ac9801e5c48dff775b06ffa"
+      },
+      {
+        "path": "torchtitan/models/llama4/model/state_dict_adapter.py",
+        "mode": "100644",
+        "bytes": 6400,
+        "git_blob_sha1": "c272b2ac10fd489dae780a5366655e091f11ea0e"
+      },
+      {
+        "path": "torchtitan/models/llama4/train_configs/debug_model.toml",
+        "mode": "100644",
+        "bytes": 2066,
+        "git_blob_sha1": "07faab43700b595cc365ad845811d202e78fe79c"
+      },
+      {
+        "path": "torchtitan/models/llama4/train_configs/llama4_17bx128e.toml",
+        "mode": "100644",
+        "bytes": 1533,
+        "git_blob_sha1": "36d36712a2514f8a959ad68867bc25d43ce916f4"
+      },
+      {
+        "path": "torchtitan/models/llama4/train_configs/llama4_17bx16e.toml",
+        "mode": "100644",
+        "bytes": 1441,
+        "git_blob_sha1": "78e210c10abe734663688a08e977f3920bb5105b"
+      },
+      {
+        "path": "torchtitan/models/moe/__init__.py",
+        "mode": "100644",
+        "bytes": 321,
+        "git_blob_sha1": "5ae6250e17a39facea8334da5bca35f8a0d7d54d"
+      },
+      {
+        "path": "torchtitan/models/moe/kernels.py",
+        "mode": "100644",
+        "bytes": 7036,
+        "git_blob_sha1": "a1b1d17771df818f6437f0e562967259124e167d"
+      },
+      {
+        "path": "torchtitan/models/moe/moe.py",
+        "mode": "100644",
+        "bytes": 23274,
+        "git_blob_sha1": "90e64189722e9e51831bdca1418a7faafd57e6f9"
+      },
+      {
+        "path": "torchtitan/models/moe/moe_deepep.py",
+        "mode": "100644",
+        "bytes": 1920,
+        "git_blob_sha1": "54e3f0f2a38b55c44bd0b9b060430d81e860004a"
+      },
+      {
+        "path": "torchtitan/models/moe/utils.py",
+        "mode": "100644",
+        "bytes": 3390,
+        "git_blob_sha1": "fd9df3bbb285ac8060a2b344f4ca30d431f77be5"
+      },
+      {
+        "path": "torchtitan/models/qwen3/README.md",
+        "mode": "100644",
+        "bytes": 1061,
+        "git_blob_sha1": "4722429dc688b4b48e2115879306a2ba696f253d"
+      },
+      {
+        "path": "torchtitan/models/qwen3/__init__.py",
+        "mode": "100644",
+        "bytes": 5523,
+        "git_blob_sha1": "0cd569b6973214cac4939af72f2ee1fb5070cf26"
+      },
+      {
+        "path": "torchtitan/models/qwen3/infra/parallelize.py",
+        "mode": "100644",
+        "bytes": 11312,
+        "git_blob_sha1": "4c7f43f42688f5104a2ba1e4ab99d28f7448bb38"
+      },
+      {
+        "path": "torchtitan/models/qwen3/model/args.py",
+        "mode": "100644",
+        "bytes": 1828,
+        "git_blob_sha1": "d0a0556bf13e86d517c84aaf719143f427b43a47"
+      },
+      {
+        "path": "torchtitan/models/qwen3/model/model.py",
+        "mode": "100644",
+        "bytes": 22391,
+        "git_blob_sha1": "d7c88d45254603f02045f356c29b0ae44c02483d"
+      },
+      {
+        "path": "torchtitan/models/qwen3/model/state_dict_adapter.py",
+        "mode": "100644",
+        "bytes": 8599,
+        "git_blob_sha1": "8dfe4d5aa7149ebf97b26d962a1dc75ecbcca5ed"
+      },
+      {
+        "path": "torchtitan/models/qwen3/train_configs/qwen3_0.6b.toml",
+        "mode": "100644",
+        "bytes": 1342,
+        "git_blob_sha1": "e34979a571bd74f6d9fdb39d8c43819c26536c6f"
+      },
+      {
+        "path": "torchtitan/models/qwen3/train_configs/qwen3_1.7b.toml",
+        "mode": "100644",
+        "bytes": 1344,
+        "git_blob_sha1": "761766dfb21542f6bd3ea34f265869bf13d1884b"
+      },
+      {
+        "path": "torchtitan/models/qwen3/train_configs/qwen3_32b.toml",
+        "mode": "100644",
+        "bytes": 1413,
+        "git_blob_sha1": "bee3d8b395759e5d7298958605f4f50e3a1f8910"
+      },
+      {
+        "path": "torchtitan/models/qwen3/train_configs/qwen3_moe_debug.toml",
+        "mode": "100644",
+        "bytes": 1439,
+        "git_blob_sha1": "eced5856c54101e4e35bc8f1c5a5c2c3ea4bd928"
+      },
+      {
+        "path": "torchtitan/models/utils.py",
+        "mode": "100644",
+        "bytes": 19480,
+        "git_blob_sha1": "5bf73fbb7eb7dd9e4cae02e8580bdb44e6775b10"
+      },
+      {
+        "path": "torchtitan/protocols/__init__.py",
+        "mode": "100644",
+        "bytes": 561,
+        "git_blob_sha1": "de1dc6f6da3039dbc850b54981661d10422a56b1"
+      },
+      {
+        "path": "torchtitan/protocols/model.py",
+        "mode": "100644",
+        "bytes": 2011,
+        "git_blob_sha1": "712449f2f6110a91e2eb9a9612b8862e0e5a353d"
+      },
+      {
+        "path": "torchtitan/protocols/model_converter.py",
+        "mode": "100644",
+        "bytes": 2900,
+        "git_blob_sha1": "dbfc3a99c3be8a46316d7eddc569ff87800dcee5"
+      },
+      {
+        "path": "torchtitan/protocols/state_dict_adapter.py",
+        "mode": "100644",
+        "bytes": 3667,
+        "git_blob_sha1": "7b2b3ef3ad605708c985ce6ea8532e4f80f9522e"
+      },
+      {
+        "path": "torchtitan/protocols/train_spec.py",
+        "mode": "100644",
+        "bytes": 3280,
+        "git_blob_sha1": "22bfa7df9b03df9c187d1df39d62718de14dad1a"
+      },
+      {
+        "path": "torchtitan/tools/logging.py",
+        "mode": "100644",
+        "bytes": 1203,
+        "git_blob_sha1": "087d3977f13451ab653aba0857ffe24426dca6a9"
+      },
+      {
+        "path": "torchtitan/tools/profiling.py",
+        "mode": "100644",
+        "bytes": 5424,
+        "git_blob_sha1": "5c2b40b217d2ed84822a04730c97843169a664d9"
+      },
+      {
+        "path": "torchtitan/tools/utils.py",
+        "mode": "100644",
+        "bytes": 7373,
+        "git_blob_sha1": "d2fa409223f9aff888c528aa919ed86700a58ca2"
+      },
+      {
+        "path": "torchtitan/train.py",
+        "mode": "100644",
+        "bytes": 31274,
+        "git_blob_sha1": "8455e54eb9e2636fbb9d27b7275c3888536a6f3e"
+      }
+    ],
+    "file_count": 357,
+    "git_blob_reference_bytes": 10210103,
+    "nested_gitlinks": 0,
+    "scope_warning": "Git blob sizes and SHA1 identities, not final archive sizes; symlink blobs must not be treated as ordinary files; payload/LFS/symlink and build verification not performed."
+  },
+  "runtime": {
+    "rasr_code_revision": "f7bdf878a46f0a691d55146d7b4cf1ddac605db7",
+    "lock_blob_sha1": "001ea4d61b2821bf6f61c818bd8851efa531c517",
+    "lock_bytes": 528710,
+    "python": ">=3.12,<3.14",
+    "direct_torchtitan_dependencies": [
+      "torchdata>=0.8.0",
+      "datasets>=2.21.0",
+      "tokenizers",
+      "tomli>=1.1.0",
+      "fsspec",
+      "tyro",
+      "tensorboard",
+      "einops",
+      "pillow"
+    ],
+    "simplipy_wheel": {
+      "name": "simplipy-0.2.14-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/35/4d/dbecd7be0db72fcdefb08e1ccd8e88ac70854988ad05ceb97d2991af9f8c/simplipy-0.2.14-py3-none-any.whl",
+      "sha256": "2339cb8b7b9bb2d3539ae90cc9d41ae01e95e6374d7b7848242be78f83fc616c",
+      "bytes": 45968,
+      "license_metadata": "MIT",
+      "attestation_commit": "801d150a66eb1e951be1b481942714ad46c4eedc",
+      "engine_included": false,
+      "source": "https://pypi.org/project/simplipy/0.2.14/"
+    },
+    "engine_name": "dev_7-3",
+    "engine_revision": null,
+    "engine_files": null,
+    "engine_bytes": null,
+    "default_model_path": "davidotte/RASR-94M-L",
+    "selected_local_path_required": true,
+    "observed_network_paths": [
+      "snapshot_download when model_path is not existing directory (rasr.py:299)",
+      "SimpliPyEngine.load(install=True) (rasr.py:110,131,259)"
+    ],
+    "offline_requirement": "Do not invoke the estimator until exact local S directory, engine artifacts, version/ABI wheel closure and explicit offline behavior are verified. Default constructor references L, not selected S. No patch or execution authorized.",
+    "triton_lock_version": "3.6.0",
+    "windows_abi_status": "not established; locked Triton wheels listed for manylinux only; do not assume Windows restoration",
+    "srbench_gitlink": "7a7c12e8b5b9764161392793ae3bccd7815ea112",
+    "srbench_scope": "evaluation reproducibility, not claimed excluded from all workflows"
+  },
+  "new_source_reference_bytes": 10256071,
+  "source_bytes_are_not_owner_bytes": true,
+  "full_acquisition_manifest": false,
+  "source_evidence": [
+    "https://github.com/automl/rasr/blob/f7bdf878a46f0a691d55146d7b4cf1ddac605db7/pyproject.toml",
+    "https://github.com/automl/rasr/blob/f7bdf878a46f0a691d55146d7b4cf1ddac605db7/uv.lock",
+    "https://github.com/automl/rasr/blob/f7bdf878a46f0a691d55146d7b4cf1ddac605db7/src/rasr/inference/rasr.py",
+    "https://github.com/pytorch/torchtitan/blob/81af8833ddeff9b5f1874dc7e20594aa17da6b86/pyproject.toml",
+    "https://pypi.org/project/simplipy/0.2.14/",
+    "https://github.com/psaegert/simplipy/blob/801d150a66eb1e951be1b481942714ad46c4eedc/src/simplipy/engine.py"
+  ],
+  "remaining": [
+    "RASR complete 5-file publisher metadata, exact scalar census and source revision drift",
+    "SimpliPy engine fixed revision, file list/hash and offline behavior; wheel closure, interpreter and backend ABI",
+    "Shorter Formulae trusted tensor census, C++20/three extensions, matched evaluation",
+    "act-specific rights; owner HDD physical identity/free/staging, hash and offline restore; explicit authorization"
+  ]
+}
