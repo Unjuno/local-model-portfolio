@@ -1,0 +1,13 @@
+# R205 — v108 preservation source closure (2026-12-04 JST)
+
+Rebased on concurrent R204 and R204b; their TinyCast receipt/runtime changes and all selection rows preserved. Selection remains 303 tracked / 247 active (56 select, 191 conditional). CrocoSign selected original L1→L2: fixed HF revision, weight LFS hash, card and 37 SDK blobs. 1,176,175,415 bytes reference only; not full runnable bundle. TinyCast L2 plus partial L3 remains the concurrent reference, and reported VERIFIED receipt of 6 files / 720,964 bytes was matched; no retransfer. Separate 34-wheel alternative Windows CPython 3.12/PyTorch 2.9.1+cpu (155,241,314 bytes) was checked on mandatory wheel metadata but not selected: different ABI/bootstrap scope, no matched performance. Do not add a second runtime merely because it is smaller. H2O tiny held unselected: gated auto, revocable retention terms, no matched replacement evidence.
+
+All 247 STOP, all blockers retained. 4 TB ceiling, 200 GB floor, reservation unchanged. Croco card+SDK reference delta 541,319 bytes; actual owner incremental and final dependency-inclusive bytes/headroom unknown. No model weight transfer, deletion, license acceptance or execution. Historical receipts 181 verified / 4 held; owner media not accessed.
+
+- [Decision](../../catalog/decisions/2026-12-04-r205-crocosign-source-completion-and-h2o-hold.json); [CrocoSign manifest](../../manifests/drafts/r205-2026-12-04-crocosign-fixed-original-source.candidate.json); [fixed publisher evidence](../../catalog/research/2026-12-04-r205-crocosign-fixed-publisher-evidence.json).
+- [CrocoSign fixed source](https://huggingface.co/CrocoSign/pjm-models/tree/03d28129f42192a7534b980bc726b06d5128b4f1); [SDK](https://github.com/crocosign/pjm-models/tree/6ea0a80a5e8459286c4f95f4f4c754d8216f6017).
+- [H2O tiny](https://huggingface.co/h2oai/timeh2o-v1-tiny); [BIS rule](https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm).
+- TinyCast needs native/bootstrap prerequisites, license/security review, owner receipts/space and offline matched test; CrocoSign needs training code, learned dependency census and rights, safe serialization, ABI and owner verification. No L4/L5/L6 claim for runnable bundles.
+
+## Verification
+Executed 64 static assertions on pinned repository JSON and publisher metadata. Earlier strict test encountered legacy absent entry-permission fields; corrected test requires explicit not_authorized=true, no true permission and disabled global queue. No full Python suite, model execution, wheel installation or physical verification. Commit conditional on unchanged main and fast-forward lease.

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "round": "R205",
+  "date_jst": "2026-12-04",
+  "selection_revision": "v108-20261204",
+  "base_main_sha": "d8b6c4487ca2d0e82a162a658494deda2eaeadc6",
+  "selection_changed": false,
+  "decisions": [
+    {
+      "repo_id": "CrocoSign/pjm-models",
+      "decision": "KEEP_CONDITIONAL",
+      "before": "L1",
+      "after": "L2",
+      "scope": "Selected original checkpoint + model card + SDK source only, not full runnable pipeline",
+      "manifest": "manifests/drafts/r205-2026-12-04-crocosign-fixed-original-source.candidate.json"
+    },
+    {
+      "repo_id": "raws-labs/tinycast",
+      "decision": "KEEP_CONDITIONAL",
+      "before": "L2",
+      "after": "L2",
+      "progress": "Concurrent R204 and R204b reference/receipt preserved. Separate 34-wheel CPython 3.12 PyTorch CPU alternative checked but not selected; no duplicate wheel acquisition.",
+      "alternate_wheel_count": 34,
+      "alternate_wheel_reference_bytes": 155241314,
+      "concurrent_reference_bytes": 177513284,
+      "reason": "Different ABI and bootstrap scope; no comparable performance/owner ABI evidence, so do not add a second runtime."
+    },
+    {
+      "repo_id": "h2oai/timeh2o-v1-tiny",
+      "decision": "HOLD_UNSELECTED",
+      "reason": "No matched gain over incumbent forecasters; gated auto; revocable license and termination deletion obligations require retention rights review",
+      "revision": "33e4aa27a3d8c971419c2c4a0cdab9c0a10a687e",
+      "gated": "auto",
+      "parameters": 5825636,
+      "weight_reference_bytes": 23316064,
+      "license_blob": "885d9e868c3dfbc7b8bee456f0cba3a291bc6dd5",
+      "sources": [
+        "https://huggingface.co/api/models/h2oai/timeh2o-v1-tiny?blobs=true",
+        "https://huggingface.co/h2oai/timeh2o-v1-tiny/blob/33e4aa27a3d8c971419c2c4a0cdab9c0a10a687e/LICENSE"
+      ]
+    }
+  ],
+  "regulatory_note": {
+    "type": "enacted_rule",
+    "date": "2026-11-19",
+    "source": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+    "note": "Reversal of AI Diffusion model weight controls and separate advanced computing remote access controls; not general future access guarantee."
+  },
+  "approval_added": 0,
+  "model_payload_transfer_bytes": 0,
+  "physical_deletion_bytes": 0,
+  "reservation_cap_change_bytes": 0,
+  "owner_incremental_bytes": null
+}
