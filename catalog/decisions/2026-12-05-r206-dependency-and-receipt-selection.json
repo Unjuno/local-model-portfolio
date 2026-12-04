@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "date_jst": "2026-12-05",
+  "round": "R206",
+  "base_main_sha": "fd885395f70a4d53cb9f37782a61cd378df9a3bf",
+  "selection_revision": "v108-20261204",
+  "selection_changed": false,
+  "decisions": [
+    {
+      "repo_id": "CrocoSign/pjm-models",
+      "decision": "KEEP_CONDITIONAL",
+      "before": "L2",
+      "after": "L2",
+      "progress": "Partial L3: separate pose vs other-family weights; pin tokenizer and training source references; discovered upstream code rights blocker",
+      "manifest": "manifests/drafts/r206-2026-12-05-crocosign-dependency-scope.candidate.json"
+    },
+    {
+      "repo_id": "btrkeks/transcoda-v2.1",
+      "decision": "KEEP_CONDITIONAL",
+      "before": "L1_PARTIAL_L2",
+      "after": "L2",
+      "progress": "All six model files fixed, exact historical receipt joined, no retransmission",
+      "manifest": "manifests/drafts/r206-2026-12-05-transcoda-fixed-source-receipt.candidate.json"
+    },
+    {
+      "repo_id": "HenryH101/MoGloss",
+      "repo_type": "dataset",
+      "decision": "HOLD_UNSELECTED",
+      "source_revision": "cc8ee24bf556ae7efea39d96e0a1b22e620c99f1",
+      "code_revision": "4b5a13fef87d605f410c42748441ebd95970400d",
+      "candidate_file": "weights/mogloss/setting_b/translation/mmm_joint/all_data.pt",
+      "candidate_bytes": 1706158075,
+      "publisher_lfs_sha256": "18ab014c2a1074630d973d51a31299390879ce81b5190069e286905ce7319a18",
+      "reason": "Independent ASL motion/pseudo-gloss pretraining adds language scope; paper compares ASL benchmarks, not PJM. Public dataset-hosted learned weights, CC BY-NC 4.0 plus source-dataset terms, PT safety/complete count/ABI and catalog source kind unresolved; no broad corpus download.",
+      "sources": [
+        "https://arxiv.org/abs/2611.25333",
+        "https://github.com/hongrui16/MoGloss/tree/4b5a13fef87d605f410c42748441ebd95970400d",
+        "https://huggingface.co/datasets/HenryH101/MoGloss/tree/cc8ee24bf556ae7efea39d96e0a1b22e620c99f1"
+      ]
+    },
+    {
+      "name": "BCP",
+      "decision": "HOLD_UNSELECTED",
+      "reason": "Lightweight online adapter <0.1% added trainable parameters per publisher; no fixed public checkpoint located in bounded search",
+      "sources": [
+        "https://arxiv.org/abs/2611.32471"
+      ]
+    },
+    {
+      "name": "ISLiM",
+      "decision": "HOLD_UNSELECTED",
+      "reason": "Distinct Indian Sign Language, Apache-2.0 code, paper BLEU-4 5.85; pretrained model link to Drive, exact file/revision/weight rights not verified under source policy.",
+      "sources": [
+        "https://aclanthology.org/2026.wslp-1.3/",
+        "https://github.com/ahmedshoaib/ISLiM"
+      ]
+    }
+  ],
+  "regulatory_review": {
+    "type": "ENACTED_RECONFIRMED",
+    "source": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+    "note": "Nov 19 BIS model-weights controls rescinded under AI Diffusion Rule; destination/end-use restrictions and remote computing rules separate. No new candidate-specific statutory restriction established."
+  },
+  "publisher_rights_observation": "Training fork LICENSE explicitly limits MIT to PJM modifications and requires upstream permission; no evidence of date of change.",
+  "model_payload_transfer_bytes": 0,
+  "physical_deletion_bytes": 0,
+  "approval_added": 0,
+  "reservation_cap_change_bytes": 0
+}
