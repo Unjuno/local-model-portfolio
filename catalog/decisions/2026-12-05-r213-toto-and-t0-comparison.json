@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "round": "R213",
+  "date_jst": "2026-12-05",
+  "base_main_sha": "596baf3df672c10302de76abf2a8145fd8fe5ba2",
+  "selection_changed": false,
+  "incumbent": {
+    "repo_id": "Datadog/Toto-2.0-4m",
+    "decision": "KEEP_CONDITIONAL",
+    "reason": "Independent u-muP 4.144M learned state; compact multivariate probabilistic forecast, native known-future covariates not established for this release; keep existing receipt and fix code/ABI references."
+  },
+  "comparison": [
+    {
+      "repo_id": "theforecastingcompany/t0-alpha",
+      "revision_sha": "741927847fe02367624749bb9290b2f09f128e7d",
+      "params": 101641541,
+      "full_repo_bytes": 410770218,
+      "weight_bytes": 406601492,
+      "weight_sha256": "16c030d3fd70f06dc4238e9a8356e9b5a631d07f80f1bc76ba539991aed5897f",
+      "license_tag": "apache-2.0",
+      "gated": false,
+      "source_url": "https://huggingface.co/theforecastingcompany/t0-alpha/tree/741927847fe02367624749bb9290b2f09f128e7d",
+      "decision": "HOLD_OUTSIDE_CATALOG"
+    },
+    {
+      "repo_id": "theforecastingcompany/t0-beta",
+      "revision_sha": "941e522547ec63f0f2aad57089fa0f5b8498bdf8",
+      "params": 255614293,
+      "full_repo_bytes": 1022522830,
+      "weight_bytes": 1022492908,
+      "weight_sha256": "a0fd8abd51275dd30afd21f4892c763ebd45e2cb1811eff26eed43f89a543f7d",
+      "license_tag": "apache-2.0",
+      "gated": false,
+      "source_url": "https://huggingface.co/theforecastingcompany/t0-beta/tree/941e522547ec63f0f2aad57089fa0f5b8498bdf8",
+      "decision": "HOLD_OUTSIDE_CATALOG"
+    },
+    {
+      "repo_id": "theforecastingcompany/t0-gamma",
+      "revision_sha": "fef67abad3eed4f227c7b536a6e8ee4e9ab1080d",
+      "params": 255614293,
+      "full_repo_bytes": 1022523416,
+      "weight_bytes": 1022492908,
+      "weight_sha256": "1603e255629be22ea45518b502f16c55d06821c7090a1a851673e779e9c245a6",
+      "license_tag": "apache-2.0",
+      "gated": false,
+      "source_url": "https://huggingface.co/theforecastingcompany/t0-gamma/tree/fef67abad3eed4f227c7b536a6e8ee4e9ab1080d",
+      "decision": "HOLD_OUTSIDE_CATALOG"
+    },
+    {
+      "repo_id": "autogluon/chronos-2",
+      "revision_sha": "60088152a34e242427b44c3100014473a0157d53",
+      "params": 119477664,
+      "full_repo_bytes": 477940832,
+      "weight_bytes": 477930472,
+      "weight_sha256": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42",
+      "license_tag": "apache-2.0",
+      "gated": false,
+      "source_url": "https://huggingface.co/autogluon/chronos-2/tree/60088152a34e242427b44c3100014473a0157d53",
+      "decision": "KEEP_EXISTING"
+    }
+  ],
+  "comparison_reason": "t0 alpha/beta/gamma independently published weight hashes (distinct, not dedup equivalents); known-future covariates overlap existing Chronos-2. Gamma card reports GIFT-Eval CRPS 0.4503, MASE 0.6580, fev skill 49.40 with specified inference settings; no matched comparison with the incumbent or full dependency-inclusive incremental cost. Gamma needs tfc-t0>=0.6.1; beta card warns pre-0.5.0 silently uses wrong input normalization. Hold all t0 outside catalog rather than add redundant capability or assume superiority.",
+  "regulatory_observations": {
+    "source_checked": "2026-12-05",
+    "sources": [
+      "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act",
+      "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act"
+    ],
+    "current_law": "Commission states AI Office enforcement powers apply 2026-08-02; Digital Omnibus entered force 2026-07-27; specific harmful synthetic-content prohibitions apply 2026-12-02; high-risk Annex III and embedded-product rules apply 2027-12-02 and 2028-08-02 respectively. These are scope/use/provider rules, not a general local model weight possession prohibition.",
+    "actual_model_access_observation": "Toto fixed revision and t0/Chronos public ungated metadata checked. No model-specific imminent removal or changed rights verified.",
+    "forecast_not_fact": "No speculative access risk ranking used."
+  },
+  "manifest": "manifests/drafts/r213-2026-12-05-toto4m-runtime-reference.candidate.json",
+  "actual_owner_increment_bytes": null,
+  "physical_savings_bytes": null,
+  "approved_downloads": 0,
+  "reservation_change_bytes": 0,
+  "sources": [
+    "https://arxiv.org/abs/2609.24559",
+    "https://arxiv.org/abs/2605.20119",
+    "https://huggingface.co/theforecastingcompany/t0-alpha/tree/741927847fe02367624749bb9290b2f09f128e7d",
+    "https://huggingface.co/theforecastingcompany/t0-beta/tree/941e522547ec63f0f2aad57089fa0f5b8498bdf8",
+    "https://huggingface.co/theforecastingcompany/t0-gamma/tree/fef67abad3eed4f227c7b536a6e8ee4e9ab1080d",
+    "https://huggingface.co/autogluon/chronos-2/tree/60088152a34e242427b44c3100014473a0157d53"
+  ]
+}
