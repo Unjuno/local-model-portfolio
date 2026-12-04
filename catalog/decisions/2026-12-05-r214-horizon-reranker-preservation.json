@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "round": "R214",
+  "date_jst": "2026-12-05",
+  "repo_id": "Horizon-Labs/multilingual-reranker-small",
+  "decision": "KEEP_CONDITIONAL",
+  "new_model_decision": "HOLD_OUTSIDE_CATALOG_IF_NOT_ALREADY_SELECTED",
+  "model_source_revision": "23139fec6f1f448cdf89a5ac2d2c6bf5e8c7b398",
+  "latest_card_revision": "71cee4be46041e0d204350b57189e5903fe735e1",
+  "latest_card_and_metrics_sha": [
+    {
+      "path": "README.md",
+      "bytes": 16032,
+      "sha256": null,
+      "git_blob_sha1": "23f19a3faecedfce6c7346a8160a8752c5cc40ac",
+      "raw_sha256": "42473ddde119f912cd80a6008a9daf6b6688887b6c945edc5cc0a9122fdade80"
+    },
+    {
+      "path": "eval/claim_set_nov2026.json",
+      "bytes": 1186,
+      "sha256": null,
+      "git_blob_sha1": "27e384fe77ab8489a51ec289920628850d1edbce",
+      "raw_sha256": "63ffcea7fd2cf00defb5ad7de72a7ea3dc9b8b52655310cdb8fe177f0887d077"
+    }
+  ],
+  "claim_set_metrics": {
+    "Horizon-Labs/multilingual-reranker-small": {
+      "public": {
+        "n": 315,
+        "ndcg10": 0.9291583948816771,
+        "mrr10": 0.9756613756613758
+      },
+      "sealed": {
+        "n": 294,
+        "ndcg10": 0.919343513990089,
+        "mrr10": 0.9518140589569162
+      }
+    },
+    "Horizon-Labs/multilingual-reranker-base": {
+      "public": {
+        "n": 315,
+        "ndcg10": 0.9245557399309338,
+        "mrr10": 0.9706349206349206
+      },
+      "sealed": {
+        "n": 294,
+        "ndcg10": 0.922999097819556,
+        "mrr10": 0.9552154195011339
+      }
+    },
+    "BAAI/bge-reranker-v2-m3": {
+      "public": {
+        "n": 315,
+        "ndcg10": 0.9399905127016228,
+        "mrr10": 0.9777777777777777
+      },
+      "sealed": {
+        "n": 294,
+        "ndcg10": 0.9384301747982808,
+        "mrr10": 0.9725056689342404
+      }
+    },
+    "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1": {
+      "public": {
+        "n": 315,
+        "ndcg10": 0.9084461933959079,
+        "mrr10": 0.9407407407407409
+      },
+      "sealed": {
+        "n": 294,
+        "ndcg10": 0.9004592623027252,
+        "mrr10": 0.9356575963718821
+      }
+    },
+    "qwen3rr:Qwen/Qwen3-Reranker-0.6B": {
+      "public": {
+        "n": 315,
+        "ndcg10": 0.9183812696310569,
+        "mrr10": 0.9552910052910052
+      },
+      "sealed": {
+        "n": 294,
+        "ndcg10": 0.9199500368033472,
+        "mrr10": 0.9589002267573696
+      }
+    }
+  },
+  "protocol": "Publisher-generated synthetic passages; 315 public and 294 sealed queries, ten candidates, 16 languages; model family independent from training data as reported by publisher, not independently reproduced; training overlap one item of 637 reported, sealed data private.",
+  "alternatives": [
+    {
+      "repo_id": "Horizon-Labs/multilingual-reranker-base",
+      "revision": "c042e782046f935509a3caf6d70867c3d758427c",
+      "gated": false,
+      "params": 307531009,
+      "source_url": "https://huggingface.co/api/models/Horizon-Labs/multilingual-reranker-base?blobs=true",
+      "weight_files": [
+        {
+          "path": "model.safetensors",
+          "bytes": 1230138348,
+          "sha256": "a9a31738564e97e9eed8a4f5270eeba7ec05b115ee79f98fe95deaf05a89b745"
+        }
+      ],
+      "formal_decision": null
+    },
+    {
+      "repo_id": "Qwen/Qwen3-Reranker-0.6B",
+      "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+      "gated": false,
+      "params": 595776512,
+      "source_url": "https://huggingface.co/api/models/Qwen/Qwen3-Reranker-0.6B?blobs=true",
+      "weight_files": [
+        {
+          "path": "model.safetensors",
+          "bytes": 1191588280,
+          "sha256": "27cd75a405b9c1b46b59abfd88aaa209e6fed2a1972cde9b70e7659537c5e65b"
+        }
+      ],
+      "formal_decision": "select"
+    },
+    {
+      "repo_id": "BAAI/bge-reranker-v2-m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+      "gated": false,
+      "params": 567755777,
+      "source_url": "https://huggingface.co/api/models/BAAI/bge-reranker-v2-m3?blobs=true",
+      "weight_files": [
+        {
+          "path": "model.safetensors",
+          "bytes": 2271071852,
+          "sha256": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286"
+        }
+      ],
+      "formal_decision": null
+    }
+  ],
+  "reason": "Small is close to Qwen 0.6B on sealed claims but below BGE; base adds 166.89M parameters for only ~0.00366 sealed nDCG, no measured owner marginal advantage. Keep existing distinct architectures and do not add or retransfer any same-state export.",
+  "selection_changed": false,
+  "download_approved": false,
+  "physical_files_deleted": 0,
+  "regulatory_evidence": {
+    "date": "2026-12-02",
+    "kind": "EU AI Act prohibition applied to specified non-consensual intimate/child sexual abuse generation uses and market placement, not a general weight possession ban",
+    "url": "https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en",
+    "new_model_specific_restriction_confirmed": false
+  }
+}
