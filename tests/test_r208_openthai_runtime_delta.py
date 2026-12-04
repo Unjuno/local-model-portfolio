@@ -69,7 +69,15 @@ class R208(unittest.TestCase):
                     self.assertTrue(q.specifier.contains(w[dep]["version"],prereleases=True),raw)
                     todo.append(dep);edges.append((name,dep))
             self.assertEqual(reached,set(w))
-            self.assertEqual(len(edges),11)
+            self.assertEqual(set(edges),{
+                ("opencv-python-headless","numpy"),
+                ("onnxruntime","coloredlogs"),("onnxruntime","flatbuffers"),
+                ("onnxruntime","numpy"),("onnxruntime","packaging"),
+                ("onnxruntime","protobuf"),("onnxruntime","sympy"),
+                ("sympy","mpmath"),("coloredlogs","humanfriendly"),
+                ("humanfriendly","pyreadline3"),
+            })
+            self.assertEqual(len(edges),10)
         self.assertEqual(size(w.values()),m["wheel_reference_bytes"])
         self.assertEqual(m["wheel_references"],read("catalog/research/2026-12-05-r208-openthai-wheel-metadata.json"))
         old=read("manifests/drafts/r204b-2026-12-04-tinycast-wheel-metadata.candidate.json")["wheel_references"]

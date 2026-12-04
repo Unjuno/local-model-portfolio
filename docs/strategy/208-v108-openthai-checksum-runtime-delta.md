@@ -10,6 +10,6 @@ Windows x64 CPython 3.11.9 ONNX CPU reference (image input, no dewarp/OpenVINO/P
 
 BIS Dec 1 FAQ explains Nov 19 remote access rule and narrow 90-day authorization period, no general local-weight prohibition. PDF indexed excerpts obtained; PDF open/screenshot failed, no full legal review. No new candidate-specific access prohibition. 
 
-Static JS checks 101 passed; committed regression uses packaging PEP 508/440/tag evaluation on already installed test environment; run against pinned snapshot after commit. No model execution.
+Static JS checks 101 passed; committed regression uses packaging PEP 508/440/tag evaluation on already installed test environment; run against pinned snapshot after commit. First pinned-snapshot run: 4/5 R208 checks and 4/4 canonical checks passed. Dependency traversal reached all 13 wheels and validated requirements, but the test's expected edge count was off by one (11 vs 10). Replaced it with the explicit ten-edge set and rerun required. No model execution.
 
 [Manifest](../../manifests/drafts/r208-2026-12-05-openthai-source-runtime-delta.candidate.json) / [Wheel reference](../../manifests/drafts/r208-2026-12-05-openthai-win-cp311-wheel-references.txt) / [Revision evidence](../../catalog/research/2026-12-05-r208-openthai-revision-evidence.json) / [Wheel metadata](../../catalog/research/2026-12-05-r208-openthai-wheel-metadata.json) / [Decision](../../catalog/decisions/2026-12-05-r208-openthai-delta-and-manga-hold.json) / [Regression](../../tests/test_r208_openthai_runtime_delta.py)
