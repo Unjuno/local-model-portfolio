@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "round": "R207",
+  "date_jst": "2026-12-05",
+  "selection_revision": "v108-20261204",
+  "base_main_sha": "ed0babc7917e6ee1d239f99e4db197acd4db9e1e",
+  "selection_changed": false,
+  "decisions": [
+    {
+      "repo_id": "ltlltl2006/seislm-base",
+      "decision": "KEEP_CONDITIONAL",
+      "completion": "L2 source identity expanded to full reported nine-file scope; L3 partial; do not retransfer",
+      "manifest": "manifests/drafts/r207-2026-12-05-seislm-source-and-receipt.candidate.json"
+    },
+    {
+      "repo_id": "raws-labs/tinycast",
+      "decision": "KEEP_CONDITIONAL",
+      "completion": "Preserve R204b reference; local source/code/wheel verifier adds usable owner-side preflight, no L5 promotion"
+    },
+    {
+      "repo_id": "btrkeks/transcoda-v2.1",
+      "decision": "KEEP_CONDITIONAL",
+      "completion": "Preserve R206 source and code; owner-side preflight, no L5 promotion"
+    },
+    {
+      "repo_id": "suroRitch/pawlib-pretrained",
+      "decision": "HOLD_UNSELECTED",
+      "revision": "b609bb74d3c30b17d6b8f3c34fac2c3a95c0c484",
+      "source_bytes": 1686027,
+      "weight_bytes": 1683846,
+      "weight_sha256": "85b31c4b5a3e9e75a19c4c5531ddd2dd2b155b9e0d55a835e949618bc02b06ce",
+      "reason": "40Hz phase detection unlike base encoder; MIT tag but no matched performance, package provenance, exact parameter count or safe PT/runtime closure; older release newly found in this search",
+      "source": "https://huggingface.co/suroRitch/pawlib-pretrained"
+    },
+    {
+      "repo_id": "cangyeone/elastic-wave-structure-emerge",
+      "decision": "HOLD_UNSELECTED",
+      "revision": "784e843152d2335bf57acdbff65d4b8c61688a6d",
+      "candidate_file": "models/seismicxm/seismicxm.middle.pt",
+      "weight_bytes": 207709060,
+      "weight_sha256": "671d02d677c25c3d075963889602299ec71f52c724470f2fa85bb28035fe1528",
+      "publisher_total_parameters": 51895545,
+      "reason": "Distinct multi-task learned capability, but mixed upstream/reproduction archive 13.566 GB; no automatic bulk acquisition, per-weight rights, code and matched performance unresolved",
+      "sources": [
+        "https://github.com/cangyeone/seismicxm",
+        "https://huggingface.co/cangyeone/elastic-wave-structure-emerge/blob/784e843152d2335bf57acdbff65d4b8c61688a6d/docs/MODELS.md"
+      ]
+    },
+    {
+      "name": "EQCCTP/EQCCTS",
+      "decision": "HOLD_UNSELECTED",
+      "reason": "2026-10-30 paper validates format porting without retraining; conversion not independently trained outcome; no complete immutable source or matched comparative evidence collected",
+      "source": "https://doi.org/10.1029/2026EA005507"
+    }
+  ],
+  "regulatory_review": {
+    "type": "ENACTED_RECONFIRMED",
+    "date": "2026-11-19",
+    "source": "https://www.bis.gov/regulations/federal-register-notices?years=2026",
+    "note": "Remote access interim final rule and rescission of AI Diffusion Rule are not general local-weight ban; no candidate-specific legal restriction observed in bounded review."
+  },
+  "publisher_observation": "SeisLM upstream MIT LICENSE added October 15, 2026; this corrects earlier external report of no license, not a newly observed December licensing change and not new permission for all dependencies.",
+  "download_approved": false,
+  "physical_payload_transfer_bytes": 0,
+  "physical_deletion_bytes": 0,
+  "reservation_cap_change_bytes": 0
+}
