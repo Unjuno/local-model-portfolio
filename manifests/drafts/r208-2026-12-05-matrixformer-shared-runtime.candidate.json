@@ -1,0 +1,1357 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_ONLY_FIXED_MODEL_CODE_AND_SHARED_WHEEL_SCOPE",
+  "round": "R208",
+  "date_jst": "2026-12-05",
+  "base_main_sha": "380807dd39e599ee33dca7d9ef0aa10ea390e271",
+  "repo_id": "Tabimpute/MatrixFormer",
+  "revision": "22f1e4bfd65b16d47fec696f37ffa419fa00679b",
+  "source_manifest": "manifests/drafts/r188-2026-11-28-matrixformer-source.candidate.json",
+  "wheel_metadata_source": "manifests/drafts/r204b-2026-12-04-tinycast-wheel-metadata.candidate.json",
+  "wheel_metadata_source_revision": "380807dd39e599ee33dca7d9ef0aa10ea390e271",
+  "code_scope": {
+    "repo_url": "https://github.com/jacobf18/MatrixFormer",
+    "revision": "a8410b244eb1def6c3d364fec642f725bf43203f",
+    "tree_truncated": false,
+    "files": [
+      {
+        "path": "LICENSE",
+        "bytes": 11357,
+        "git_oid": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "role": "runtime_or_documentation"
+      },
+      {
+        "path": "README.md",
+        "bytes": 15171,
+        "git_oid": "8585e0ee585437878980442228345be7e157082f",
+        "role": "runtime_or_documentation"
+      },
+      {
+        "path": "TRAINING.md",
+        "bytes": 9036,
+        "git_oid": "aa7ee756ccaec33752d00ecc9a9e35633b4156eb",
+        "role": "reconstruction_source"
+      },
+      {
+        "path": "pyproject.toml",
+        "bytes": 912,
+        "git_oid": "92cc33b1163a584795442a86d1f2bb769c4ef9a0",
+        "role": "runtime_or_documentation"
+      },
+      {
+        "path": "src/matrixformer/__init__.py",
+        "bytes": 230,
+        "git_oid": "c9926c78432aa161ff0b0c783599e2114b3f9aaa",
+        "role": "runtime_or_documentation"
+      },
+      {
+        "path": "src/matrixformer/__main__.py",
+        "bytes": 4292,
+        "git_oid": "0fd684c38c72c6ac3060607dc390d625687d005d",
+        "role": "runtime_or_documentation"
+      },
+      {
+        "path": "src/matrixformer/_inference.py",
+        "bytes": 6721,
+        "git_oid": "aab20c4ff021cc6f7d1ee1c49495391a3003887c",
+        "role": "runtime_or_documentation"
+      },
+      {
+        "path": "src/matrixformer/_model.py",
+        "bytes": 7234,
+        "git_oid": "e439b74e1c6816f1ddd4cd602fe76f0b5c5737e0",
+        "role": "runtime_or_documentation"
+      },
+      {
+        "path": "src/matrixformer/artifacts.py",
+        "bytes": 2205,
+        "git_oid": "ae648644f05c738e0c0d891b8f85bb3910986f2d",
+        "role": "runtime_or_documentation"
+      },
+      {
+        "path": "src/matrixformer/assets/borders.pt",
+        "bytes": 21148,
+        "git_oid": "52900c3cb63473474b5c95fd8baf2c1a3ac5f712",
+        "role": "runtime_or_documentation"
+      },
+      {
+        "path": "src/matrixformer/assets/checkpoints.json",
+        "bytes": 693,
+        "git_oid": "eafeddbbb547352923e793cf2c1c8a36a7d3af52",
+        "role": "runtime_or_documentation"
+      },
+      {
+        "path": "src/matrixformer/imputer.py",
+        "bytes": 4866,
+        "git_oid": "662db293d26915663d83c9ec7206515520b0ddb1",
+        "role": "runtime_or_documentation"
+      },
+      {
+        "path": "src/matrixformer/training/__init__.py",
+        "bytes": 69,
+        "git_oid": "1aa833a6525c5fa5168489dbac8d798de9dd06dc",
+        "role": "reconstruction_source"
+      },
+      {
+        "path": "src/matrixformer/training/__main__.py",
+        "bytes": 12284,
+        "git_oid": "17e89bf2cdcff306bf528bdd61d2078e9d98af66",
+        "role": "reconstruction_source"
+      },
+      {
+        "path": "src/matrixformer/training/_latent.py",
+        "bytes": 1684,
+        "git_oid": "cdbd4eced9777760b92b48e3ca1ea5c1161ae8e9",
+        "role": "reconstruction_source"
+      },
+      {
+        "path": "src/matrixformer/training/_masks.py",
+        "bytes": 20889,
+        "git_oid": "6dfee602f8d2b73b7bcad4904f1281245f421702",
+        "role": "reconstruction_source"
+      },
+      {
+        "path": "src/matrixformer/training/_neural_masks.py",
+        "bytes": 10314,
+        "git_oid": "f4742d8b29b17ccd963d5ccaedf74492ed9ea6fe",
+        "role": "reconstruction_source"
+      },
+      {
+        "path": "src/matrixformer/training/_ratings.py",
+        "bytes": 27552,
+        "git_oid": "41adc8c96ee9df342ce52aff16d5f70b2215e19e",
+        "role": "reconstruction_source"
+      },
+      {
+        "path": "src/matrixformer/training/_spectral.py",
+        "bytes": 8074,
+        "git_oid": "a514ba542012974c2b1adef557fe2d2c4757b5f6",
+        "role": "reconstruction_source"
+      },
+      {
+        "path": "src/matrixformer/training/_support.py",
+        "bytes": 10639,
+        "git_oid": "ec687a74c451d236881b661abb5fb396435ddad6",
+        "role": "reconstruction_source"
+      },
+      {
+        "path": "src/matrixformer/training/components.json",
+        "bytes": 7299,
+        "git_oid": "ca9f67026a9a5cc630ea1991bf0504ba5dd0b3fa",
+        "role": "reconstruction_source"
+      },
+      {
+        "path": "src/matrixformer/training/forward.py",
+        "bytes": 4577,
+        "git_oid": "bab53f3b193b76894cfdbcced67c3c61fe876482",
+        "role": "reconstruction_source"
+      },
+      {
+        "path": "src/matrixformer/training/objective.py",
+        "bytes": 2743,
+        "git_oid": "611207c1e6699fa3faf3b78ae34c6e992daf2bd7",
+        "role": "reconstruction_source"
+      },
+      {
+        "path": "src/matrixformer/training/prior.py",
+        "bytes": 13233,
+        "git_oid": "3f0b6cd12fb69270a71feac121b82b4c1db8f079",
+        "role": "reconstruction_source"
+      },
+      {
+        "path": "src/matrixformer/training/scientific_panels.py",
+        "bytes": 9657,
+        "git_oid": "ab729de483bcba69c7906a16f865be012e549bd9",
+        "role": "reconstruction_source"
+      },
+      {
+        "path": "src/matrixformer/training/scientific_processes.py",
+        "bytes": 5431,
+        "git_oid": "7218318c65e12db7b54224b6db7c6aab6faa846a",
+        "role": "reconstruction_source"
+      }
+    ],
+    "reference_bytes": 218310,
+    "scope": "src/matrixformer including trainer, pyproject, license and readmes; not full transitive dependency closure",
+    "borders_publisher_sha256": "5599c231bc5eebc583b946acb22d44803ac5e3171efcc2dba10b704deef6ee96"
+  },
+  "source_files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 1519,
+      "git_oid": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "lfs_sha256": null,
+      "selected_for_research": true
+    },
+    {
+      "path": "README.md",
+      "bytes": 8392,
+      "git_oid": "0c57e87123d3938e09269706099b3a253d1299ea",
+      "lfs_sha256": null,
+      "selected_for_research": true
+    },
+    {
+      "path": "best_validation_checkpoint.pth",
+      "bytes": 312096387,
+      "git_oid": "4105ed848ba660eae87ec9baa968a836ea296f2c",
+      "lfs_sha256": "933850d7941afe58e5bdf838424ec7160cef9764fbcb26c6462c61c5648a3859",
+      "selected_for_research": true
+    },
+    {
+      "path": "config.json",
+      "bytes": 503,
+      "git_oid": "93ade945f2d9a402b1f2405beda177c0b44ca0ca",
+      "lfs_sha256": null,
+      "selected_for_research": true
+    },
+    {
+      "path": "model.safetensors",
+      "bytes": 312026288,
+      "git_oid": "5bee71add65637bfa9911fd55bee91a149eb34c7",
+      "lfs_sha256": "5b581f6408d42d8f91f59110765f4113d8f094c21a7dd362133bc44515f63717",
+      "selected_for_research": false
+    },
+    {
+      "path": "release.json",
+      "bytes": 1847,
+      "git_oid": "da6050742d15eef3ae4a1bcdc4cd9a9b97aa34c3",
+      "lfs_sha256": null,
+      "selected_for_research": true
+    }
+  ],
+  "reference_environment": {
+    "os": "Windows x64",
+    "python": "CPython 3.11",
+    "backend": "PyTorch CPU reference, untested",
+    "owner_environment_confirmed": false,
+    "context": 2048,
+    "batch": 1,
+    "dtype": "FP32; not publisher BF16 benchmark replication"
+  },
+  "marker_target": {
+    "python_version": "3.11",
+    "python_full_version": "3.11.9",
+    "os_name": "nt",
+    "sys_platform": "win32",
+    "platform_system": "Windows",
+    "platform_machine": "AMD64",
+    "platform_python_implementation": "CPython",
+    "implementation_name": "cpython",
+    "implementation_version": "3.11.9",
+    "platform_release": "11",
+    "platform_version": "10.0",
+    "extra": ""
+  },
+  "roots": [
+    "numpy>=1.24",
+    "torch>=2.4,<3",
+    "huggingface-hub>=0.27,<3",
+    "pip"
+  ],
+  "wheel_references": [
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "requires_python": ">=3.10",
+      "requires_dist": [
+        "exceptiongroup>=1.0.2; python_version < \"3.11\"",
+        "idna>=2.8",
+        "typing_extensions>=4.16.0; python_version < \"3.15\""
+      ],
+      "filename": "anyio-4.16.0-py3-none-any.whl",
+      "bytes": 134521,
+      "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+      "url": "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/anyio/4.16.0/json",
+      "license_expression": "MIT",
+      "license_classifiers": []
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "requires_python": ">=3.10",
+      "requires_dist": [],
+      "filename": "click-8.5.1-py3-none-any.whl",
+      "bytes": 126163,
+      "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+      "url": "https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/click/8.5.1/json",
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": []
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6",
+      "requires_python": "!=3.0.*,!=3.1.*,!=3.2.*,!=3.3.*,!=3.4.*,!=3.5.*,!=3.6.*,>=2.7",
+      "requires_dist": [],
+      "filename": "colorama-0.4.6-py2.py3-none-any.whl",
+      "bytes": 25335,
+      "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+      "url": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/colorama/0.4.6/json",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "filelock",
+      "version": "4.3.2",
+      "requires_python": ">=3.11",
+      "requires_dist": [],
+      "filename": "filelock-4.3.2-py3-none-any.whl",
+      "bytes": 244905,
+      "sha256": "02a8801bc6b2a80921bf3d7895c63084d53bae2a3c86783adce5ae2b89a1825b",
+      "url": "https://files.pythonhosted.org/packages/d7/4f/6429bb372197194e65bb33885cd112c7008c2b9cf7496285874aa274e506/filelock-4.3.2-py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/filelock/4.3.2/json",
+      "license_expression": "MIT",
+      "license_classifiers": []
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "requires_python": ">=3.10",
+      "requires_dist": [],
+      "filename": "fsspec-2026.9.0-py3-none-any.whl",
+      "bytes": 221738,
+      "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f",
+      "url": "https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/fsspec/2026.9.0/json",
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": []
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "requires_python": ">=3.8",
+      "requires_dist": [],
+      "filename": "h11-0.16.0-py3-none-any.whl",
+      "bytes": 37515,
+      "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+      "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/h11/0.16.0/json",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "hf-xet",
+      "version": "1.8.0",
+      "requires_python": ">=3.8",
+      "requires_dist": [],
+      "filename": "hf_xet-1.8.0-cp38-abi3-win_amd64.whl",
+      "bytes": 3911559,
+      "sha256": "92188598dedc1e1f5609bd718d4db8687a6c89915553912571e2f587892eecec",
+      "url": "https://files.pythonhosted.org/packages/97/4d/2c76a992b370ff77d0b5219275779f8c9a7dabb8ee649deb265dfed84d0f/hf_xet-1.8.0-cp38-abi3-win_amd64.whl",
+      "metadata_url": "https://pypi.org/pypi/hf-xet/1.8.0/json",
+      "license_expression": "Apache-2.0",
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ]
+    },
+    {
+      "name": "httpcore2",
+      "version": "2.17.1",
+      "requires_python": ">=3.11",
+      "requires_dist": [
+        "h11>=0.16",
+        "truststore>=0.10"
+      ],
+      "filename": "httpcore2-2.17.1-py3-none-any.whl",
+      "bytes": 86783,
+      "sha256": "b2c2d4eea12e99def2ff6df2b3c79db51a443af605ba05aff597dea495a0a5f8",
+      "url": "https://files.pythonhosted.org/packages/41/b8/9d380c914fa04858b241e4a83e3b45f6f0518a839d221e4f4472498aedb9/httpcore2-2.17.1-py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/httpcore2/2.17.1/json",
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "httpx2",
+      "version": "2.17.1",
+      "requires_python": ">=3.11",
+      "requires_dist": [
+        "anyio>=4.10; sys_platform != \"emscripten\"",
+        "httpcore2==2.17.1; sys_platform != \"emscripten\"",
+        "httpx2-jsfetch; sys_platform == \"emscripten\" and python_version >= \"3.12\"",
+        "idna>=3.18",
+        "truststore>=0.10; sys_platform != \"emscripten\"",
+        "typing-extensions>=4.5.0; python_version < \"3.13\""
+      ],
+      "filename": "httpx2-2.17.1-py3-none-any.whl",
+      "bytes": 99038,
+      "sha256": "8bfe9522275b4ba60161493b4cd22d2c397ad31e52e99a594c46c91a519beae6",
+      "url": "https://files.pythonhosted.org/packages/06/8f/c27911a14599cf1193f7a23bae6cf8c0cbed6526dc2919a44c5fbf355237/httpx2-2.17.1-py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/httpx2/2.17.1/json",
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "huggingface-hub",
+      "version": "2.5.0",
+      "requires_python": ">=3.10.0",
+      "requires_dist": [
+        "click<9.0.0,>=8.4.2",
+        "filelock>=3.10.0",
+        "fsspec>=2023.5.0",
+        "hf-xet<2.0.0,>=1.6.0; platform_machine == \"x86_64\" or platform_machine == \"amd64\" or platform_machine == \"AMD64\" or platform_machine == \"arm64\" or platform_machine == \"ARM64\" or platform_machine == \"aarch64\"",
+        "httpx2<3,>=2.0.0",
+        "packaging>=20.9",
+        "pyyaml>=5.1",
+        "tomli>=1.1.0; python_version < \"3.11\"",
+        "tqdm>=4.42.1",
+        "typing-extensions>=4.1.0"
+      ],
+      "filename": "huggingface_hub-2.5.0-py3-none-any.whl",
+      "bytes": 863578,
+      "sha256": "f8565260f2031f5a62301d01d8d80bf6f889390f3c3f1b1cfe6d7e10b5a02db8",
+      "url": "https://files.pythonhosted.org/packages/2f/fa/918231dbefebfee731685a29f7677c7105bf59901532c416aa333a91959f/huggingface_hub-2.5.0-py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/huggingface-hub/2.5.0/json",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ]
+    },
+    {
+      "name": "idna",
+      "version": "3.20",
+      "requires_python": ">=3.9",
+      "requires_dist": [],
+      "filename": "idna-3.20-py3-none-any.whl",
+      "bytes": 69583,
+      "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c",
+      "url": "https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/idna/3.20/json",
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": []
+    },
+    {
+      "name": "jinja2",
+      "version": "3.1.6",
+      "requires_python": ">=3.7",
+      "requires_dist": [
+        "MarkupSafe>=2.0"
+      ],
+      "filename": "jinja2-3.1.6-py3-none-any.whl",
+      "bytes": 134899,
+      "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+      "url": "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/jinja2/3.1.6/json",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "markupsafe",
+      "version": "3.0.4",
+      "requires_python": ">=3.9",
+      "requires_dist": [],
+      "filename": "markupsafe-3.0.4-cp311-cp311-win_amd64.whl",
+      "bytes": 14328,
+      "sha256": "fdb4ca07ab75ffadab4a8b135ad59cdbb3156b99310f3d565370da74a15d6bd3",
+      "url": "https://files.pythonhosted.org/packages/91/89/f2b509f7bf79352e40117824c1070dbeafd4df67031d3fa98165a3134228/markupsafe-3.0.4-cp311-cp311-win_amd64.whl",
+      "metadata_url": "https://pypi.org/pypi/markupsafe/3.0.4/json",
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": []
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0",
+      "requires_python": "",
+      "requires_dist": [],
+      "filename": "mpmath-1.3.0-py3-none-any.whl",
+      "bytes": 536198,
+      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+      "url": "https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/mpmath/1.3.0/json",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "networkx",
+      "version": "3.6.1",
+      "requires_python": "!=3.14.1,>=3.11",
+      "requires_dist": [],
+      "filename": "networkx-3.6.1-py3-none-any.whl",
+      "bytes": 2068504,
+      "sha256": "d47fbf302e7d9cbbb9e2555a0d267983d2aa476bac30e90dfbe5669bd57f3762",
+      "url": "https://files.pythonhosted.org/packages/9e/c9/b2622292ea83fbb4ec318f5b9ab867d0a28ab43c5717bb85b0a5f6b3b0a4/networkx-3.6.1-py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/networkx/3.6.1/json",
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": []
+    },
+    {
+      "name": "numpy",
+      "version": "2.4.4",
+      "requires_python": ">=3.11",
+      "requires_dist": [],
+      "filename": "numpy-2.4.4-cp311-cp311-win_amd64.whl",
+      "bytes": 12614257,
+      "sha256": "6bbe4eb67390b0a0265a2c25458f6b90a409d5d069f1041e6aff1e27e3d9a79e",
+      "url": "https://files.pythonhosted.org/packages/bd/63/05d193dbb4b5eec1eca73822d80da98b511f8328ad4ae3ca4caf0f4db91d/numpy-2.4.4-cp311-cp311-win_amd64.whl",
+      "metadata_url": "https://pypi.org/pypi/numpy/2.4.4/json",
+      "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "license_classifiers": []
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "requires_python": ">=3.10",
+      "requires_dist": [],
+      "filename": "packaging-26.4-py3-none-any.whl",
+      "bytes": 140049,
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "url": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/packaging/26.4/json",
+      "license_expression": "Apache-2.0 OR BSD-2-Clause",
+      "license_classifiers": []
+    },
+    {
+      "name": "pip",
+      "version": "26.3",
+      "requires_python": ">=3.10",
+      "requires_dist": [],
+      "filename": "pip-26.3-py3-none-any.whl",
+      "bytes": 1950951,
+      "sha256": "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13",
+      "url": "https://files.pythonhosted.org/packages/07/25/ee8c38ae72d66b844ce8eb9711ba905dba21ca1a8a0c960057c41cd23337/pip-26.3-py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/pip/26.3/json",
+      "license_expression": "MIT",
+      "license_classifiers": []
+    },
+    {
+      "name": "pyyaml",
+      "version": "6.0.4",
+      "requires_python": ">=3.10",
+      "requires_dist": [],
+      "filename": "pyyaml-6.0.4-cp311-cp311-win_amd64.whl",
+      "bytes": 161819,
+      "sha256": "0db75f402e99c25239003a499c214a61947b4ef5312af34711d4c63e5c179318",
+      "url": "https://files.pythonhosted.org/packages/7f/c6/ffe94f3159f3543b1ea1702519e1e0a74a67f3a255c286c1f00d51780b82/pyyaml-6.0.4-cp311-cp311-win_amd64.whl",
+      "metadata_url": "https://pypi.org/pypi/pyyaml/6.0.4/json",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ]
+    },
+    {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "requires_python": ">=3.10",
+      "requires_dist": [],
+      "filename": "setuptools-84.2.1-py3-none-any.whl",
+      "bytes": 876263,
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+      "url": "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/setuptools/84.2.1/json",
+      "license_expression": "MIT",
+      "license_classifiers": []
+    },
+    {
+      "name": "sympy",
+      "version": "1.14.0",
+      "requires_python": ">=3.9",
+      "requires_dist": [
+        "mpmath<1.4,>=1.1.0"
+      ],
+      "filename": "sympy-1.14.0-py3-none-any.whl",
+      "bytes": 6299353,
+      "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+      "url": "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/sympy/1.14.0/json",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ]
+    },
+    {
+      "name": "torch",
+      "version": "2.15.0",
+      "requires_python": ">=3.11",
+      "requires_dist": [
+        "filelock",
+        "typing-extensions>=4.13.0",
+        "setuptools>=77.0.3",
+        "sympy>=1.13.3",
+        "networkx>=2.5.1",
+        "jinja2",
+        "fsspec>=0.8.5",
+        "cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.2.2; platform_system == \"Linux\"",
+        "cuda-bindings<14,>=13.0.3; platform_system == \"Linux\" and python_version < \"3.15\"",
+        "nvidia-cudnn-cu13==9.26.0.51; platform_system == \"Linux\"",
+        "nvidia-cusparselt-cu13==0.8.1; platform_system == \"Linux\"",
+        "nvidia-nccl-cu13==2.30.7; platform_system == \"Linux\"",
+        "nvidia-nvshmem-cu13==3.7.2; platform_system == \"Linux\"",
+        "triton~=3.9.0; platform_system == \"Linux\" and python_version < \"3.16\""
+      ],
+      "filename": "torch-2.15.0-cp311-cp311-win_amd64.whl",
+      "bytes": 126720349,
+      "sha256": "d2c5938f593a47cf6d151a16d130a3cc3f0c105df1b905a571efc00b01e38c1f",
+      "url": "https://files.pythonhosted.org/packages/d1/7e/7f1252812e8048bc24f203fc0757a251f26af797b4ff986e19046e2b5f73/torch-2.15.0-cp311-cp311-win_amd64.whl",
+      "metadata_url": "https://pypi.org/pypi/torch/2.15.0/json",
+      "license_expression": "Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND Zlib",
+      "license_classifiers": []
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.1",
+      "requires_python": ">=3.8",
+      "requires_dist": [
+        "colorama; platform_system == \"Windows\""
+      ],
+      "filename": "tqdm-4.70.1-py3-none-any.whl",
+      "bytes": 80199,
+      "sha256": "c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73",
+      "url": "https://files.pythonhosted.org/packages/a7/03/921a3d3c75785aca9ebfbfcabfbc3a1be12e2ab5265deb026d55a5a3f83e/tqdm-4.70.1-py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/tqdm/4.70.1/json",
+      "license_expression": null,
+      "license_classifiers": []
+    },
+    {
+      "name": "truststore",
+      "version": "0.10.5",
+      "requires_python": ">=3.10",
+      "requires_dist": [],
+      "filename": "truststore-0.10.5-py3-none-any.whl",
+      "bytes": 19017,
+      "sha256": "9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c",
+      "url": "https://files.pythonhosted.org/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/truststore/0.10.5/json",
+      "license_expression": "MIT",
+      "license_classifiers": []
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "requires_python": ">=3.9",
+      "requires_dist": [],
+      "filename": "typing_extensions-4.16.0-py3-none-any.whl",
+      "bytes": 45571,
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+      "metadata_url": "https://pypi.org/pypi/typing-extensions/4.16.0/json",
+      "license_expression": "PSF-2.0",
+      "license_classifiers": []
+    }
+  ],
+  "wheel_metadata_rows": [
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "url": "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl.metadata",
+      "metadata_sha256": "b184ac9cd097e2bb7f90d42799346cc91c276095d000d95d7f7ddd407d0c887e",
+      "requires_python": ">=3.10",
+      "active_requires_dist": [
+        "idna>=2.8",
+        "typing_extensions>=4.16.0; python_version < \"3.15\""
+      ],
+      "errors": []
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "url": "https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl.metadata",
+      "metadata_sha256": "63d23e734a4c63191d956c85a399291729141377c9af847dcd2b4b450e0b81cc",
+      "requires_python": ">=3.10",
+      "active_requires_dist": [],
+      "errors": []
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6",
+      "url": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl.metadata",
+      "metadata_sha256": "7baed29eb50c3b29bdb33ff84e3177bf1bc05784f7685ecdcaa4471c7dd810cc",
+      "requires_python": "!=3.0.*,!=3.1.*,!=3.2.*,!=3.3.*,!=3.4.*,!=3.5.*,!=3.6.*,>=2.7",
+      "active_requires_dist": [],
+      "errors": []
+    },
+    {
+      "name": "filelock",
+      "version": "4.3.2",
+      "url": "https://files.pythonhosted.org/packages/d7/4f/6429bb372197194e65bb33885cd112c7008c2b9cf7496285874aa274e506/filelock-4.3.2-py3-none-any.whl.metadata",
+      "metadata_sha256": "64c1959acbca5fe7e975e4c64b2ff0d91a10b752fed23b30fb1a219e3a6a5e4e",
+      "requires_python": ">=3.11",
+      "active_requires_dist": [],
+      "errors": []
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "url": "https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl.metadata",
+      "metadata_sha256": "68f5a262767510638e9b1933b1493f2baadc9616fe1e696f62aedd59c8c0a37c",
+      "requires_python": ">=3.10",
+      "active_requires_dist": [],
+      "errors": []
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl.metadata",
+      "metadata_sha256": "28f326098ac09fcba79b8f180f96087c841fe2456215cb7b872a9c7d5cd19d64",
+      "requires_python": ">=3.8",
+      "active_requires_dist": [],
+      "errors": []
+    },
+    {
+      "name": "hf-xet",
+      "version": "1.8.0",
+      "url": "https://files.pythonhosted.org/packages/97/4d/2c76a992b370ff77d0b5219275779f8c9a7dabb8ee649deb265dfed84d0f/hf_xet-1.8.0-cp38-abi3-win_amd64.whl.metadata",
+      "metadata_sha256": "b040438f9e531bcffbdf9e6f49ed3dec0cd91c301e01b744fa25abe91c8281a4",
+      "requires_python": ">=3.8",
+      "active_requires_dist": [],
+      "errors": []
+    },
+    {
+      "name": "httpcore2",
+      "version": "2.17.1",
+      "url": "https://files.pythonhosted.org/packages/41/b8/9d380c914fa04858b241e4a83e3b45f6f0518a839d221e4f4472498aedb9/httpcore2-2.17.1-py3-none-any.whl.metadata",
+      "metadata_sha256": "7589a740cc257c1c6b5594a5aca34e7ef22f04df502c6ddd0b48ba879c1f1124",
+      "requires_python": ">=3.11",
+      "active_requires_dist": [
+        "h11>=0.16",
+        "truststore>=0.10"
+      ],
+      "errors": []
+    },
+    {
+      "name": "httpx2",
+      "version": "2.17.1",
+      "url": "https://files.pythonhosted.org/packages/06/8f/c27911a14599cf1193f7a23bae6cf8c0cbed6526dc2919a44c5fbf355237/httpx2-2.17.1-py3-none-any.whl.metadata",
+      "metadata_sha256": "b0d661b2cdaea4e84e7ad034ed6dce43bae18a1157720d60c653b04cdb547544",
+      "requires_python": ">=3.11",
+      "active_requires_dist": [
+        "anyio>=4.10; sys_platform != 'emscripten'",
+        "httpcore2==2.17.1; sys_platform != 'emscripten'",
+        "idna>=3.18",
+        "truststore>=0.10; sys_platform != 'emscripten'",
+        "typing-extensions>=4.5.0; python_version < '3.13'"
+      ],
+      "errors": []
+    },
+    {
+      "name": "huggingface-hub",
+      "version": "2.5.0",
+      "url": "https://files.pythonhosted.org/packages/2f/fa/918231dbefebfee731685a29f7677c7105bf59901532c416aa333a91959f/huggingface_hub-2.5.0-py3-none-any.whl.metadata",
+      "metadata_sha256": "e0266a91f9e432aa9169ab1c2f0b5078f8c14330456ca53ebf557d075185ca91",
+      "requires_python": ">=3.10.0",
+      "active_requires_dist": [
+        "click<9.0.0,>=8.4.2",
+        "filelock>=3.10.0",
+        "fsspec>=2023.5.0",
+        "hf-xet<2.0.0,>=1.6.0; platform_machine == \"x86_64\" or platform_machine == \"amd64\" or platform_machine == \"AMD64\" or platform_machine == \"arm64\" or platform_machine == \"ARM64\" or platform_machine == \"aarch64\"",
+        "httpx2<3,>=2.0.0",
+        "packaging>=20.9",
+        "pyyaml>=5.1",
+        "tqdm>=4.42.1",
+        "typing-extensions>=4.1.0"
+      ],
+      "errors": []
+    },
+    {
+      "name": "idna",
+      "version": "3.20",
+      "url": "https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl.metadata",
+      "metadata_sha256": "dbd8c14c1e4ca1e0c9824a6dbc7cbbf78884f38eb52d91148cd3025f671e4b85",
+      "requires_python": ">=3.9",
+      "active_requires_dist": [],
+      "errors": []
+    },
+    {
+      "name": "jinja2",
+      "version": "3.1.6",
+      "url": "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl.metadata",
+      "metadata_sha256": "68c5548fb67c4132a13898d9b31ec50c6bea2abdd915d921f214355c3a6499c8",
+      "requires_python": ">=3.7",
+      "active_requires_dist": [
+        "MarkupSafe>=2.0"
+      ],
+      "errors": []
+    },
+    {
+      "name": "markupsafe",
+      "version": "3.0.4",
+      "url": "https://files.pythonhosted.org/packages/91/89/f2b509f7bf79352e40117824c1070dbeafd4df67031d3fa98165a3134228/markupsafe-3.0.4-cp311-cp311-win_amd64.whl.metadata",
+      "metadata_sha256": "08fa79954ab288d778b0fee4f0e6c7dbc869e545a415747d1324622465d3b08d",
+      "requires_python": ">=3.9",
+      "active_requires_dist": [],
+      "errors": []
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0",
+      "url": "https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl.metadata",
+      "metadata_sha256": "44b66ea444b9c0d19ae94815d356bf047ae6b680c19268b5c265687cd6a81406",
+      "requires_python": null,
+      "active_requires_dist": [],
+      "errors": []
+    },
+    {
+      "name": "networkx",
+      "version": "3.6.1",
+      "url": "https://files.pythonhosted.org/packages/9e/c9/b2622292ea83fbb4ec318f5b9ab867d0a28ab43c5717bb85b0a5f6b3b0a4/networkx-3.6.1-py3-none-any.whl.metadata",
+      "metadata_sha256": "aca5d94a97d1f70f301d033addb635f6e66be8973a00aba4127637eed2ef316a",
+      "requires_python": "!=3.14.1,>=3.11",
+      "active_requires_dist": [],
+      "errors": []
+    },
+    {
+      "name": "numpy",
+      "version": "2.4.4",
+      "url": "https://files.pythonhosted.org/packages/bd/63/05d193dbb4b5eec1eca73822d80da98b511f8328ad4ae3ca4caf0f4db91d/numpy-2.4.4-cp311-cp311-win_amd64.whl.metadata",
+      "metadata_sha256": "8f9e04338ffa930868a2d157ce44f6e4cb7ac524b968fb13d04187a6ac575282",
+      "requires_python": ">=3.11",
+      "active_requires_dist": [],
+      "errors": []
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "url": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl.metadata",
+      "metadata_sha256": "f2fe7a3440ed0e67f703ec9cf0275c9f9b27be0eae3844258606caa7b0c56d62",
+      "requires_python": ">=3.10",
+      "active_requires_dist": [],
+      "errors": []
+    },
+    {
+      "name": "pip",
+      "version": "26.3",
+      "url": "https://files.pythonhosted.org/packages/07/25/ee8c38ae72d66b844ce8eb9711ba905dba21ca1a8a0c960057c41cd23337/pip-26.3-py3-none-any.whl.metadata",
+      "metadata_sha256": "ad63a8564cd158c8de9e6a912e92776b4abc56cfa2d8286ef4c35bfb9cb9e439",
+      "requires_python": ">=3.10",
+      "active_requires_dist": [],
+      "errors": []
+    },
+    {
+      "name": "pyyaml",
+      "version": "6.0.4",
+      "url": "https://files.pythonhosted.org/packages/7f/c6/ffe94f3159f3543b1ea1702519e1e0a74a67f3a255c286c1f00d51780b82/pyyaml-6.0.4-cp311-cp311-win_amd64.whl.metadata",
+      "metadata_sha256": "585dbe99cc34d718ad3bf7ac539e8f5624b427d4f2e69a2a3943fdee53881aa5",
+      "requires_python": ">=3.10",
+      "active_requires_dist": [],
+      "errors": []
+    },
+    {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "url": "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl.metadata",
+      "metadata_sha256": "24939b84ead30ff4581918c8d5a95aafd377f6a8afc61f30ea18358a8786bfa4",
+      "requires_python": ">=3.10",
+      "active_requires_dist": [],
+      "errors": []
+    },
+    {
+      "name": "sympy",
+      "version": "1.14.0",
+      "url": "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl.metadata",
+      "metadata_sha256": "b756c2fbfd5be05ac5bdb0ebca61f55618f30f633ed92d88a5687429313a7595",
+      "requires_python": ">=3.9",
+      "active_requires_dist": [
+        "mpmath<1.4,>=1.1.0"
+      ],
+      "errors": []
+    },
+    {
+      "name": "torch",
+      "version": "2.15.0",
+      "url": "https://files.pythonhosted.org/packages/d1/7e/7f1252812e8048bc24f203fc0757a251f26af797b4ff986e19046e2b5f73/torch-2.15.0-cp311-cp311-win_amd64.whl.metadata",
+      "metadata_sha256": "5698aab771330b08b18484ca0fa16fef6dc23031cbc36290b114c9b06904ad5c",
+      "requires_python": ">=3.11",
+      "active_requires_dist": [
+        "filelock",
+        "typing-extensions>=4.13.0",
+        "setuptools>=77.0.3",
+        "sympy>=1.13.3",
+        "networkx>=2.5.1",
+        "jinja2",
+        "fsspec>=0.8.5"
+      ],
+      "errors": []
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.1",
+      "url": "https://files.pythonhosted.org/packages/a7/03/921a3d3c75785aca9ebfbfcabfbc3a1be12e2ab5265deb026d55a5a3f83e/tqdm-4.70.1-py3-none-any.whl.metadata",
+      "metadata_sha256": "a5da70b966afea3a759716041bad7187f2ece02c22348cf9e7c0a512bbf15f57",
+      "requires_python": ">=3.8",
+      "active_requires_dist": [
+        "colorama; platform_system == \"Windows\""
+      ],
+      "errors": []
+    },
+    {
+      "name": "truststore",
+      "version": "0.10.5",
+      "url": "https://files.pythonhosted.org/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl.metadata",
+      "metadata_sha256": "1fd496f290853214e630d96f7163d2dd916f84ebe634b58aa827d6853e8f8610",
+      "requires_python": ">= 3.10",
+      "active_requires_dist": [],
+      "errors": []
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl.metadata",
+      "metadata_sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46",
+      "requires_python": ">=3.9",
+      "active_requires_dist": [],
+      "errors": []
+    }
+  ],
+  "active_dependency_edges": [
+    {
+      "from": "huggingface-hub",
+      "requirement": "click<9.0.0,>=8.4.2",
+      "to": "click"
+    },
+    {
+      "from": "huggingface-hub",
+      "requirement": "filelock>=3.10.0",
+      "to": "filelock"
+    },
+    {
+      "from": "huggingface-hub",
+      "requirement": "fsspec>=2023.5.0",
+      "to": "fsspec"
+    },
+    {
+      "from": "huggingface-hub",
+      "requirement": "hf-xet<2.0.0,>=1.6.0; platform_machine == \"x86_64\" or platform_machine == \"amd64\" or platform_machine == \"AMD64\" or platform_machine == \"arm64\" or platform_machine == \"ARM64\" or platform_machine == \"aarch64\"",
+      "to": "hf-xet"
+    },
+    {
+      "from": "huggingface-hub",
+      "requirement": "httpx2<3,>=2.0.0",
+      "to": "httpx2"
+    },
+    {
+      "from": "huggingface-hub",
+      "requirement": "packaging>=20.9",
+      "to": "packaging"
+    },
+    {
+      "from": "huggingface-hub",
+      "requirement": "pyyaml>=5.1",
+      "to": "pyyaml"
+    },
+    {
+      "from": "huggingface-hub",
+      "requirement": "tqdm>=4.42.1",
+      "to": "tqdm"
+    },
+    {
+      "from": "huggingface-hub",
+      "requirement": "typing-extensions>=4.1.0",
+      "to": "typing-extensions"
+    },
+    {
+      "from": "tqdm",
+      "requirement": "colorama; platform_system == \"Windows\"",
+      "to": "colorama"
+    },
+    {
+      "from": "httpx2",
+      "requirement": "anyio>=4.10; sys_platform != 'emscripten'",
+      "to": "anyio"
+    },
+    {
+      "from": "httpx2",
+      "requirement": "httpcore2==2.17.1; sys_platform != 'emscripten'",
+      "to": "httpcore2"
+    },
+    {
+      "from": "httpx2",
+      "requirement": "idna>=3.18",
+      "to": "idna"
+    },
+    {
+      "from": "httpx2",
+      "requirement": "truststore>=0.10; sys_platform != 'emscripten'",
+      "to": "truststore"
+    },
+    {
+      "from": "httpx2",
+      "requirement": "typing-extensions>=4.5.0; python_version < '3.13'",
+      "to": "typing-extensions"
+    },
+    {
+      "from": "httpcore2",
+      "requirement": "h11>=0.16",
+      "to": "h11"
+    },
+    {
+      "from": "httpcore2",
+      "requirement": "truststore>=0.10",
+      "to": "truststore"
+    },
+    {
+      "from": "anyio",
+      "requirement": "idna>=2.8",
+      "to": "idna"
+    },
+    {
+      "from": "anyio",
+      "requirement": "typing_extensions>=4.16.0; python_version < \"3.15\"",
+      "to": "typing-extensions"
+    },
+    {
+      "from": "torch",
+      "requirement": "filelock",
+      "to": "filelock"
+    },
+    {
+      "from": "torch",
+      "requirement": "typing-extensions>=4.13.0",
+      "to": "typing-extensions"
+    },
+    {
+      "from": "torch",
+      "requirement": "setuptools>=77.0.3",
+      "to": "setuptools"
+    },
+    {
+      "from": "torch",
+      "requirement": "sympy>=1.13.3",
+      "to": "sympy"
+    },
+    {
+      "from": "torch",
+      "requirement": "networkx>=2.5.1",
+      "to": "networkx"
+    },
+    {
+      "from": "torch",
+      "requirement": "jinja2",
+      "to": "jinja2"
+    },
+    {
+      "from": "torch",
+      "requirement": "fsspec>=0.8.5",
+      "to": "fsspec"
+    },
+    {
+      "from": "jinja2",
+      "requirement": "MarkupSafe>=2.0",
+      "to": "markupsafe"
+    },
+    {
+      "from": "sympy",
+      "requirement": "mpmath<1.4,>=1.1.0",
+      "to": "mpmath"
+    }
+  ],
+  "wheel_count": 25,
+  "wheel_reference_bytes": 157482475,
+  "selected_model_bytes": 312108648,
+  "code_reference_bytes": 218310,
+  "full_reported_model_bytes": 624134936,
+  "alternative_serialization_bytes": 312026288,
+  "total_fixed_reference_bytes": 469809433,
+  "additional_reference_bytes_after_reported_model_before_wheel_reuse": 157700785,
+  "additional_reference_bytes_if_all_shared_wheels_verified": 218310,
+  "shared_wheel_references_only_not_verified_owner_reuse": true,
+  "source_receipt": {
+    "ledger_path": "catalog/execution/2026-11-19-acquisition-ledger.json",
+    "revision": "22f1e4bfd65b16d47fec696f37ffa419fa00679b",
+    "status": "VERIFIED",
+    "source_bytes": 624134936,
+    "files_verified": 6,
+    "weight_files_sha256": [
+      {
+        "path": "best_validation_checkpoint.pth",
+        "sha256": "933850d7941afe58e5bdf838424ec7160cef9764fbcb26c6462c61c5648a3859"
+      },
+      {
+        "path": "model.safetensors",
+        "sha256": "5b581f6408d42d8f91f59110765f4113d8f094c21a7dd362133bc44515f63717"
+      }
+    ],
+    "owner_live_reverified": false
+  },
+  "scopes": [
+    {
+      "id": "matrixformer-reported-model",
+      "repo_id": "Tabimpute/MatrixFormer",
+      "revision": "22f1e4bfd65b16d47fec696f37ffa419fa00679b",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 1519,
+          "sha256": null,
+          "git_blob_sha1": "a6344aac8c09253b3b630fb776ae94478aa0275b"
+        },
+        {
+          "path": "README.md",
+          "bytes": 8392,
+          "sha256": null,
+          "git_blob_sha1": "0c57e87123d3938e09269706099b3a253d1299ea"
+        },
+        {
+          "path": "best_validation_checkpoint.pth",
+          "bytes": 312096387,
+          "sha256": "933850d7941afe58e5bdf838424ec7160cef9764fbcb26c6462c61c5648a3859",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "config.json",
+          "bytes": 503,
+          "sha256": null,
+          "git_blob_sha1": "93ade945f2d9a402b1f2405beda177c0b44ca0ca"
+        },
+        {
+          "path": "model.safetensors",
+          "bytes": 312026288,
+          "sha256": "5b581f6408d42d8f91f59110765f4113d8f094c21a7dd362133bc44515f63717",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "release.json",
+          "bytes": 1847,
+          "sha256": null,
+          "git_blob_sha1": "da6050742d15eef3ae4a1bcdc4cd9a9b97aa34c3"
+        }
+      ],
+      "file_count": 6,
+      "bytes": 624134936
+    },
+    {
+      "id": "matrixformer-original-selected",
+      "repo_id": "Tabimpute/MatrixFormer",
+      "revision": "22f1e4bfd65b16d47fec696f37ffa419fa00679b",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 1519,
+          "sha256": null,
+          "git_blob_sha1": "a6344aac8c09253b3b630fb776ae94478aa0275b"
+        },
+        {
+          "path": "README.md",
+          "bytes": 8392,
+          "sha256": null,
+          "git_blob_sha1": "0c57e87123d3938e09269706099b3a253d1299ea"
+        },
+        {
+          "path": "best_validation_checkpoint.pth",
+          "bytes": 312096387,
+          "sha256": "933850d7941afe58e5bdf838424ec7160cef9764fbcb26c6462c61c5648a3859",
+          "git_blob_sha1": null
+        },
+        {
+          "path": "config.json",
+          "bytes": 503,
+          "sha256": null,
+          "git_blob_sha1": "93ade945f2d9a402b1f2405beda177c0b44ca0ca"
+        },
+        {
+          "path": "release.json",
+          "bytes": 1847,
+          "sha256": null,
+          "git_blob_sha1": "da6050742d15eef3ae4a1bcdc4cd9a9b97aa34c3"
+        }
+      ],
+      "file_count": 5,
+      "bytes": 312108648
+    },
+    {
+      "id": "matrixformer-code",
+      "repo_id": "jacobf18/MatrixFormer",
+      "revision": "a8410b244eb1def6c3d364fec642f725bf43203f",
+      "files": [
+        {
+          "path": "LICENSE",
+          "bytes": 11357,
+          "sha256": null,
+          "git_blob_sha1": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+        },
+        {
+          "path": "README.md",
+          "bytes": 15171,
+          "sha256": null,
+          "git_blob_sha1": "8585e0ee585437878980442228345be7e157082f"
+        },
+        {
+          "path": "TRAINING.md",
+          "bytes": 9036,
+          "sha256": null,
+          "git_blob_sha1": "aa7ee756ccaec33752d00ecc9a9e35633b4156eb"
+        },
+        {
+          "path": "pyproject.toml",
+          "bytes": 912,
+          "sha256": null,
+          "git_blob_sha1": "92cc33b1163a584795442a86d1f2bb769c4ef9a0"
+        },
+        {
+          "path": "src/matrixformer/__init__.py",
+          "bytes": 230,
+          "sha256": null,
+          "git_blob_sha1": "c9926c78432aa161ff0b0c783599e2114b3f9aaa"
+        },
+        {
+          "path": "src/matrixformer/__main__.py",
+          "bytes": 4292,
+          "sha256": null,
+          "git_blob_sha1": "0fd684c38c72c6ac3060607dc390d625687d005d"
+        },
+        {
+          "path": "src/matrixformer/_inference.py",
+          "bytes": 6721,
+          "sha256": null,
+          "git_blob_sha1": "aab20c4ff021cc6f7d1ee1c49495391a3003887c"
+        },
+        {
+          "path": "src/matrixformer/_model.py",
+          "bytes": 7234,
+          "sha256": null,
+          "git_blob_sha1": "e439b74e1c6816f1ddd4cd602fe76f0b5c5737e0"
+        },
+        {
+          "path": "src/matrixformer/artifacts.py",
+          "bytes": 2205,
+          "sha256": null,
+          "git_blob_sha1": "ae648644f05c738e0c0d891b8f85bb3910986f2d"
+        },
+        {
+          "path": "src/matrixformer/assets/borders.pt",
+          "bytes": 21148,
+          "sha256": "5599c231bc5eebc583b946acb22d44803ac5e3171efcc2dba10b704deef6ee96",
+          "git_blob_sha1": "52900c3cb63473474b5c95fd8baf2c1a3ac5f712"
+        },
+        {
+          "path": "src/matrixformer/assets/checkpoints.json",
+          "bytes": 693,
+          "sha256": null,
+          "git_blob_sha1": "eafeddbbb547352923e793cf2c1c8a36a7d3af52"
+        },
+        {
+          "path": "src/matrixformer/imputer.py",
+          "bytes": 4866,
+          "sha256": null,
+          "git_blob_sha1": "662db293d26915663d83c9ec7206515520b0ddb1"
+        },
+        {
+          "path": "src/matrixformer/training/__init__.py",
+          "bytes": 69,
+          "sha256": null,
+          "git_blob_sha1": "1aa833a6525c5fa5168489dbac8d798de9dd06dc"
+        },
+        {
+          "path": "src/matrixformer/training/__main__.py",
+          "bytes": 12284,
+          "sha256": null,
+          "git_blob_sha1": "17e89bf2cdcff306bf528bdd61d2078e9d98af66"
+        },
+        {
+          "path": "src/matrixformer/training/_latent.py",
+          "bytes": 1684,
+          "sha256": null,
+          "git_blob_sha1": "cdbd4eced9777760b92b48e3ca1ea5c1161ae8e9"
+        },
+        {
+          "path": "src/matrixformer/training/_masks.py",
+          "bytes": 20889,
+          "sha256": null,
+          "git_blob_sha1": "6dfee602f8d2b73b7bcad4904f1281245f421702"
+        },
+        {
+          "path": "src/matrixformer/training/_neural_masks.py",
+          "bytes": 10314,
+          "sha256": null,
+          "git_blob_sha1": "f4742d8b29b17ccd963d5ccaedf74492ed9ea6fe"
+        },
+        {
+          "path": "src/matrixformer/training/_ratings.py",
+          "bytes": 27552,
+          "sha256": null,
+          "git_blob_sha1": "41adc8c96ee9df342ce52aff16d5f70b2215e19e"
+        },
+        {
+          "path": "src/matrixformer/training/_spectral.py",
+          "bytes": 8074,
+          "sha256": null,
+          "git_blob_sha1": "a514ba542012974c2b1adef557fe2d2c4757b5f6"
+        },
+        {
+          "path": "src/matrixformer/training/_support.py",
+          "bytes": 10639,
+          "sha256": null,
+          "git_blob_sha1": "ec687a74c451d236881b661abb5fb396435ddad6"
+        },
+        {
+          "path": "src/matrixformer/training/components.json",
+          "bytes": 7299,
+          "sha256": null,
+          "git_blob_sha1": "ca9f67026a9a5cc630ea1991bf0504ba5dd0b3fa"
+        },
+        {
+          "path": "src/matrixformer/training/forward.py",
+          "bytes": 4577,
+          "sha256": null,
+          "git_blob_sha1": "bab53f3b193b76894cfdbcced67c3c61fe876482"
+        },
+        {
+          "path": "src/matrixformer/training/objective.py",
+          "bytes": 2743,
+          "sha256": null,
+          "git_blob_sha1": "611207c1e6699fa3faf3b78ae34c6e992daf2bd7"
+        },
+        {
+          "path": "src/matrixformer/training/prior.py",
+          "bytes": 13233,
+          "sha256": null,
+          "git_blob_sha1": "3f0b6cd12fb69270a71feac121b82b4c1db8f079"
+        },
+        {
+          "path": "src/matrixformer/training/scientific_panels.py",
+          "bytes": 9657,
+          "sha256": null,
+          "git_blob_sha1": "ab729de483bcba69c7906a16f865be012e549bd9"
+        },
+        {
+          "path": "src/matrixformer/training/scientific_processes.py",
+          "bytes": 5431,
+          "sha256": null,
+          "git_blob_sha1": "7218318c65e12db7b54224b6db7c6aab6faa846a"
+        }
+      ],
+      "file_count": 26,
+      "bytes": 218310
+    }
+  ],
+  "minimum_free_bytes": 200000000000,
+  "completion_level": "L2",
+  "l3_partial": "Exact active Python inference wheel subset and fixed local source path; build avoided via reviewed src layout, no wheel installation or runtime test",
+  "restore_contract": {
+    "source_root": "pinned code scope with src/matrixformer on Python module path; review source before authorized execution",
+    "model_root": "local explicit directory containing pinned original checkpoint and config; use from_pretrained(local_dir=...,local_files_only=True,device='cpu',precision='float32') only after separate execution authorization; no auto-download",
+    "initial_window": "32x16 synthetic numeric matrix; max_rows=32, max_cols=16; batch 1; CPU float32; record RAM and backend; no benchmark result",
+    "preserve_observed_entries": true,
+    "training_scope": "Not covered by inference wheel closure; scipy and training source dependencies separate",
+    "safetensors_note": "Both serializations historically reported; keep original .pth for strict official loader. Alternative excluded from new transfer scope, no removal until independent tensor parity and restoration established. weights_only=True is not a security certification."
+  },
+  "unknown": [
+    "Owner actual bytes, local hashes, OS/CPython/VC DLL and platform ABI, wheel binaries/license texts, installed/staging size and peak RAM, owner act rights, code/pickle security review, matched task/offline execution",
+    "Publisher pinned HF model card not freshly retrieved by web; model source identities inherited from R188 and exact receipt, current Hub repo metadata checked"
+  ],
+  "complete_dependency_inclusive_bytes": null,
+  "actual_owner_incremental_bytes": null,
+  "peak_inference_ram_bytes": null,
+  "peak_staging_bytes": null,
+  "physical_savings_bytes": null,
+  "final_selected_file_bytes": null,
+  "download_enabled": false,
+  "download_approved": false,
+  "model_execution_authorized": false,
+  "owner_local_hash_verified": false,
+  "offline_restore_verified": false,
+  "can_enter_approved_queue": false,
+  "no_retransfer_until_owner_hash_check": true,
+  "physical_delete_authorized": false
+}

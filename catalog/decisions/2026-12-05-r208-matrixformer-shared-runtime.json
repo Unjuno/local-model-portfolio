@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "round": "R208",
+  "date_jst": "2026-12-05",
+  "base_main_sha": "380807dd39e599ee33dca7d9ef0aa10ea390e271",
+  "decision": "KEEP",
+  "repo_id": "Tabimpute/MatrixFormer",
+  "formal_selection_unchanged": true,
+  "source_manifest": "manifests/drafts/r208-2026-12-05-matrixformer-shared-runtime.candidate.json",
+  "report": "docs/strategy/208-v108-matrixformer-shared-runtime.md",
+  "regression": "tests/test_r208_matrixformer_scope.mjs",
+  "previous_readiness": "catalog/readiness/v108-2026-12-05-r207-all247-gates.json",
+  "previous_preparation": "catalog/preparation/2026-12-05-insurance-bundles-v108-r207.json",
+  "previous_queue": "queues/proposed-v108-2026-12-05-r207.json",
+  "reference_wheel_scope_reused_bytes": 157482475,
+  "excluded_serialization_reference_bytes": 312026288,
+  "actual_owner_incremental_bytes": null,
+  "physical_savings_bytes": null,
+  "approved_downloads": 0,
+  "physical_deletions": 0,
+  "model_executions": 0,
+  "comparisons": [
+    {
+      "repo_id": "Tabimpute/TabImpute",
+      "decision": "HOLD_RESEARCH_ONLY",
+      "reason": "Publisher legacy entry-wise imputer and two distinct MatrixFormer specialists; no separate ensemble checkpoint, preserve single-network incumbent, paper comparison not exact matched release and specialist marginal utility unverified",
+      "source": "https://huggingface.co/Tabimpute/TabImpute"
+    },
+    {
+      "repo_id": "nvidia/Kumo-Tabular",
+      "decision": "KEEP",
+      "reason": "Supervised target prediction not general matrix completion; no matched replacement evidence"
+    }
+  ],
+  "primary_sources": [
+    "https://github.com/jacobf18/MatrixFormer/blob/a8410b244eb1def6c3d364fec642f725bf43203f/pyproject.toml",
+    "https://github.com/jacobf18/MatrixFormer/blob/a8410b244eb1def6c3d364fec642f725bf43203f/src/matrixformer/artifacts.py",
+    "https://github.com/jacobf18/MatrixFormer/blob/a8410b244eb1def6c3d364fec642f725bf43203f/src/matrixformer/_inference.py",
+    "https://github.com/jacobf18/MatrixFormer/blob/a8410b244eb1def6c3d364fec642f725bf43203f/src/matrixformer/imputer.py",
+    "https://jacobf18.github.io/MatrixFormer/",
+    "https://arxiv.org/abs/2610.06751",
+    "https://huggingface.co/Tabimpute/TabImpute",
+    "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/how-does-ai-act-apply-general-purpose-ai-models-released-open-source"
+  ],
+  "regulation": "EU GPAI open-source exemption limited to qualifying providers/obligations, systemic-risk exception; no evidence of new MatrixFormer-specific access restriction; no change in urgency or approval."
+}
