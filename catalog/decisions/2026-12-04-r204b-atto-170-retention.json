@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_COMPARISON_NO_SELECTION_CHANGE",
+  "date_jst": "2026-12-04",
+  "catalog_revision": "v108-20261204",
+  "source_catalog_main_sha": "cb9eeb11957f9f34971f31741786620b58c9401e",
+  "metric": "publisher mean nDCG@10 on BEIR ArguAna/NFCorpus/SciFact; publisher hardware and clock unverified, no owner replication",
+  "results": [
+    {
+      "repo_id": "NeuML/colbert-atto-170-8d",
+      "parameters": 170,
+      "mean": 0.1261,
+      "decision": "DO_NOT_ADD_NOW"
+    },
+    {
+      "repo_id": "NeuML/colbert-atto-840-8d",
+      "parameters": 840,
+      "mean": 0.3139,
+      "decision": "KEEP"
+    },
+    {
+      "repo_id": "NeuML/colbert-atto-90k-32d",
+      "parameters": 90300,
+      "mean": 0.4454,
+      "decision": "KEEP"
+    },
+    {
+      "repo_id": "NeuML/colbert-atto-950k-128d",
+      "parameters": 947008,
+      "mean": 0.4816,
+      "decision": "KEEP"
+    },
+    {
+      "repo_id": "NeuML/colbert-atto-4m-384d",
+      "parameters": 4370000,
+      "mean": 0.4818,
+      "decision": "DO_NOT_ADD_NOW"
+    }
+  ],
+  "rationale": "170 extreme compression sacrifices ~59.8% of 840 mean score; 4M adds only 0.0002 over 950K in publisher results. Different training states are not file duplicates; retain 840, 90K and 950K frontier. Revisit with matched domain quality/index memory/latency or distinctive capability evidence.",
+  "sources": [
+    "https://huggingface.co/blog/NeuML/introducing-atto",
+    "https://huggingface.co/NeuML/colbert-atto-170-8d"
+  ],
+  "regulation": {
+    "source": "https://digital-strategy.ec.europa.eu/en/faqs/guidelines-obligations-general-purpose-ai-providers",
+    "status": "GPAI provider obligations applicable since 2025-08-02, certain open-source exemptions; systemic-risk models additional obligations. Not evidence of an individual possession ban or model-specific takedown.",
+    "model_specific_access_change_verified": false
+  },
+  "formal_selection_changes": 0,
+  "download_approved": false
+}
