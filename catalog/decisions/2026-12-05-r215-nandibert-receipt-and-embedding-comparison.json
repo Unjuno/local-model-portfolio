@@ -1,0 +1,55 @@
+{
+  "round": "R215-nandibert",
+  "date_jst": "2026-12-05",
+  "base_main_sha": "490e0f0dc1f3faacc6cb02c9862dd32793d9172b",
+  "selection_changed": false,
+  "incumbents": [
+    {
+      "repo_id": "FrontiersMind/NandiBERT-150M",
+      "decision": "KEEP_CONDITIONAL",
+      "reason": "Independent MLM checkpoints; exact historical receipt revision reconciled; L3 runtime partially pinned without changing gates"
+    },
+    {
+      "repo_id": "FrontiersMind/NandiBERT-450M",
+      "decision": "KEEP_CONDITIONAL",
+      "reason": "Independent MLM checkpoints; exact historical receipt revision reconciled; L3 runtime partially pinned without changing gates"
+    }
+  ],
+  "new_comparisons": [
+    {
+      "repo_id": "FrontiersMind/EmbeddingNandi-150M",
+      "english": 65.85,
+      "code": 75.8,
+      "indic": 74.33,
+      "mean": 71.99,
+      "decision": "HOLD_OUTSIDE_CATALOG"
+    },
+    {
+      "repo_id": "FrontiersMind/EmbeddingNandi-450M",
+      "english": 67.61,
+      "code": 78.42,
+      "indic": 76.62,
+      "mean": 74.22,
+      "decision": "HOLD_OUTSIDE_CATALOG"
+    },
+    {
+      "repo_id": "Qwen/Qwen3-Embedding-0.6B",
+      "english": 70.09,
+      "code": 74.88,
+      "indic": 64.1,
+      "mean": 69.69,
+      "decision": "KEEP"
+    }
+  ],
+  "benchmark": {
+    "source": "https://huggingface.co/blog/FrontiersMind/introducing-embeddingnandi",
+    "suite": "MTEB 2.26.19; 41 English, 12 Code, 20 Indic tasks; publisher results, model-specific max lengths, generally float32 except Touche2020 BF16; no matched owner hardware/clock/batch measurements",
+    "interpretation": "450M Indic +12.52 points versus Qwen, English -2.48; distinct retrieval fine-tune, not a serialization duplicate; no replacement without exact dependency-inclusive costs and matched comparison."
+  },
+  "regulatory": {
+    "source": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+    "observation": "EU AI Act enforcement/implementation concerns specific regulated acts and systems; no model-specific withdrawal verified for these public revisions; future access loss is a scenario, not a fact."
+  },
+  "manifest": "manifests/drafts/r215-2026-12-05-nandibert-receipt-runtime.candidate.json",
+  "download_approved": false
+}
