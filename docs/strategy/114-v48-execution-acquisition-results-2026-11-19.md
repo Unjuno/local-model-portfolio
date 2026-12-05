@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 185 (verified 181, partial 0, failed 0, held 4)
-- Verified files: 3203
-- Verified source bytes: 2676616027626
+- Models: 185 (verified 177, partial 0, failed 0, held 4)
+- Verified files: 2936
+- Verified source bytes: 2671738552126
 - Minimum observed free bytes: 202869846016 (200 GB floor maintained: True)
 
 | repo_id | revision | status | verified files | license |
@@ -13,7 +13,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `ibm-granite/granite-timeseries-ttm-r3` | `ea17cfd2e3edcaea21eb8dcecd18bf88971482fa` | VERIFIED | 5/5 | apache-2.0 |
 | `robbyant/lingbot-touch-tiny` | `f23969ccd4b6bba2163e69cc05a577455a075fe9` | VERIFIED | 5/5 | apache-2.0 |
 | `nvidia/Nemotron-3-Diarization` | `52a432672732425e4c19765b9fec9b5810e6f4ba` | VERIFIED | 11/11 | openmdw-1.1 |
-| `KittenML/kitten-tts-2-mini` | `c01797caec3967b400da457656e011eb81f530a4` | VERIFIED | 27/27 | apache-2.0 |
 | `usezn/Galvanize-3` | `597237be3b0fabbf5d70ff16ce95fad14a591f20` | VERIFIED | 9/9 | apache-2.0 |
 | `chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1` | `aa213272180d6ad0d03f5fb3d597f0f0322647c5` | VERIFIED | 8/8 | other |
 | `qvac/BotPsy-0.8B` | `24561e9681643eaf807fc28b0875210cb17f89c1` | VERIFIED | 11/11 | apache-2.0 |
@@ -36,7 +35,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Zyphra/ZONOS3-Mini` | `2921b8821772b0bd10a04456863d21abf9d2f283` | VERIFIED | 66/66 | apache-2.0 |
 | `lerobot/smolvla_base` | `5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6` | VERIFIED | 7/7 | apache-2.0 |
 | `ibm-granite/granite-speech-5.0-470m-turboctc` | `91dcb0605daf65f88dbb04fef015c423241d941d` | VERIFIED | 7/7 | apache-2.0 |
-| `Qwen/Qwen3-Reranker-0.6B` | `e61197ed45024b0ed8a2d74b80b4d909f1255473` | VERIFIED | 13/13 | apache-2.0 |
 | `Qwen/Qwen3-Embedding-0.6B` | `97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3` | VERIFIED | 11/11 | apache-2.0 |
 | `Edge0/Audio8-TTS-Realistic-Air` | `6bf7a980759d8022a66922ee975dab99229a2dd9` | VERIFIED | 14/14 | apache-2.0 |
 | `google/siglip2-base-patch16-224` | `75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2` | VERIFIED | 7/7 | apache-2.0 |
@@ -163,7 +161,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `allenai/RoboTracker` | `3bda363815dca4395b855ba0e7737517300f937f` | VERIFIED | 3/3 | apache-2.0 |
 | `microsoft/table-transformer-structure-recognition-v1.1-all` | `7587a7ef111d9dcbf8ac695f1376ab7014340a0c` | VERIFIED | 5/5 | mit |
 | `MBZUAI/TerraFM` | `86f62795ff0e8dfae729e170e0ed82fb3e07ec9e` | VERIFIED | 8/8 | mit |
-| `FrontiersMind/NandiBERT-150M` | `d5b5f366e3fd12279613bb5333b0ba37699743a3` | VERIFIED | 10/10 | apache-2.0 |
 | `inworld/voice-isolator` | `9b0285b3fe8403aa8e2f1dbb2165a80a4294c970` | VERIFIED | 12/12 | apache-2.0 |
 | `Tabimpute/MatrixFormer` | `22f1e4bfd65b16d47fec696f37ffa419fa00679b` | VERIFIED | 6/6 | apache-2.0 |
 | `cisco-ai/cisco-time-series-model-1.5` | `955e6d768451bbe86f8143caf3236e80414c74ea` | VERIFIED | 5/5 | apache-2.0 |
@@ -185,7 +182,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `tencent/WePocketModel1.0-2B` | `68d8975772f76ea053ce9f696e47b185d51936b4` | VERIFIED | 22/22 | apache-2.0 |
 | `ShwayW/shorter-formulae` | `f2eddcf91ca8b83c1fe5f4ef683e3f3e8c96c835` | VERIFIED | 8/8 | mit |
 | `sahilmahendrakar/Paradee-8M-v1.3` | `b569f5efb789af5ba643a44af348427242ceb784` | VERIFIED | 59/59 | apache-2.0 |
-| `nvidia/Nemotron-3.5-Parse` | `ea2e1fe486bea3e7d0d505df9bafa4ad562407a0` | VERIFIED | 217/217 | openmdw-1.1 |
 | `fudan-generative-ai/Qwen3.8-27B-REMORY-1.9B` | `5ada60e61d5425012b92a7c2b2796fc0b0f29241` | VERIFIED | 20/20 | mit |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
@@ -194,6 +190,10 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `ausboss/Qwen-Image-2.1-Consistency-LoRA` | `None` | HOLD_RIGHTS_UNCLEAR | 0/0 | None |
 | `ngocthien/tihon-tts` | `None` | HOLD_RIGHTS_UNCLEAR | 0/0 | None |
 | `GroundingPI/GroundingPI` | `None` | HOLD_RIGHTS_UNCLEAR | 0/0 | None |
+| `KittenML/kitten-tts-2-mini` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `FrontiersMind/NandiBERT-150M` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `Qwen/Qwen3-Reranker-0.6B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `nvidia/Nemotron-3.5-Parse` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 
 Weight files were compared against publisher LFS SHA-256; ordinary Git blobs were compared by Git blob SHA-1. 'size-only' means no publisher hash existed.
 Gated models without verified owner entitlement were recorded as HOLD and no payload was acquired for them.

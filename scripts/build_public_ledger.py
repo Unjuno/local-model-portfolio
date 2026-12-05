@@ -20,6 +20,7 @@ LOCAL_REPAIR = Path("D:/AI_VAULT/state/ledger/waves3plus-ledger.json")
 LOCAL_INTEGRATE = Path("D:/AI_VAULT/state/ledger/existing-integrated-ledger.json")
 LOCAL_EXCLUDED = Path("D:/AI_VAULT/state/ledger/excluded-rights-ledger.json")
 LOCAL_FINALREPAIR = Path("D:/AI_VAULT/state/ledger/final-repairs-ledger.json")
+LOCAL_OWNER_EXCL = Path("D:/AI_VAULT/state/ledger/owner-excluded-ledger.json")
 OUT = Path("catalog/execution/2026-11-19-acquisition-ledger.json")
 MD = Path("docs/strategy/114-v48-execution-acquisition-results-2026-11-19.md")
 
@@ -37,10 +38,19 @@ def sanitize_source(value):
 def main():
     all_entries = []
     for p in (LOCAL, LOCAL_WAVE2, LOCAL_CONT, LOCAL_LARGE, LOCAL_OCT,
-              LOCAL_INTEGRATE, LOCAL_EXCLUDED, LOCAL_FINALREPAIR):
+              LOCAL_INTEGRATE, LOCAL_EXCLUDED, LOCAL_FINALREPAIR, LOCAL_OWNER_EXCL):
         if p.exists():
             d = json.loads(p.read_text(encoding="utf-8"))
             all_entries.extend(d.get("entries", []))
+    # Owner exclusions are terminal: they supersede any earlier verified
+    # receipt for the same repo, because the owner directed removal.
+    owner_excluded = {}
+    for e in all_entries:
+        if str(e.get("status", "")).startswith("EXCLUDED_BY_OWNER"):
+            owner_excluded[e.get("repo_id")] = e
+    all_entries = [e for e in all_entries
+                   if e.get("repo_id") not in owner_excluded
+                   or str(e.get("status", "")).startswith("EXCLUDED_BY_OWNER")]
     # Merge receipts for the same exact publisher identity. Repair receipts
     # contain only the fixed shards, so union every file path and prefer the
     # verified version of each path. The full scope comes from the largest
