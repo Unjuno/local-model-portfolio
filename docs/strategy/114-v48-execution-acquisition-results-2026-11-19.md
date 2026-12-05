@@ -2,7 +2,7 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 185 (verified 177, partial 0, failed 0, held 4)
+- Models: 187 (verified 177, partial 0, failed 0, held 6)
 - Verified files: 2936
 - Verified source bytes: 2671738552126
 - Minimum observed free bytes: 202869846016 (200 GB floor maintained: True)
@@ -183,6 +183,8 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `ShwayW/shorter-formulae` | `f2eddcf91ca8b83c1fe5f4ef683e3f3e8c96c835` | VERIFIED | 8/8 | mit |
 | `sahilmahendrakar/Paradee-8M-v1.3` | `b569f5efb789af5ba643a44af348427242ceb784` | VERIFIED | 59/59 | apache-2.0 |
 | `fudan-generative-ai/Qwen3.8-27B-REMORY-1.9B` | `5ada60e61d5425012b92a7c2b2796fc0b0f29241` | VERIFIED | 20/20 | mit |
+| `abacusai/Smaug-AI-Image-Detector` | `c7c95951e04a87b884a4ad479401b1128c3903bd` | HOLD_CAPACITY_200GB_FLOOR | 0/0 | apache-2.0 |
+| `Horizon-Labs/pii-redactor-small` | `d68e6d89698de9bd91c1dadc49d16479024b7213` | HOLD_CAPACITY_200GB_FLOOR | 0/0 | apache-2.0 |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
