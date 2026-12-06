@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "round": "R217",
+  "date_jst": "2026-12-06",
+  "base_main_sha": "239f67a0080befaf3311f58feabc67d96610af80",
+  "prior_ledger_summary": {
+    "path": "catalog/execution/2026-11-19-acquisition-ledger.json",
+    "reported_VERIFIED_models": 181,
+    "reported_files": 3203,
+    "reported_bytes": 2676616027626,
+    "historical_minimum_free_bytes": 202869846016,
+    "this_research_owner_D_rehash": false,
+    "not_legal_or_offline_restore_certification": true,
+    "reported_held_models": 4,
+    "ledger_generated_at": "2026-12-01T04:18:34.881100+00:00"
+  },
+  "latest_ledger_summary": {
+    "path": "catalog/execution/2026-11-19-acquisition-ledger.json",
+    "reported_VERIFIED_models": 177,
+    "reported_files": 2936,
+    "reported_bytes": 2671738552126,
+    "historical_minimum_free_bytes": 202869846016,
+    "this_research_owner_D_rehash": false,
+    "not_legal_or_offline_restore_certification": true,
+    "reported_held_models": 6,
+    "reported_owner_exclusions": 4,
+    "ledger_generated_at": "2026-12-05T04:05:49.910426+00:00"
+  },
+  "canonical_manifest": "manifests/drafts/r216-2026-12-06-capacity-hold-source.candidate.json",
+  "source_checks": [
+    {
+      "repo_id": "abacusai/Smaug-AI-Image-Detector",
+      "revision": "c7c95951e04a87b884a4ad479401b1128c3903bd",
+      "complete_tree_and_sibling_api_identity_match": true,
+      "all_file_count": 17,
+      "selected_file_count": 17,
+      "selected_reference_bytes": 909819809,
+      "verified_text_sha256": {
+        "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "config.json": "ffc45049b25de336c1a1fbcf1e0d33e22b4e27029ac6c6828796f526ea314f94",
+        "modules.json": "6c6d5d37d92be385f64363f97b94d12e59ed4ee41858e0dd432fc19dd283fe00"
+      },
+      "config_transformers_version": "5.20.0",
+      "config_architecture": [
+        "EmbeddingGemma2Model"
+      ]
+    },
+    {
+      "repo_id": "Horizon-Labs/pii-redactor-small",
+      "revision": "d68e6d89698de9bd91c1dadc49d16479024b7213",
+      "complete_tree_and_sibling_api_identity_match": true,
+      "all_file_count": 25,
+      "selected_file_count": 23,
+      "selected_reference_bytes": 597184035,
+      "verified_text_sha256": {
+        "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "config.json": "9dcc63e7feee779caf79932f9e400b22aab11dcbd4d173453071a139b2603a62",
+        "NOTICE": "bc4a62da658ff78c5ed14ec4bce6932f4029c9114548195a232ec2b8e76aab7a"
+      },
+      "config_transformers_version": "5.17.0",
+      "config_architecture": [
+        "ModernBertForTokenClassification"
+      ]
+    }
+  ],
+  "pii_runtime_reference": {
+    "reference_manifest": "manifests/drafts/r214-2026-12-05-horizon-reranker-runtime-reference.candidate.json",
+    "shared_pool_manifest": "manifests/drafts/r214-2026-12-05-shared-runtime-pool.candidate.json",
+    "wheel_count": 42,
+    "wheel_reference_bytes": 182217061,
+    "new_unique_wheel_reference_bytes": 0,
+    "reference_environment": "Windows x64 CPython 3.11.9, PyTorch CPU FP32, Transformers 5.26.0, text-only; ModernBERT token classification; direct pipeline import; Presidio and LLM Guard optional integrations excluded",
+    "compatibility_verified": false,
+    "owner_wheels_verified": false,
+    "complete_dependency_inclusive_bytes": null,
+    "level": "L2 with partial L3 reference; not approved"
+  },
+  "additional_candidate": {
+    "repo_id": "PaddlePaddle/PaddleOCR-VL-1.8",
+    "revision": "ca6cbfe01cd8f7a226fdc4d0fcfed35f81695e0f",
+    "recognizer_weight_bytes": 1917255968,
+    "recognizer_weight_sha256": "f81de9c1db9fa5efcc0e7b330ae139303293706c071bbaeea2b0e8cd21c66b61",
+    "incumbent_repo_id": "PaddlePaddle/PaddleOCR-VL-1.5",
+    "decision": "HOLD_OUTSIDE_CATALOG",
+    "reason": "New learned weights; new required PP-DocLayoutV4 and full runtime/rights unresolved; benchmark versions differ and cannot establish matched superiority.",
+    "source": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8/tree/ca6cbfe01cd8f7a226fdc4d0fcfed35f81695e0f"
+  },
+  "regulation_sources": [
+    "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+    "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act"
+  ],
+  "observed_pico_shared_g2p": "Latest publisher Mini/Pico G2P five paths and Git/LFS identities match; local files not rehashed.",
+  "owner_excluded_ids": [
+    "state-spaces/mamba-2.8b",
+    "Wigtn/Qwen3-VL-2B-WigtnOCR",
+    "Wigtn/KoGovDoc-Bench",
+    "qvac/TranscribePsy-250M-EU",
+    "nvidia/nemotron-labs-unified-asr-0.6b",
+    "PerceptronAI/Isaac-0.2-2B-Preview",
+    "KittenML/kitten-tts-2-mini",
+    "FrontiersMind/NandiBERT-150M",
+    "Qwen/Qwen3-Reranker-0.6B",
+    "nvidia/Nemotron-3.5-Parse"
+  ],
+  "download_approved": false,
+  "model_execution_authorized": false,
+  "physical_delete_authorized": false,
+  "owner_actual_free_bytes": null,
+  "actual_owner_incremental_bytes": null,
+  "physical_savings_bytes": null
+}

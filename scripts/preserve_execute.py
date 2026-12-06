@@ -38,6 +38,31 @@ REV_KEYS = ("repo_revision_sha", "source_revision_sha", "revision_sha",
 
 
 APPROVED_QUEUE = Path(__file__).resolve().parents[1] / "queues" / "approved.json"
+CURRENT_CATALOG = Path(__file__).resolve().parents[1] / "catalog" / "CURRENT.json"
+
+
+def owner_exclusion_allows(repo, current_path=None):
+    """Reject owner-excluded repos even when an older approval is presented."""
+    try:
+        path = Path(current_path or CURRENT_CATALOG).resolve()
+        root = path.parents[1]
+        current = json.loads(path.read_text(encoding="utf-8"))
+        queue_path = (root / current["priority_worklist_path"]).resolve()
+        ledger_path = (root / current["latest_reported_ledger_summary"]["path"]).resolve()
+        if not queue_path.is_relative_to(root / "queues") or not ledger_path.is_relative_to(root / "catalog" / "execution"):
+            return False
+        queue = json.loads(queue_path.read_text(encoding="utf-8"))
+        if queue["source_revision"] != current["revision_id"]:
+            return False
+        blocked = queue["user_removed_repo_ids"]
+        if not isinstance(blocked, list) or not all(isinstance(x, str) for x in blocked):
+            return False
+        ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
+        blocked = set(blocked) | {x["repo_id"] for x in ledger["models"] if x["status"] == "EXCLUDED_BY_OWNER"}
+        return repo.casefold() not in {x.casefold() for x in blocked}
+    except (OSError, ValueError, KeyError, TypeError):
+        return False
+
 
 
 def approval_for(task, approval_path=None):
@@ -50,6 +75,8 @@ def approval_for(task, approval_path=None):
     if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repo):
         return None
     if not re.fullmatch(r"[0-9a-f]{40}", rev):
+        return None
+    if not owner_exclusion_allows(repo):
         return None
     paths = []
     for f in task.get("files", []):

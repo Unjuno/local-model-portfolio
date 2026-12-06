@@ -14,7 +14,8 @@ import re
 import urllib.request
 from pathlib import Path
 
-PORTFOLIO = Path("catalog/effective-portfolio-2026-11-18-v48.json")
+ROOT = Path(__file__).resolve().parents[1]
+CURRENT = ROOT / "catalog" / "CURRENT.json"
 STORE = Path("D:/AI_VAULT/store/huggingface/model")
 OUTDIR = Path("D:/AI_VAULT/state/discovered")
 PLAN = Path("D:/AI_VAULT/state/discovered/plan.json")
@@ -90,11 +91,35 @@ def select_files(siblings):
     return out
 
 
+def current_active_models(root=ROOT):
+    root = Path(root).resolve()
+    current = json.loads((root / "catalog" / "CURRENT.json").read_text(encoding="utf-8"))
+    portfolio = (root / current["materialized_catalog_path"]).resolve()
+    if not portfolio.is_relative_to(root / "catalog"):
+        raise ValueError("catalog path outside repository")
+    d = json.loads(portfolio.read_text(encoding="utf-8"))
+    if d["revision_id"] != current["revision_id"]:
+        raise ValueError("catalog revision mismatch")
+    queue_path = (root / current["priority_worklist_path"]).resolve()
+    ledger_path = (root / current["latest_reported_ledger_summary"]["path"]).resolve()
+    if not queue_path.is_relative_to(root / "queues") or not ledger_path.is_relative_to(root / "catalog" / "execution"):
+        raise ValueError("invalid canonical sidecar path")
+    queue = json.loads(queue_path.read_text(encoding="utf-8"))
+    if queue["source_revision"] != current["revision_id"]:
+        raise ValueError("queue revision mismatch")
+    excluded = queue["user_removed_repo_ids"]
+    if not isinstance(excluded, list) or not all(isinstance(x, str) for x in excluded):
+        raise ValueError("invalid owner exclusion list")
+    ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
+    blocked = {x.casefold() for x in excluded} | {x["repo_id"].casefold() for x in ledger["models"] if x["status"] == "EXCLUDED_BY_OWNER"}
+    return portfolio, [i for i in d["items"]
+                       if i.get("asset_kind") == "model"
+                       and i.get("portfolio_decision") in ("select", "conditional")
+                       and i["repo_id"].casefold() not in blocked]
+
+
 def main():
-    d = json.loads(PORTFOLIO.read_text(encoding="utf-8"))
-    active = [i for i in d["items"]
-              if i.get("asset_kind") == "model"
-              and i.get("portfolio_decision") in ("select", "conditional")]
+    portfolio, active = current_active_models()
     OUTDIR.mkdir(parents=True, exist_ok=True)
     candidates, skipped = [], {"gated": [], "license": [], "stored": [], "api": [], "empty": []}
     for it in active:
@@ -132,7 +157,7 @@ def main():
             "repo_id": repo, "source_revision_sha": rev,
             "selected_files": files, "selected_file_count": len(files),
             "selected_file_bytes": total,
-            "license_tag": lic, "discovered_from": str(PORTFOLIO),
+            "license_tag": lic, "discovered_from": str(portfolio),
         }
         fn = OUTDIR / (repo.replace("/", "__") + ".json")
         fn.write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
