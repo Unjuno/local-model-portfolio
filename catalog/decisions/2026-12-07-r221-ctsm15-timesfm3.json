@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "round": "R221",
+  "date_jst": "2026-12-07",
+  "base_main_sha": "ad342c6f93860c4bc0bd4a1913b43c8f1a56c89b",
+  "catalog_revision": "v112-20261207",
+  "decisions": [
+    {
+      "repo_id": "cisco-ai/cisco-time-series-model-1.5",
+      "decision": "KEEP_CONDITIONAL",
+      "reason": "Native time-of-day/day-of-week covariates and multiresolution seasonal forecasting; publisher O11y-Seasonal MASE 0.404 vs Toto-2.0-313m 0.427, TimesFM-3 0.458, Chronos-2 0.503; GIFT-Eval TimesFM-3 wins 0.667 vs CTSM 0.689. No independent matched owner trial; preserve already reported learned state and avoid retransfer."
+    },
+    {
+      "repo_id": "google/timesfm-3.0-pytorch",
+      "decision": "RESEARCH_HOLD_NOT_REGISTERED",
+      "reason": "330M, independent multivariate and covariate-capable model; better reported GIFT-Eval MASE, but overlaps selected Chronos-2 and CTSM and no pinned complete source/runtime, matched incremental benefit or actual space. Non-commercial non-production weights (2.5 and earlier Apache-2.0); do not infer acquisition approval or government prohibition.",
+      "loss_if_not_selected": "Distinct learned weights and native multivariate/covariate design; reconsider when matched evaluation and rights/full capacity are known."
+    },
+    {
+      "repo_id": "Datadog/Toto-2.0-4m",
+      "decision": "KEEP_CONDITIONAL",
+      "reason": "Existing small multivariate endpoint, unlike the 313M comparator; 313M publisher scores cannot be transferred to 4M."
+    },
+    {
+      "repo_id": "autogluon/chronos-2",
+      "decision": "KEEP_SELECT",
+      "reason": "Already selected broad forecast baseline; no matched evidence justifying removal."
+    }
+  ],
+  "observed_publication_policy": {
+    "observed_date_jst": "2026-12-07",
+    "release_announcement": "2026-08-31",
+    "fact": "Google upstream states weights through 2.5 remain Apache-2.0; 3.0 weights separately non-commercial/non-production. Commercial production is through authorized cloud services. This is an observed generational license boundary, not a retroactive restriction or takedown.",
+    "sources": [
+      "https://github.com/google-research/timesfm",
+      "https://huggingface.co/google/timesfm-3.0-pytorch",
+      "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/"
+    ]
+  },
+  "regulatory_context": {
+    "fact": "EU GPAI provider obligations include a conditional open source exemption; systemic risk models do not qualify for that exemption. No model-specific ban inferred.",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/how-does-ai-act-apply-general-purpose-ai-models-released-open-source"
+  },
+  "manifest": "manifests/drafts/r221-2026-12-07-ctsm15-source-runtime.candidate.json",
+  "summary": {
+    "model_files": 5,
+    "model_reference_bytes": 1017721228,
+    "code_files": 19,
+    "code_reference_bytes": 170214,
+    "newly_fixed_code_files": 8,
+    "newly_fixed_code_bytes": 61949,
+    "wheel_count": 31,
+    "wheel_reference_bytes": 167256013,
+    "existing_reference_count": 29,
+    "existing_reference_bytes": 143666043,
+    "r214_pool_count": 29,
+    "r214_pool_reference_bytes": 143666043,
+    "new_wheel_count": 2,
+    "new_wheel_reference_bytes": 23589970,
+    "gross_model_code_wheel_reference_bytes": 1185147455,
+    "remaining_code_and_new_wheel_reference_bytes_if_all_receipt_and_prior_wheels_match": 23760184,
+    "remaining_newly_fixed_source_and_new_wheels_reference_bytes": 23651919
+  },
+  "selection_changed": false,
+  "approval_added": 0,
+  "physical_files_deleted": 0,
+  "actual_owner_incremental_bytes": null,
+  "integration_parent_sha": "f96d8a2d6218ae44855f08af889cbd8ba81f55cd"
+}
