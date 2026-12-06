@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "revision_id": "v110-20261206",
+  "previous_revision_id": "v109-20261205",
+  "decision_date_jst": "2026-12-06",
+  "target_branch": "main",
+  "kind": "OWNER_DECISION_INTEGRATION_AND_CAPACITY_HELD_SOURCE_COMPLETION",
+  "previous_asset_count": 303,
+  "previous_active_count": 247,
+  "replacement_operations": [
+    {
+      "asset_kind": "model",
+      "repo_id": "KittenML/kitten-tts-2-mini",
+      "from_decision": "conditional",
+      "from_tier": "R1",
+      "to_decision": "excluded",
+      "to_tier": "EXCLUDED",
+      "reason": "Owner chose lightweight CPU TTS; Pico retained; Mini independent full original, 16 languages including Japanese and 118 voices lost from this series; Pico only eight languages, no Japanese. No matched CPU speed or fidelity equivalence.",
+      "owner_decision_path": "catalog/decisions/2026-12-01-owner-voice-kitten-tts-lightweight-selection.json",
+      "download_approved": false,
+      "physical_file_deletion": false,
+      "set_fields": {
+        "portfolio_decision": "excluded",
+        "risk_tier": "EXCLUDED",
+        "previous_decision": "conditional",
+        "previous_tier": "R1",
+        "selection_specific_rationale": "Owner chose lightweight CPU TTS; Pico retained; Mini independent full original, 16 languages including Japanese and 118 voices lost from this series; Pico only eight languages, no Japanese. No matched CPU speed or fidelity equivalence.",
+        "user_removed_on": "2026-12-01",
+        "download_approved": false,
+        "can_enter_approved_queue": false,
+        "download_ready": false,
+        "owner_excluded": true,
+        "owner_exclusion_source": "catalog/decisions/2026-12-01-owner-voice-kitten-tts-lightweight-selection.json",
+        "owner_removal_report_ledger_path": "catalog/execution/2026-11-19-acquisition-ledger.json",
+        "owner_removal_reported_not_live_verified": true,
+        "owner_reacquisition_blocked": true,
+        "forecast_priority": {
+          "wave": "S3",
+          "rank": 200,
+          "category": "SMALL_INDEPENDENT_ORIGINAL",
+          "scenario_status": "Hypothetical future distribution restrictions, not prediction",
+          "selection_eligibility": "USER_REMOVED_NO_DOWNLOAD"
+        }
+      }
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "FrontiersMind/NandiBERT-150M",
+      "from_decision": "conditional",
+      "from_tier": "R2",
+      "to_decision": "excluded",
+      "to_tier": "EXCLUDED",
+      "reason": "Owner superseded keep with performance-first selection: publisher Indic mean 73.23 vs 67.37, context 32k vs 16k; student NER 77.4 vs teacher 72.5, smaller original, distillation research and efficiency lost. No inference-time teacher dependency.",
+      "owner_decision_path": "catalog/decisions/2026-12-01-owner-voice-nandibert-dinov3-performance-selection.json",
+      "download_approved": false,
+      "physical_file_deletion": false,
+      "set_fields": {
+        "portfolio_decision": "excluded",
+        "risk_tier": "EXCLUDED",
+        "previous_decision": "conditional",
+        "previous_tier": "R2",
+        "selection_specific_rationale": "Owner superseded keep with performance-first selection: publisher Indic mean 73.23 vs 67.37, context 32k vs 16k; student NER 77.4 vs teacher 72.5, smaller original, distillation research and efficiency lost. No inference-time teacher dependency.",
+        "user_removed_on": "2026-12-01",
+        "download_approved": false,
+        "can_enter_approved_queue": false,
+        "download_ready": false,
+        "owner_excluded": true,
+        "owner_exclusion_source": "catalog/decisions/2026-12-01-owner-voice-nandibert-dinov3-performance-selection.json",
+        "owner_removal_report_ledger_path": "catalog/execution/2026-11-19-acquisition-ledger.json",
+        "owner_removal_reported_not_live_verified": true,
+        "owner_reacquisition_blocked": true,
+        "forecast_priority": {
+          "rank": 271,
+          "wave": "S3",
+          "category": "MULTILINGUAL_ENCODER_DISTILLATION",
+          "scenario_status": "LEGACY_CLASSIFICATION_ONLY_NOT_ACQUISITION_ORDER",
+          "selection_eligibility": "USER_REMOVED_NO_DOWNLOAD"
+        }
+      }
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "Qwen/Qwen3-Reranker-0.6B",
+      "from_decision": "select",
+      "from_tier": "R2",
+      "to_decision": "excluded",
+      "to_tier": "EXCLUDED",
+      "reason": "Owner directed exclusion after dependency check. Horizon is a separately trained cross encoder, publisher mean nDCG@10 .847 vs .845, MIRACL .779 vs .785; teacher Qwen 4B is distinct and not an existing active asset, not silently added. Lose original 0.6B learned weights, long context and model-specific comparative baseline; no equivalent performance guarantee.",
+      "owner_decision_path": "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json",
+      "download_approved": false,
+      "physical_file_deletion": false,
+      "set_fields": {
+        "portfolio_decision": "excluded",
+        "risk_tier": "EXCLUDED",
+        "previous_decision": "select",
+        "previous_tier": "R2",
+        "selection_specific_rationale": "Owner directed exclusion after dependency check. Horizon is a separately trained cross encoder, publisher mean nDCG@10 .847 vs .845, MIRACL .779 vs .785; teacher Qwen 4B is distinct and not an existing active asset, not silently added. Lose original 0.6B learned weights, long context and model-specific comparative baseline; no equivalent performance guarantee.",
+        "user_removed_on": "2026-11-29",
+        "download_approved": false,
+        "can_enter_approved_queue": false,
+        "download_ready": false,
+        "owner_excluded": true,
+        "owner_exclusion_source": "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json",
+        "owner_removal_report_ledger_path": "catalog/execution/2026-11-19-acquisition-ledger.json",
+        "owner_removal_reported_not_live_verified": true,
+        "owner_reacquisition_blocked": true,
+        "forecast_priority": {
+          "rank": 121,
+          "wave": "S3",
+          "category": "broad_open_weights",
+          "rationale": "モデル配布全般が収縮する最終シナリオ。特定モデルの危険性・規制予告を意味しない。",
+          "scenario_status": "user_specified_stress_test_not_model_specific_prediction",
+          "current_observed_access": "public",
+          "current_access_evidence_date": "2026-10-30",
+          "rights_gate": "license_text_unverified",
+          "selection_eligibility": "USER_REMOVED_NO_DOWNLOAD"
+        }
+      }
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "nvidia/Nemotron-3.5-Parse",
+      "from_decision": "conditional",
+      "from_tier": "R2",
+      "to_decision": "excluded",
+      "to_tier": "EXCLUDED",
+      "reason": "Owner directed exclusion for overlapping OCR/document parsing and weak incremental evidence; optional DFlash2 not independently selected. Retain LightOnOCR, PaddleOCR, DeepSeek-OCR and TATR; lose distinct GRPO document structure parsing and optional learned drafter. No claim that alternatives reproduce all layout/chart outputs.",
+      "owner_decision_path": "catalog/decisions/2026-11-29-owner-voice-followup-selection.json",
+      "download_approved": false,
+      "physical_file_deletion": false,
+      "set_fields": {
+        "portfolio_decision": "excluded",
+        "risk_tier": "EXCLUDED",
+        "previous_decision": "conditional",
+        "previous_tier": "R2",
+        "selection_specific_rationale": "Owner directed exclusion for overlapping OCR/document parsing and weak incremental evidence; optional DFlash2 not independently selected. Retain LightOnOCR, PaddleOCR, DeepSeek-OCR and TATR; lose distinct GRPO document structure parsing and optional learned drafter. No claim that alternatives reproduce all layout/chart outputs.",
+        "user_removed_on": "2026-11-29",
+        "download_approved": false,
+        "can_enter_approved_queue": false,
+        "download_ready": false,
+        "owner_excluded": true,
+        "owner_exclusion_source": "catalog/decisions/2026-11-29-owner-voice-followup-selection.json",
+        "owner_removal_report_ledger_path": "catalog/execution/2026-11-19-acquisition-ledger.json",
+        "owner_removal_reported_not_live_verified": true,
+        "owner_reacquisition_blocked": true,
+        "forecast_priority": {
+          "rank": 269,
+          "wave": "S3",
+          "category": "SPECIALIST_DOCUMENT_PARSE",
+          "scenario_status": "LEGACY_CLASSIFICATION_ONLY_NOT_ACQUISITION_ORDER",
+          "selection_eligibility": "USER_REMOVED_NO_DOWNLOAD"
+        }
+      }
+    }
+  ],
+  "metadata_operations": [
+    {
+      "asset_kind": "model",
+      "repo_id": "abacusai/Smaug-AI-Image-Detector",
+      "expected_prior": {
+        "portfolio_decision": "conditional",
+        "upstream_all_files_bytes_observed": null,
+        "upstream_revision_sha_observed": "c7c95951e04a87b884a4ad479401b1128c3903bd"
+      },
+      "set_fields": {
+        "upstream_all_files_bytes_observed": 909819809,
+        "upstream_file_count_observed": 17,
+        "upstream_lfs_sha256_count": 3,
+        "upstream_all_files_are_selected": true,
+        "observed_access": "Public ungated fixed publisher API metadata; owner access/act rights not verified",
+        "candidate_selected_source_file_count": 17,
+        "candidate_selected_source_file_bytes": 909819809,
+        "source_manifest_path": "manifests/drafts/r216-2026-12-06-capacity-hold-source.candidate.json",
+        "parameter_gate": {
+          "status": "UNVERIFIED_BLOCK_FINAL_LOCK",
+          "total_parameters": null,
+          "publisher_reported_approx_total_parameters": 438800000,
+          "evidence_kind": "Rounded publisher metadata; complete learned tensor/dependency census unresolved",
+          "evidence_urls": [
+            "https://huggingface.co/abacusai/Smaug-AI-Image-Detector"
+          ],
+          "review_date": "2026-12-04",
+          "publisher_safetensors_serialized_elements": 438760472,
+          "exact_trained_parameter_count_verified": false,
+          "complete_pipeline_total_verified": false
+        },
+        "resource_screen": {
+          "source_all_repo_bytes": 909819809,
+          "publisher_display_repo_bytes_approx": 910000000,
+          "source_bytes_are_not_selected_bytes": true,
+          "owner_hdd_verified": false,
+          "full_runtime_memory_peak_verified": false,
+          "actual_archive_incremental_bytes": null,
+          "publisher_selected_source_bytes": 909819809
+        },
+        "r216_preservation_completion": "L2 source scope fixed; L3 incomplete",
+        "r216_historical_acquisition_status": "HOLD_CAPACITY_200GB_FLOOR",
+        "r216_reference_manifest": "manifests/drafts/r216-2026-12-06-capacity-hold-source.candidate.json",
+        "final_blocker": "OWNER_HDD_ACTUAL_CAPACITY_AND_STAGING"
+      }
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "Horizon-Labs/pii-redactor-small",
+      "expected_prior": {
+        "portfolio_decision": "conditional",
+        "upstream_all_files_bytes_observed": null,
+        "upstream_revision_sha_observed": "d68e6d89698de9bd91c1dadc49d16479024b7213"
+      },
+      "set_fields": {
+        "upstream_all_files_bytes_observed": 1428868605,
+        "upstream_file_count_observed": 25,
+        "upstream_lfs_sha256_count": 4,
+        "upstream_all_files_are_selected": false,
+        "observed_access": "Public ungated fixed publisher API metadata; owner access/act rights not verified",
+        "candidate_selected_source_file_count": 23,
+        "candidate_selected_source_file_bytes": 597184035,
+        "source_manifest_path": "manifests/drafts/r216-2026-12-06-capacity-hold-source.candidate.json",
+        "parameter_gate": {
+          "status": "UNVERIFIED_BLOCK_FINAL_LOCK",
+          "total_parameters": null,
+          "publisher_reported_approx_total_parameters": 140700000,
+          "evidence_kind": "Rounded publisher metadata; complete learned tensor/dependency census unresolved",
+          "evidence_urls": [
+            "https://huggingface.co/Horizon-Labs/pii-redactor-small"
+          ],
+          "review_date": "2026-12-04",
+          "publisher_safetensors_serialized_elements": 140664251,
+          "exact_trained_parameter_count_verified": false,
+          "complete_pipeline_total_verified": false
+        },
+        "resource_screen": {
+          "source_all_repo_bytes": 1428868605,
+          "publisher_display_repo_bytes_approx": 1430000000,
+          "source_bytes_are_not_selected_bytes": true,
+          "owner_hdd_verified": false,
+          "full_runtime_memory_peak_verified": false,
+          "actual_archive_incremental_bytes": null,
+          "publisher_selected_source_bytes": 597184035
+        },
+        "r216_preservation_completion": "L2 source scope fixed; L3 incomplete",
+        "r216_historical_acquisition_status": "HOLD_CAPACITY_200GB_FLOOR",
+        "r216_reference_manifest": "manifests/drafts/r216-2026-12-06-capacity-hold-source.candidate.json",
+        "final_blocker": "OWNER_HDD_ACTUAL_CAPACITY_AND_STAGING"
+      }
+    }
+  ],
+  "additions": [],
+  "removed_assets": [],
+  "changed_prior_decisions": [
+    "KittenML/kitten-tts-2-mini",
+    "FrontiersMind/NandiBERT-150M",
+    "Qwen/Qwen3-Reranker-0.6B",
+    "nvidia/Nemotron-3.5-Parse"
+  ],
+  "expected_asset_count": 303,
+  "expected_active_count": 243,
+  "new_approved_downloads": 0,
+  "model_payload_downloaded": false,
+  "physical_files_deleted": 0,
+  "reference_manifest": "manifests/drafts/r216-2026-12-06-capacity-hold-source.candidate.json"
+}

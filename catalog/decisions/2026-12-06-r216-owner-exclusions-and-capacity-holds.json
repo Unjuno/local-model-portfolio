@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "round": "R216",
+  "date_jst": "2026-12-06",
+  "base_main_sha": "e09b72c4900c78b5ca64a61c928eeaca91155290",
+  "manifest": "manifests/drafts/r216-2026-12-06-capacity-hold-source.candidate.json",
+  "decision": "catalog/decisions/2026-12-06-r216-owner-exclusions-and-capacity-holds.json",
+  "report": "docs/strategy/216-v110-owner-exclusion-and-capacity-holds.md",
+  "regression": "tests/test_r216_owner_exclusion_and_capacity.mjs",
+  "prior_paths": {
+    "catalog": "catalog/effective-portfolio-2026-12-05-v109.json",
+    "readiness": "catalog/readiness/v109-2026-12-05-r215-nandibert-all247-gates.json",
+    "preparation": "catalog/preparation/2026-12-05-insurance-bundles-v109-r215-nandibert.json",
+    "queue": "queues/proposed-v109-2026-12-05-r215-nandibert.json",
+    "access": "catalog/access/2026-12-05-v109-conditional-hub-gates.json"
+  },
+  "owner_excluded_ids": [
+    "KittenML/kitten-tts-2-mini",
+    "FrontiersMind/NandiBERT-150M",
+    "Qwen/Qwen3-Reranker-0.6B",
+    "nvidia/Nemotron-3.5-Parse"
+  ],
+  "capacity_hold_ids": [
+    "abacusai/Smaug-AI-Image-Detector",
+    "Horizon-Labs/pii-redactor-small"
+  ],
+  "pending_exact_owner_decisions_not_integrated": [
+    "facebook/dinov3-vith16plus-pretrain-lvd1689m",
+    "Phips/PULSE",
+    "tencent/WePocketModel1.0-4B",
+    "Qwen/Qwen3-VL-2B-Instruct",
+    "tencent/Hy-Memory-30B-A3B",
+    "OpenUncensored/Inkling-2-Mini-Uncensored-LoRA",
+    "NeuML/colbert-atto-90k-32d",
+    "NeuML/colbert-atto-840-8d",
+    "NeuML/colbert-atto-950k-128d"
+  ],
+  "other_pending_owner_decisions": "Family-scope forecast/Atto and conditional additions require exact identity and dependency review; all remain STOP. No automatic deletion.",
+  "excluded_source_reference_bytes": 4877477010,
+  "source_union_bytes": 1506990916,
+  "omitted_export_reference_bytes": 831684570,
+  "ledger_snapshot": {
+    "path": "catalog/execution/2026-11-19-acquisition-ledger.json",
+    "generated_at": "2026-12-05T04:05:49.910426+00:00",
+    "summary": {
+      "models_total": 187,
+      "models_verified": 177,
+      "models_partial": 0,
+      "models_failed": 0,
+      "models_held": 6,
+      "files_verified_total": 2936,
+      "bytes_verified_total": 2671738552126,
+      "minimum_free_bytes_observed": 202869846016,
+      "minimum_free_floor_bytes": 200000000000,
+      "free_floor_maintained": true
+    },
+    "excluded_by_owner": 4,
+    "owner_current_free_bytes": null
+  },
+  "actual_physical_savings_bytes": null,
+  "reservation_change_bytes": 0,
+  "approval_added": 0,
+  "download_enabled": false,
+  "physical_delete_authorized": false,
+  "owner_exclusions": [
+    {
+      "repo_id": "KittenML/kitten-tts-2-mini",
+      "from_decision": "conditional",
+      "from_tier": "R1",
+      "to_decision": "excluded",
+      "to_tier": "EXCLUDED",
+      "owner_decision": {
+        "source": "catalog/decisions/2026-12-01-owner-voice-kitten-tts-lightweight-selection.json",
+        "date": "2026-12-01",
+        "replacement": "KittenML/kitten-tts-2-pico",
+        "reason": "Owner chose lightweight CPU TTS; Pico retained; Mini independent full original, 16 languages including Japanese and 118 voices lost from this series; Pico only eight languages, no Japanese. No matched CPU speed or fidelity equivalence."
+      },
+      "ledger_status": "EXCLUDED_BY_OWNER",
+      "ledger_reason": "Owner 2026-12-01 decision: overlapping CPU TTS, Pico preferred; files removed on 2026-12-05",
+      "source_reference_bytes": 477936075,
+      "active_catalog_references": [],
+      "required_dependency_found_in_catalog": false,
+      "dependency_scope_limit": "Exact repo-ID scan of other active materialized rows, not full physical runtime or historical script closure; no additional physical deletion authorized."
+    },
+    {
+      "repo_id": "FrontiersMind/NandiBERT-150M",
+      "from_decision": "conditional",
+      "from_tier": "R2",
+      "to_decision": "excluded",
+      "to_tier": "EXCLUDED",
+      "owner_decision": {
+        "source": "catalog/decisions/2026-12-01-owner-voice-nandibert-dinov3-performance-selection.json",
+        "date": "2026-12-01",
+        "replacement": "FrontiersMind/NandiBERT-450M",
+        "reason": "Owner superseded keep with performance-first selection: publisher Indic mean 73.23 vs 67.37, context 32k vs 16k; student NER 77.4 vs teacher 72.5, smaller original, distillation research and efficiency lost. No inference-time teacher dependency."
+      },
+      "ledger_status": "EXCLUDED_BY_OWNER",
+      "ledger_reason": "Owner 2026-12-01 decision supersedes keep: pruned/distilled student, lower aggregate scores; files removed on 2026-12-05",
+      "source_reference_bytes": 456755592,
+      "active_catalog_references": [],
+      "required_dependency_found_in_catalog": false,
+      "dependency_scope_limit": "Exact repo-ID scan of other active materialized rows, not full physical runtime or historical script closure; no additional physical deletion authorized."
+    },
+    {
+      "repo_id": "Qwen/Qwen3-Reranker-0.6B",
+      "from_decision": "select",
+      "from_tier": "R2",
+      "to_decision": "excluded",
+      "to_tier": "EXCLUDED",
+      "owner_decision": {
+        "source": "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json",
+        "date": "2026-11-29",
+        "replacement": "Horizon-Labs/multilingual-reranker-small",
+        "reason": "Owner directed exclusion after dependency check. Horizon is a separately trained cross encoder, publisher mean nDCG@10 .847 vs .845, MIRACL .779 vs .785; teacher Qwen 4B is distinct and not an existing active asset, not silently added. Lose original 0.6B learned weights, long context and model-specific comparative baseline; no equivalent performance guarantee."
+      },
+      "ledger_status": "EXCLUDED_BY_OWNER",
+      "ledger_reason": "Owner 2026-11-29 specialist decision: exclude, dependency check required; files removed on 2026-12-05",
+      "source_reference_bytes": 1207488344,
+      "active_catalog_references": [
+        {
+          "repo_id": "Horizon-Labs/multilingual-reranker-small",
+          "field": "evidence_urls"
+        }
+      ],
+      "required_dependency_found_in_catalog": false,
+      "dependency_scope_limit": "Exact repo-ID scan of other active materialized rows, not full physical runtime or historical script closure; no additional physical deletion authorized."
+    },
+    {
+      "repo_id": "nvidia/Nemotron-3.5-Parse",
+      "from_decision": "conditional",
+      "from_tier": "R2",
+      "to_decision": "excluded",
+      "to_tier": "EXCLUDED",
+      "owner_decision": {
+        "source": "catalog/decisions/2026-11-29-owner-voice-followup-selection.json",
+        "date": "2026-11-29",
+        "replacement": "lightonai/LightOnOCR-3-0.8B",
+        "reason": "Owner directed exclusion for overlapping OCR/document parsing and weak incremental evidence; optional DFlash2 not independently selected. Retain LightOnOCR, PaddleOCR, DeepSeek-OCR and TATR; lose distinct GRPO document structure parsing and optional learned drafter. No claim that alternatives reproduce all layout/chart outputs."
+      },
+      "ledger_status": "EXCLUDED_BY_OWNER",
+      "ledger_reason": "Owner 2026-11-29 follow-up decision: overlapping OCR role, weak incremental evidence; files removed on 2026-12-05",
+      "source_reference_bytes": 2735296999,
+      "active_catalog_references": [],
+      "required_dependency_found_in_catalog": false,
+      "dependency_scope_limit": "Exact repo-ID scan of other active materialized rows, not full physical runtime or historical script closure; no additional physical deletion authorized."
+    }
+  ],
+  "source_completion": [
+    {
+      "repo_id": "abacusai/Smaug-AI-Image-Detector",
+      "revision": "c7c95951e04a87b884a4ad479401b1128c3903bd",
+      "decision": "KEEP_CONDITIONAL_ACQUISITION_STOP_CAPACITY",
+      "selected_source_reference_bytes": 909819809
+    },
+    {
+      "repo_id": "Horizon-Labs/pii-redactor-small",
+      "revision": "d68e6d89698de9bd91c1dadc49d16479024b7213",
+      "decision": "KEEP_CONDITIONAL_ACQUISITION_STOP_CAPACITY",
+      "selected_source_reference_bytes": 597184035
+    }
+  ],
+  "comparison": [
+    {
+      "repo_id": "s-gehring/detectra-openfake",
+      "revision": "c84565e5bf8969d95908e12844f551e77ae87105",
+      "source": "https://huggingface.co/s-gehring/detectra-openfake",
+      "source_repo_bytes": 30311833,
+      "weight_bytes": 30305402,
+      "weight_sha256": "b5bd0fd699469b721b00f6a5626a2616b2b0a34283eece124d90451147ab7fc6",
+      "license": "CC-BY-NC-4.0",
+      "architecture": "ViT-S/16 384px, independent fine-tune; only int8 ONNX available",
+      "decision": "HOLD_OUTSIDE_CATALOG",
+      "reason": "Smaug author matched 26070 images mean AUROC .9816 vs .9537; Detectra only 30.3MB ONNX but full precision checkpoint, derivative/data rights and independent matched CPU/quality not established. No automatic substitution."
+    },
+    {
+      "repo_id": "Horizon-Labs/pii-redactor-base",
+      "revision": "7f191a76e1365a9a54df1b617339835ff7e382d2",
+      "source": "https://huggingface.co/Horizon-Labs/pii-redactor-base",
+      "weight_bytes": 1230316764,
+      "external_multilingual_F1": 0.898,
+      "small_F1": 0.883,
+      "decision": "HOLD_OUTSIDE_CATALOG",
+      "reason": "Higher mean on four author-held external language sets but no matched Japanese result; 2.19x weight and observed disk floor. No replacement."
+    }
+  ],
+  "regulation": {
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/when-does-enforcement-start",
+    "checked": "2026-12-06",
+    "observed": "Article 50(2) marking/detection transition for pre-2-Aug-2026 systems ends Dec 2 2026; specific nonconsensual intimate/CSAM generation/manipulation prohibitions apply Dec 2. Scope-specific regulation, not general weight possession ban. Fixed sources public, no actual withdrawal established."
+  },
+  "capacity_note": "Historical source reference sums are not owner physical savings, logical receipt totals not disk usage. Unknown dependency/staging/actual free bytes remain null. No acquisition authorized."
+}
