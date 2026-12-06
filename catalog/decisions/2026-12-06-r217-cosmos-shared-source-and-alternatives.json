@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "round": "R217",
+  "date_jst": "2026-12-06",
+  "selection_changed": false,
+  "existing_decisions": [
+    {
+      "repo_id": "nvidia/Cosmos3-Nano-Sim-Transfer",
+      "decision": "KEEP_CONDITIONAL",
+      "reason": "Distinct transformer learned state; preserve existing reported source, no retransfer; cross-source RGB VAE and tokenizer exact identity."
+    },
+    {
+      "repo_id": "nvidia/Cosmos3-Nano-Sim-Bimanual",
+      "decision": "KEEP_CONDITIONAL",
+      "reason": "Distinct transformer learned state; preserve existing reported source, no retransfer; cross-source RGB VAE and tokenizer exact identity."
+    },
+    {
+      "repo_id": "nvidia/Cosmos3-Nano-Sim-Auto",
+      "decision": "KEEP_CONDITIONAL",
+      "reason": "Distinct transformer learned state; preserve existing reported source, no retransfer; cross-source RGB VAE and tokenizer exact identity."
+    }
+  ],
+  "alternatives": [
+    {
+      "repo_id": "nvidia/Cosmos3-Nano-Transfer-Auto",
+      "revision": "29c7f8ca0ee0c22b94dfadaae56f3ea8ee46d409",
+      "observed_public_ungated": true,
+      "publisher_repo_bytes": 34497446065,
+      "publisher_repo_files": 84,
+      "license_name": "openmdw1.1-license",
+      "source_url": "https://huggingface.co/nvidia/Cosmos3-Nano-Transfer-Auto/tree/29c7f8ca0ee0c22b94dfadaae56f3ea8ee46d409",
+      "decision": "HOLD_OUTSIDE_CATALOG",
+      "reason": "Independent bidirectional teacher of existing causal Sim-Auto; batch quality and posttraining reproduction value recognized, but 34+GB full repo, complete dependency/selected scope and incremental value not established; historical floor near 200GB."
+    },
+    {
+      "repo_id": "tencent/HY-WorldPlay",
+      "revision": "f4c29235647707b571479a69b569e4166f9f5bf8",
+      "observed_public_ungated": true,
+      "publisher_repo_bytes": 189273988816,
+      "publisher_repo_files": 12,
+      "license_name": "tencent-hy-worldplay-community",
+      "source_url": "https://huggingface.co/tencent/HY-WorldPlay/tree/f4c29235647707b571479a69b569e4166f9f5bf8",
+      "decision": "HOLD_OUTSIDE_CATALOG",
+      "reason": "Different long-horizon context memory and action conditioning; multiple distinct checkpoints, 5B variant reported lower quality; no matched comparison to acquired simulation or complete dependency/rights scope."
+    },
+    {
+      "repo_id": "tencent/HY-World-2.0",
+      "revision": "d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0",
+      "observed_public_ungated": true,
+      "publisher_repo_bytes": 174734767315,
+      "publisher_repo_files": 80,
+      "license_name": "tencent-hy-world-2.0-community",
+      "source_url": "https://huggingface.co/tencent/HY-World-2.0/tree/d78a16c91c7a56488894a1c8de4f5c7cc28aa8b0",
+      "decision": "HOLD_OUTSIDE_CATALOG",
+      "reason": "3D reconstruction/generation distinct task; full multi-checkpoint repo large, component scope and rights/marginal value unresolved."
+    }
+  ],
+  "regulatory_observation": {
+    "current_law": "EU AI Office powers can include requiring provider corrective measures or public availability restriction; enforcement powers apply 2026-08-02, specified harmful generation prohibitions 2026-12-02. This is not a general local possession ban.",
+    "actual_access": "Fixed three Cosmos revisions and candidate public metadata accessible ungated; no observed removal or new restriction.",
+    "forecast_not_fact": "No speculative takedown or risk ranking used.",
+    "sources": [
+      "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act",
+      "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/when-does-enforcement-start"
+    ]
+  },
+  "comparison_sources": [
+    "https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/",
+    "https://nvidia.github.io/cosmos-framework/models/",
+    "https://github.com/Tencent-Hunyuan/HY-WorldPlay",
+    "https://arxiv.org/abs/2512.14614",
+    "https://arxiv.org/abs/2604.14268",
+    "https://openmdw.ai/license/1-1/"
+  ],
+  "manifest": "manifests/drafts/r217-2026-12-06-cosmos-shared-source.candidate.json",
+  "download_approved": false,
+  "physical_savings_bytes": null,
+  "reservation_change_bytes": 0
+}
