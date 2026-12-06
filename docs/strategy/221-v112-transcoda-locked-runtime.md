@@ -1,0 +1,12 @@
+# R221 — Transcoda runtime reference closure (v112, 2026-12-07 JST)
+
+**Partial completion; no selection change.** Keep btrkeks/transcoda-v2.1 CONDITIONAL/L2 with partial L3. The R206 fixed model and code source references are extended with publisher uv.lock-derived Windows x64 CPython 3.11.9 CPU inference + constraints wheel references. No binaries or weights downloaded or executed. Owner ABI, rights, storage, staging, and offline restoration remain unverified. All 236 active assets remain STOP.
+
+- 78 wheel refs / 146 active dependency edges; 277125373 bytes; 24 exact shared-pool matches (62618847 bytes); unmatched 214506526 bytes.
+- Model source 216418664 B + selected code source 9456925 B + wheels 277125373 B = 503000962 B gross references. If owner independently verifies the historical model receipt and exact shared pool hashes, code + unmatched wheel references = 223963451 B; not actual incremental or peak allocation. Native runtime, Python installer, installed size, rights, staging and RAM unresolved. Reservation change 0.
+- The upstream explicit checkpoint path bypasses internal checksum, while loader uses unsafe pickle loading (weights_only=False). Independently verify owner hashes, review code and secure offline restore before authorized execution. No gate cleared.
+- Alternative Luckolite/Sheet-Music-Recognition at c7f18ac447388ca2dba0b712a11e148dba41784d: research HOLD, not added. Different output and metrics, unclosed weight/rights/runtime identity. No established superiority or reason to replace reported acquired specialist.
+- EU Article 50 transparency obligations are not a general local weight possession ban; model-specific removal not established.
+- Corrected stale readiness and estimates CURRENT from v109 / 303 tracked / 247 active to v112 / 304 / 236. Historical estimates preserved, not reinterpreted as measured capacity. Latest historical reported VERIFIED model count 177, not owner rehash.
+
+Manifest: manifests/drafts/r221-2026-12-07-transcoda-locked-runtime.candidate.json. Decision: catalog/decisions/2026-12-07-r221-transcoda-runtime-and-alternative.json. Regression: tests/test_r221_transcoda_runtime.mjs. Executed the same JS assertions on fetched metadata and prepared documents before publication: PASS, eight negative mutations rejected. No full repository Python suite or owner execution performed. Prior R219 selection and concurrent R220 IDOL changes, ledger, all non-target rows and approval queue unchanged.
