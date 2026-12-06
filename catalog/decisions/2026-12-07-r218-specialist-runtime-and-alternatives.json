@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "round": "R218",
+  "date_jst": "2026-12-07",
+  "base_main_sha": "195938f3a71f24f5de7e558f83d0a893f687c9db",
+  "manifest": "manifests/drafts/r218-2026-12-07-specialist-shared-runtime.candidate.json",
+  "selection_changed": false,
+  "existing_decisions": [
+    {
+      "repo_id": "MBZUAI/TerraFM",
+      "decision": "KEEP_CONDITIONAL",
+      "reason": "Distinct existing learned capability and receipt; exact source reconciliation; no retransfer or physical deletion."
+    },
+    {
+      "repo_id": "nvidia/Nemotron-3-Diarization",
+      "decision": "KEEP_CONDITIONAL",
+      "reason": "Distinct existing learned capability and receipt; exact source reconciliation; no retransfer or physical deletion."
+    },
+    {
+      "repo_id": "ai-sage/GigaEdge-Enhance",
+      "decision": "KEEP_CONDITIONAL",
+      "reason": "Distinct existing learned capability and receipt; exact source reconciliation; no retransfer or physical deletion."
+    }
+  ],
+  "alternatives": [
+    {
+      "repo_id": "ibm-nasa-geospatial/Prithvi-EO-2.0-tiny-TL",
+      "revision": "335eadc2c45ad5abe7bd307223e1c48c5b60c41b",
+      "public_ungated": true,
+      "license_tag": "apache-2.0",
+      "repo_bytes": 143669182,
+      "weight_bytes": 129258736,
+      "weight_sha256": "d47326db9bad502b611f73e3e3f3a0e68b7b82640d67c22c795417f7209f8d70",
+      "decision": "HOLD_OUTSIDE_CATALOG",
+      "reason": "Different multi-temporal optical MAE incl. time/location embeddings; potential independent capability vs multisensor TerraFM. No verified complete tensor census, safe checkpoint parsing, comparable same-task quality or dependency-inclusive marginal cost. No replacement or new transfer at historical capacity floor."
+    },
+    {
+      "repo_id": "ibm-nasa-geospatial/Prithvi-EO-2.0-100M-TL",
+      "revision": "2c84e383194986040f883cc43d7869002c425e1b",
+      "public_ungated": true,
+      "license_tag": "apache-2.0",
+      "repo_bytes": 469070959,
+      "weight_bytes": 454660610,
+      "weight_sha256": "d45406d5fc51af1d9657d48f2e2c3ff077408a2e1113f9a242889a4fe4469b17",
+      "decision": "HOLD_OUTSIDE_CATALOG",
+      "reason": "Different multi-temporal optical MAE incl. time/location embeddings; potential independent capability vs multisensor TerraFM. No verified complete tensor census, safe checkpoint parsing, comparable same-task quality or dependency-inclusive marginal cost. No replacement or new transfer at historical capacity floor."
+    }
+  ],
+  "regulatory_observations": {
+    "current_law": "EU AI Act Article 93(1)(c) provides Commission authority to request provider restriction, withdrawal or recall where necessary and appropriate. Commission enforcement overview dated 2026-12-03 confirms provider measures; enforcement powers apply 2026-08-02 and specified harmful generation prohibitions 2026-12-02. Not a general local possession prohibition.",
+    "actual_access": "All three scoped fixed model repositories and both Prithvi candidate metadata were publicly accessible and ungated at observation. No model-specific removal or new restriction observed.",
+    "draft_or_future": "No speculative restriction claimed or used as adoption reason.",
+    "sources": [
+      "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-93",
+      "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act"
+    ]
+  },
+  "sources": [
+    "https://arxiv.org/abs/2506.06281",
+    "https://arxiv.org/abs/2412.02732",
+    "https://arxiv.org/abs/2611.13243",
+    "https://github.com/salute-developers/giga-edge-enhance/releases/tag/v1.0.0",
+    "https://huggingface.co/docs/transformers/v5.24.0/model_doc/nemotron3_diarization",
+    "https://huggingface.co/MBZUAI/TerraFM/tree/86f62795ff0e8dfae729e170e0ed82fb3e07ec9e",
+    "https://huggingface.co/nvidia/Nemotron-3-Diarization/tree/52a432672732425e4c19765b9fec9b5810e6f4ba",
+    "https://huggingface.co/ai-sage/GigaEdge-Enhance/tree/f1553bd1859bcef52d0037a0ebe4d17da293548e",
+    "https://huggingface.co/ibm-nasa-geospatial/Prithvi-EO-2.0-tiny-TL/tree/335eadc2c45ad5abe7bd307223e1c48c5b60c41b",
+    "https://huggingface.co/ibm-nasa-geospatial/Prithvi-EO-2.0-100M-TL/tree/2c84e383194986040f883cc43d7869002c425e1b"
+  ],
+  "owner_verified": false,
+  "download_approved": false,
+  "reservation_change_bytes": 0
+}
