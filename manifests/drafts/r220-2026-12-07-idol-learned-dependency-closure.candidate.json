@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_ONLY_NONEXECUTABLE_LEARNED_DEPENDENCY_SCOPE",
+  "round": "R220",
+  "date_jst": "2026-12-07",
+  "base_main_sha": "ad342c6f93860c4bc0bd4a1913b43c8f1a56c89b",
+  "repo_id": "speridlabs/idol",
+  "prior_manifest": "manifests/drafts/idol-core-2026-11-03.candidate.json",
+  "core": {
+    "repo_id": "speridlabs/idol",
+    "revision": "2731c2291fc65a797c5cb627a5e5526fc1490902",
+    "gated": false,
+    "license_declared": "Apache-2.0",
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 7274,
+        "git_blob_sha1": "026cdc015369dcc594acc28d3075fdca2ce0af36",
+        "sha256": "a19708af986ed793bd8ac054fc1b1f8f9938b9002f5ece82baa11cd68c6b2f7a",
+        "hash_origin": "computed_public_text"
+      },
+      {
+        "path": "config.json",
+        "bytes": 1335,
+        "git_blob_sha1": "e73c149c65ba2195d9c0ee37f0a9a08194a5cf5a",
+        "sha256": "ddd89dcc6dcf4a5ac8d951b8c59afa1eceafe377615c5912c59f4e1f5ae35b32",
+        "hash_origin": "computed_public_text"
+      },
+      {
+        "path": "birefnet.safetensors",
+        "bytes": 444466856,
+        "git_blob_sha1": "03af65ce6f0e9ac85948085b3302601370d76707",
+        "sha256": "44bbc97b041f879975d0d6d538b8e66a25eb04d1f49aab40697544cdd97eaa8e",
+        "hash_origin": "publisher_LFS"
+      },
+      {
+        "path": "decoder.safetensors",
+        "bytes": 203171696,
+        "git_blob_sha1": "e0c21dd4d1b54b71c86c22be2b11eac206832fee",
+        "sha256": "9da4d7676bfcadb1c3fdfbff796e6257dadf82d26ec05be7717c79b2b13a1c4e",
+        "hash_origin": "publisher_LFS"
+      },
+      {
+        "path": "decoder_gs.safetensors",
+        "bytes": 949083036,
+        "git_blob_sha1": "01c99188cdbec7e6fd94497d15ca96abcdf3b291",
+        "sha256": "3087eb8ee5763206a53e4078acf2a1bf382dab5147d407ec13a2cf39c04cc544",
+        "hash_origin": "publisher_LFS"
+      },
+      {
+        "path": "denoiser.safetensors",
+        "bytes": 1482258308,
+        "git_blob_sha1": "30afc887218d32db210fe5c710b57b30a4990f39",
+        "sha256": "ded2cacf671bf3978ebc62729087abdbd318ef4752e6805b4c9fc8ffa51fe716",
+        "hash_origin": "publisher_LFS"
+      }
+    ],
+    "bytes": 3078988505,
+    "omitted_optional_gitattributes_bytes": 2080,
+    "receipt_path": "catalog/execution/2026-11-19-acquisition-ledger.json",
+    "receipt_date": "2026-12-05",
+    "receipt_match_scope": "6 file count, aggregate bytes, 4 explicit weight SHA256; text hashes independently computed from public files; no owner live rehash"
+  },
+  "required_learned_dependencies": [
+    {
+      "repo_id": "facebook/dinov3-vith16plus-pretrain-lvd1689m",
+      "revision": "c807c9eeea853df70aec4069e6f56b28ddc82acc",
+      "gated": "manual",
+      "license_declared": "DINOv3 License",
+      "role": "IDOL_REQUIRED_DEPENDENCY_ONLY_NO_STANDALONE_ACQUISITION",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 1519,
+          "git_blob_sha1": "a6344aac8c09253b3b630fb776ae94478aa0275b"
+        },
+        {
+          "path": "LICENSE.md",
+          "bytes": 7503,
+          "git_blob_sha1": "f531b1e6b5ab2318957bbf8ad1bda9f800a23e17"
+        },
+        {
+          "path": "README.md",
+          "bytes": 14528,
+          "git_blob_sha1": "c3c92dc57d4bcc685694f26151dd87db1920567a"
+        },
+        {
+          "path": "config.json",
+          "bytes": 744,
+          "git_blob_sha1": "136174e19cf92f5af441d1b42b4534a81e831b97"
+        },
+        {
+          "path": "model.safetensors",
+          "bytes": 3362432800,
+          "git_blob_sha1": "fba5c0415c9e144657cd85442f0f611de7fafc42",
+          "sha256": "3e1d4d18b9bfa9f28fad8e9de6a783f1313532d3460efa4cd0b12521d81d1a4d",
+          "hash_origin": "publisher_LFS"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "bytes": 585,
+          "git_blob_sha1": "0126173c1ab7b75bbd9102e37de8a56ffe0a012b"
+        }
+      ],
+      "bytes": 3362457679,
+      "owner_entitlement_verified": false
+    },
+    {
+      "repo_id": "black-forest-labs/FLUX.2-dev",
+      "revision": "26afe3a78bb242c0a8bb181dcc8937bb16e5c66c",
+      "gated": "auto",
+      "license_declared": "FLUX.2-dev separate terms",
+      "role": "VAE_ONLY_SHARED_WITH_EXISTING_FULL_MODEL_IF_SAME_HASH_VERIFIED",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 1867,
+          "git_blob_sha1": "e4fa7b53139a2e99baf375ea9456fbff22fe1a7a"
+        },
+        {
+          "path": "LICENSE.md",
+          "bytes": 18158,
+          "git_blob_sha1": "f6eb422412c4d98986fa3671bb46363894f099bb"
+        },
+        {
+          "path": "README.md",
+          "bytes": 9439,
+          "git_blob_sha1": "b03747b3ec5bc9d0beb4d63908b86903c1893fb8"
+        },
+        {
+          "path": "vae/config.json",
+          "bytes": 770,
+          "git_blob_sha1": "183bd5fa89fc62dabcd40abfad5fca243407d6e5"
+        },
+        {
+          "path": "vae/diffusion_pytorch_model.safetensors",
+          "bytes": 336213556,
+          "git_blob_sha1": "1fd5b4913b6a9147a73b62f1ffcaf6fdc892a0df",
+          "sha256": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5",
+          "hash_origin": "publisher_LFS"
+        }
+      ],
+      "bytes": 336243790,
+      "owner_entitlement_verified": false,
+      "head_crosscheck": {
+        "revision": "e8af80c9dd820ab07ee4171d024f03e5c4b3024b",
+        "same_vae_config_git_blob_sha1": true,
+        "same_vae_weight_sha256": true,
+        "same_license_blob": true,
+        "readme_changed": true,
+        "training_time_exact_parent_not_proven": true
+      }
+    }
+  ],
+  "sdk": {
+    "repo_id": "speridlabs/idol-sdk",
+    "revision": "568a9621df49ef470eff92a4d971ed350fdc8d83",
+    "previous_revision": "4702a7f00850e34b6e83a2170cc123c3e9570744",
+    "files": [
+      {
+        "path": "LICENSE",
+        "bytes": 11358,
+        "git_blob_sha1": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+      },
+      {
+        "path": "README.md",
+        "bytes": 8264,
+        "git_blob_sha1": "f00ab2c9727377eaa4b198d245e4b17cf8c8a965"
+      },
+      {
+        "path": "idol/__init__.py",
+        "bytes": 101,
+        "git_blob_sha1": "13b3e7a6776b21de400ea2ee61c3b50f303540a3"
+      },
+      {
+        "path": "idol/camera.py",
+        "bytes": 826,
+        "git_blob_sha1": "e4602976cc2037092053d2a0861c9573923d9bf1"
+      },
+      {
+        "path": "idol/conditioning.py",
+        "bytes": 5031,
+        "git_blob_sha1": "6578f81cb1c15621698403c9418bab7b8e1cc0fb"
+      },
+      {
+        "path": "idol/device.py",
+        "bytes": 496,
+        "git_blob_sha1": "9da8a66cb0f8292cdc21098840d30f94d79f0719"
+      },
+      {
+        "path": "idol/fast/LICENSE",
+        "bytes": 11358,
+        "git_blob_sha1": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+      },
+      {
+        "path": "idol/fast/NOTICE",
+        "bytes": 1392,
+        "git_blob_sha1": "ed14facf0db7f30954c20153eec30674eab651fc"
+      },
+      {
+        "path": "idol/fast/__init__.py",
+        "bytes": 72,
+        "git_blob_sha1": "1450636b9f3f9ca765ecf41da99337aec862fcb6"
+      },
+      {
+        "path": "idol/fast/model.py",
+        "bytes": 10272,
+        "git_blob_sha1": "548856986e567e925c7daa5ee05957ca373ad4f2"
+      },
+      {
+        "path": "idol/fast/ops.py",
+        "bytes": 415,
+        "git_blob_sha1": "e68d347f661df1c1fa8dbc5755e267bfb552d990"
+      },
+      {
+        "path": "idol/fast/pipeline.py",
+        "bytes": 6919,
+        "git_blob_sha1": "691352db0812f5a7e42e2d34af4ed95f3a93bdbf"
+      },
+      {
+        "path": "idol/gaussian.py",
+        "bytes": 3516,
+        "git_blob_sha1": "0fa5708b8dc003e94543301d7fe961ebaf905292"
+      },
+      {
+        "path": "idol/models/__init__.py",
+        "bytes": 148,
+        "git_blob_sha1": "f1f05e26391c8fd8dac465bdbffdcf8906513467"
+      },
+      {
+        "path": "idol/models/birefnet.py",
+        "bytes": 20772,
+        "git_blob_sha1": "983a93c8802df0cc2eca13a71a1d150a92759eb6"
+      },
+      {
+        "path": "idol/models/decoder.py",
+        "bytes": 9913,
+        "git_blob_sha1": "b1323dd8142d65c486f8ce68098ced99dc3db917"
+      },
+      {
+        "path": "idol/models/dit.py",
+        "bytes": 5782,
+        "git_blob_sha1": "a7f5d096228e41148a53dbc7bd6f82f204096a1d"
+      },
+      {
+        "path": "idol/models/layers.py",
+        "bytes": 15644,
+        "git_blob_sha1": "fda51c586869756bdfe2f87f63b91725b90b5e97"
+      },
+      {
+        "path": "idol/pipeline.py",
+        "bytes": 9077,
+        "git_blob_sha1": "96657720f7b2890829233a2e4bd34d2757ad3571"
+      },
+      {
+        "path": "idol/preprocess.py",
+        "bytes": 2043,
+        "git_blob_sha1": "38c3caf3297291b02aa85a97ebbbd3b6f10c7c26"
+      },
+      {
+        "path": "idol/sample.py",
+        "bytes": 3312,
+        "git_blob_sha1": "88082b403762e50c929fdd63faeb0962d14c1707"
+      },
+      {
+        "path": "idol/sampler.py",
+        "bytes": 1498,
+        "git_blob_sha1": "ad45c4f66b5a589a35804bfc8f1f4af8e77b4e45"
+      },
+      {
+        "path": "pyproject.toml",
+        "bytes": 678,
+        "git_blob_sha1": "80ee129d3c066a8c10cf59d926598a939287e410"
+      }
+    ],
+    "bytes": 128887,
+    "license": "Apache-2.0 declared",
+    "scope": "idol package and root build, README and license metadata; no demos/assets; static source inspected, not executed",
+    "runtime_roots": [
+      "torch>=2.5",
+      "torchvision>=0.20",
+      "transformers>=4.56",
+      "diffusers>=0.40",
+      "accelerate>=1.0",
+      "huggingface_hub>=0.34",
+      "safetensors>=0.4",
+      "tensordict>=0.8",
+      "numpy>=1.26",
+      "pillow>=10.0",
+      "plyfile>=1.0",
+      "tqdm>=4.66"
+    ],
+    "build_root": "hatchling",
+    "python": ">=3.10",
+    "optional_fast": "kernels==0.19.0; not part of baseline runtime scope; no automatic installation",
+    "offline_local_source_interface_observed": true,
+    "abi_verified": false,
+    "exact_wheels_locked": false
+  },
+  "compatibility": {
+    "fixed_config_sha256": "ddd89dcc6dcf4a5ac8d951b8c59afa1eceafe377615c5912c59f4e1f5ae35b32",
+    "config_required_repo_ids": [
+      "facebook/dinov3-vith16plus-pretrain-lvd1689m",
+      "black-forest-labs/FLUX.2-dev"
+    ],
+    "idol_condition_channels": 1280,
+    "dino_hplus_embedding_dimension": 1280,
+    "dino_7b_embedding_dimension": 4096,
+    "teacher_direct_substitution": false,
+    "reason": "fixed denoiser conditioning width differs; no trained compatible adapter or parity test; no standalone H+ selection override",
+    "source": "https://github.com/facebookresearch/dinov3/blob/main/MODEL_CARD.md"
+  },
+  "totals": {
+    "core_receipt_reference_bytes": 3078988505,
+    "dino_dependency_reference_bytes": 3362457679,
+    "flux_vae_dependency_reference_bytes": 336243790,
+    "sdk_source_reference_bytes": 128887,
+    "learned_source_and_metadata_bytes": 6777689974,
+    "gross_source_and_sdk_reference_bytes": 6777818861,
+    "conditional_remaining_if_receipt_hashes_match_bytes": 3698830356,
+    "full_dependency_inclusive_bytes": null,
+    "actual_owner_incremental_bytes": null,
+    "physical_savings_bytes": null,
+    "reservation_change_bytes": 0
+  },
+  "stage": {
+    "core": "L2",
+    "learned_source_metadata": "L2",
+    "runtime_and_rights": "PARTIAL_L3",
+    "whole_bundle": "L2_WITH_PARTIAL_L3",
+    "previous": "L1 plus partial L2 draft",
+    "l4_complete": false,
+    "l5_owner_verified": false,
+    "l6_offline_restore_verified": false
+  },
+  "blocking": [
+    "individual lawful source entitlement and act rights for both gated dependencies",
+    "training parent exact revision not established; compare compatible VAE config/weight identities, do not assume training parent",
+    "complete backend wheel/native/CUDA ABI and licenses, exact runtime memory and quality test",
+    "owner disk volume/current free/staging, receipt rehash, authorized manifest and restoration"
+  ],
+  "complete_manifest": false,
+  "approval_ready": false,
+  "download_approved": false,
+  "model_execution_authorized": false,
+  "owner_verified": false,
+  "offline_restore_verified": false,
+  "model_payload_transfer_bytes": 0,
+  "physical_deletion_authorized": false,
+  "metadata_only": true,
+  "sources": [
+    "https://huggingface.co/api/models/speridlabs/idol/revision/2731c2291fc65a797c5cb627a5e5526fc1490902?blobs=true",
+    "https://huggingface.co/api/models/facebook/dinov3-vith16plus-pretrain-lvd1689m/revision/c807c9eeea853df70aec4069e6f56b28ddc82acc?blobs=true",
+    "https://huggingface.co/api/models/black-forest-labs/FLUX.2-dev/revision/26afe3a78bb242c0a8bb181dcc8937bb16e5c66c?blobs=true",
+    "https://huggingface.co/api/models/black-forest-labs/FLUX.2-dev/revision/e8af80c9dd820ab07ee4171d024f03e5c4b3024b?blobs=true",
+    "https://github.com/speridlabs/idol-sdk/tree/568a9621df49ef470eff92a4d971ed350fdc8d83",
+    "https://huggingface.co/speridlabs/idol",
+    "https://github.com/facebookresearch/dinov3/blob/main/MODEL_CARD.md"
+  ]
+}

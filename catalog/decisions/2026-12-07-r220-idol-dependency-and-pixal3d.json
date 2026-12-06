@@ -1,0 +1,75 @@
+{
+  "round": "R220",
+  "date_jst": "2026-12-07",
+  "base_main_sha": "ad342c6f93860c4bc0bd4a1913b43c8f1a56c89b",
+  "formal_selection_revision": "v112-20261207",
+  "selection_changed": false,
+  "manifest": "manifests/drafts/r220-2026-12-07-idol-learned-dependency-closure.candidate.json",
+  "decisions": [
+    {
+      "repo_id": "speridlabs/idol",
+      "decision": "KEEP_CONDITIONAL",
+      "reason": "Gaussian object representation different from TRELLIS.2 PBR mesh; historical core receipt and fixed condition config; no equivalent benchmark establishing replacement."
+    },
+    {
+      "repo_id": "facebook/dinov3-vith16plus-pretrain-lvd1689m",
+      "decision": "KEEP_BLOCKED_REQUIRED_DEPENDENCY_ONLY",
+      "reason": "Owner instructed removal of overlapping standalone H+ in 2026-12-01 record; fixed Idol requires 1280-wide encoder, teacher 4096. Retain dependency exception without standalone selection/transfer; final owner decision/entitlement needed; if dependency cannot be lawfully restored re-evaluate Idol as bundle, no substitution or removal."
+    },
+    {
+      "repo_id": "facebook/dinov3-vit7b16-pretrain-lvd1689m",
+      "decision": "KEEP_CONDITIONAL_UNCHANGED"
+    },
+    {
+      "repo_id": "black-forest-labs/FLUX.2-dev",
+      "decision": "KEEP_CONDITIONAL_UNCHANGED_VAE_REFERENCE_SHARED_ONLY_IF_VERIFIED"
+    },
+    {
+      "repo_id": "microsoft/TRELLIS.2-4B",
+      "decision": "KEEP_SELECT",
+      "reason": "textured PBR mesh vs Gaussian splat; no measured equivalence."
+    },
+    {
+      "repo_id": "TencentARC/Pixal3D",
+      "decision": "RESEARCH_HOLD_NOT_ADDED",
+      "revision": "b0cb2e1b794cab9aa0ac38a95d794a4d9337437f",
+      "gated": false,
+      "publisher_license": "MIT; third-party terms separate",
+      "file_count": 28,
+      "full_repo_reference_bytes": 46045208259,
+      "reason": "Pixel back-projection and September 2026 multiview inference support are distinct evidence; main improved TRELLIS.2 vs paper Direct3D-S2, separate single/multiview states; exact trained shared/unique tensor hashes, dependency/rights and matched comparison not closed. Not an Idol replacement.",
+      "sources": [
+        "https://huggingface.co/TencentARC/Pixal3D",
+        "https://github.com/TencentARC/Pixal3D",
+        "https://arxiv.org/abs/2605.10922",
+        "https://huggingface.co/api/models/TencentARC/Pixal3D/revision/b0cb2e1b794cab9aa0ac38a95d794a4d9337437f?blobs=true"
+      ]
+    }
+  ],
+  "regulatory": {
+    "observed": "European Commission Article 50 guidelines page last updated 2026-12-01; applies from 2026-08-02; limited marking/detection grace for pre-existing systems ends 2026-12-02. Scope provider/deployer transparency; no general model possession ban inferred.",
+    "source_urls": [
+      "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations",
+      "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    ],
+    "model_specific_withdrawal_verified": false
+  },
+  "totals": {
+    "core_receipt_reference_bytes": 3078988505,
+    "dino_dependency_reference_bytes": 3362457679,
+    "flux_vae_dependency_reference_bytes": 336243790,
+    "sdk_source_reference_bytes": 128887,
+    "learned_source_and_metadata_bytes": 6777689974,
+    "gross_source_and_sdk_reference_bytes": 6777818861,
+    "conditional_remaining_if_receipt_hashes_match_bytes": 3698830356,
+    "full_dependency_inclusive_bytes": null,
+    "actual_owner_incremental_bytes": null,
+    "physical_savings_bytes": null,
+    "reservation_change_bytes": 0
+  },
+  "approved": 0,
+  "downloads": 0,
+  "physical_deletion_authorized": false,
+  "owner_disk_verified": false,
+  "complete_manifest": false
+}
