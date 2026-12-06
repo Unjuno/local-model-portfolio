@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "round": "R218",
+  "date_jst": "2026-12-07",
+  "base_main_sha": "a1c37737081e286b483ac23993706215d30ebbea",
+  "owner_exclusion_decisions": [
+    {
+      "repo_id": "Phips/PULSE",
+      "owner_source": "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json",
+      "full_repo_reference_bytes": 16664014,
+      "reason_and_lost_capability": "Owner explicitly excludes super-resolution family. Lose compact fixed-upsample residual CNN and its fidelity-oriented 4x learned state; unrelated zhaoyangjia/PULSE codec retained. Existing acquired report remains, no deletion.",
+      "historical_ledger_status": "VERIFIED",
+      "physical_delete_authorized": false
+    },
+    {
+      "repo_id": "NeuML/colbert-atto-90k-32d",
+      "owner_source": "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json",
+      "full_repo_reference_bytes": 468771,
+      "reason_and_lost_capability": "Owner explicitly excludes discussed Atto family. Lose independently distilled 90K late-interaction model and low-resource retrieval operating point; BGE-M3 and Horizon Small remain.",
+      "historical_ledger_status": null,
+      "physical_delete_authorized": false
+    },
+    {
+      "repo_id": "NeuML/colbert-atto-840-8d",
+      "owner_source": "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json",
+      "full_repo_reference_bytes": 32187,
+      "reason_and_lost_capability": "Owner explicitly excludes Atto; lose distinct 840-parameter extreme-compact late-interaction research state. No equivalence claim.",
+      "historical_ledger_status": null,
+      "physical_delete_authorized": false
+    },
+    {
+      "repo_id": "NeuML/colbert-atto-950k-128d",
+      "owner_source": "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json",
+      "full_repo_reference_bytes": 3898910,
+      "reason_and_lost_capability": "Owner explicitly excludes Atto; lose independent 950K higher-quality late-interaction model; 90K/840/950K are not mere quantizations.",
+      "historical_ledger_status": null,
+      "physical_delete_authorized": false
+    }
+  ],
+  "dependency_review": {
+    "scope": "Exact current active catalog rows and preparation/readiness/queue rows; Phips name in codec comparison is not dependency; unknown unrecorded dependencies remain possible.",
+    "dino_exception": {
+      "repo_id": "facebook/dinov3-vith16plus-pretrain-lvd1689m",
+      "required_by": "speridlabs/idol",
+      "decision": "DO_NOT_REMOVE_PENDING_DEPENDENCY_RESOLUTION"
+    },
+    "publisher_source": "https://huggingface.co/speridlabs/idol/blob/2731c2291fc65a797c5cb627a5e5526fc1490902/README.md"
+  },
+  "codec_decision": "KEEP_CONDITIONAL_L2_L3_PARTIAL",
+  "alternatives": [
+    {
+      "name": "PerLIC",
+      "source": "https://arxiv.org/abs/2611.37389",
+      "decision": "HOLD_RESEARCH_OUTSIDE_CATALOG",
+      "reason": "Distinct lossless coding with integer CPU decoder and per-image GPU fitting; paper reports 11.5K decoder, 8.4% lower bitrate vs JPEG XL in 250 images, 8 CPU cores. No official accessible fixed pretrained weights/revision identified. Not a direct lossy PULSE replacement."
+    },
+    {
+      "name": "PLLC",
+      "source": "https://arxiv.org/abs/2612.01165",
+      "decision": "HOLD_RESEARCH_OUTSIDE_CATALOG",
+      "reason": "Latent/task-preserving coding, not pixel-restoring image codec; no fixed accessible artifact confirmed."
+    }
+  ],
+  "regulatory_source": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act",
+  "regulatory_observation": "Provider-level enforcement and scope-specific obligations, not general local model possession ban. No model-specific removal for scoped assets observed.",
+  "download_approved": false,
+  "model_execution_authorized": false,
+  "physical_files_deleted": 0,
+  "actual_owner_incremental_bytes": null
+}

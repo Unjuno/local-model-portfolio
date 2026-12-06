@@ -13,7 +13,7 @@ function regression({cat,c,rd,p,q,a,m,o,d,l,ap}){
 }
 const paths={
   "cat": "catalog/effective-portfolio-2026-12-06-v110.json",
-  "c": "catalog/CURRENT.json",
+  "c": "catalog/snapshots/2026-12-07-v110-current-test-fields.json",
   "rd": "catalog/readiness/v110-2026-12-06-r216-all243-gates.json",
   "p": "catalog/preparation/2026-12-06-insurance-bundles-v110-r216.json",
   "q": "queues/proposed-v110-2026-12-06-r216.json",

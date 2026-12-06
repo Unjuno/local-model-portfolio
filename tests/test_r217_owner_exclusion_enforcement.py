@@ -26,13 +26,15 @@ class R217(unittest.TestCase):
 
     def test_catalog_and_ledger(self):
         rows = read(self.c["materialized_catalog_path"])["items"]
-        self.assertEqual(len(rows),303)
+        self.assertEqual(len(rows),self.c["expected"]["tracked"])
         active = [r for r in rows if r["portfolio_decision"] in ("select","conditional")]
-        self.assertEqual(len(active),243)
-        self.assertEqual({r["repo_id"] for r in rows if r["portfolio_decision"]=="excluded"},self.ids)
-        self.assertEqual(len(self.ids),10)
+        self.assertEqual(len(active),self.c["expected"]["active"])
+        excluded = {r["repo_id"] for r in rows if r["portfolio_decision"]=="excluded"}
+        self.assertTrue(self.ids.issubset(excluded))
+        self.assertEqual(len(self.ids),10)  # R217 historical exact scope
+        self.assertEqual(len(excluded),self.c["expected"]["by_decision"]["excluded"])
         q = read(self.c["priority_worklist_path"])
-        self.assertEqual(set(q["user_removed_repo_ids"]),self.ids)
+        self.assertEqual(set(q["user_removed_repo_ids"]),excluded)
         l = read(self.c["latest_reported_ledger_summary"]["path"])
         self.assertEqual(self.c["latest_reported_ledger_summary"]["reported_VERIFIED_models"],l["summary"]["models_verified"])
         self.assertEqual(self.c["latest_reported_ledger_summary"]["reported_bytes"],l["summary"]["bytes_verified_total"])
