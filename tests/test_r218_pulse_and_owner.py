@@ -96,7 +96,10 @@ class R218(unittest.TestCase):
         for key,path,field in [('preparation',self.c['insurance_preparation_worklist_path'],'items'),('queue',self.c['priority_worklist_path'],'candidates'),('readiness',self.c['latest_active_readiness_audit']['summary_path'],'records')]:
             d=read(path);self.assertEqual({x['repo_id'] for x in d[field]},active);self.assertTrue(all(x['download_approved'] is False for x in d[field]))
             old=read(self.s['prior_paths'][key])[field]
-            self.assertEqual([x for x in old if x['repo_id'] not in ids|{self.m['repo_id']}],[x for x in d[field] if x['repo_id']!=self.m['repo_id']])
+            # Compare the R218 transition against its immutable v111 sidecars, not a later CURRENT revision.
+            v111={'preparation':'catalog/preparation/2026-12-07-insurance-bundles-v111-r218.json','queue':'queues/proposed-v111-2026-12-07-r218.json','readiness':'catalog/readiness/v111-2026-12-07-r218-all239-gates.json'}
+            historical=read(v111[key])[field]
+            self.assertEqual([x for x in old if x['repo_id'] not in ids|{self.m['repo_id']}],[x for x in historical if x['repo_id']!=self.m['repo_id']])
             if field=='records':
                 self.assertTrue(all(x['ready_to_acquire'] is False for x in d[field]))
                 self.assertEqual(d['summary']['first_blocker_counts'],dict(collections.Counter(x['first_blocker'] for x in d[field])))

@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "round": "R219",
+  "date_jst": "2026-12-07",
+  "base_main_sha": "195938f3a71f24f5de7e558f83d0a893f687c9db",
+  "prior_paths": {
+    "catalog": "catalog/effective-portfolio-2026-12-07-v111.json",
+    "readiness": "catalog/readiness/v111-2026-12-07-r218-all239-gates.json",
+    "preparation": "catalog/preparation/2026-12-07-insurance-bundles-v111-r218.json",
+    "queue": "queues/proposed-v111-2026-12-07-r218.json",
+    "access": "catalog/access/2026-12-07-v111-conditional-hub-gates.json"
+  },
+  "paths": {
+    "catalog": "catalog/effective-portfolio-2026-12-07-v112.json",
+    "overlay": "catalog/revisions/v112-2026-12-07.json",
+    "decision": "catalog/decisions/2026-12-07-r219-owner-exchange-wepm-dbs.json",
+    "report": "docs/strategy/219-v112-owner-exchange-wepm-dbs.md",
+    "readiness": "catalog/readiness/v112-2026-12-07-r219-all236-gates.json",
+    "preparation": "catalog/preparation/2026-12-07-insurance-bundles-v112-r219.json",
+    "queue": "queues/proposed-v112-2026-12-07-r219.json",
+    "access": "catalog/access/2026-12-07-v112-conditional-hub-gates.json",
+    "regression": "tests/test_r219_owner_exchange_and_dbs.mjs",
+    "manifests": [
+      "manifests/drafts/r218-2026-12-07-wepm2b-source-runtime.candidate.json",
+      "manifests/drafts/r218-2026-12-07-dbs-tiger-runtime.candidate.json"
+    ]
+  },
+  "excluded_ids": [
+    "tencent/WePocketModel1.0-4B",
+    "tencent/Hy-Memory-30B-A3B",
+    "Qwen/Qwen3-VL-2B-Instruct",
+    "OpenUncensored/Inkling-2-Mini-Uncensored-LoRA"
+  ],
+  "added_id": "tencent/WePocketModel1.0-2B",
+  "metadata_only_id": "JusperLee/DBS-TIGER-DnR",
+  "exclusions": [
+    {
+      "repo_id": "tencent/WePocketModel1.0-4B",
+      "owner_decision_path": "catalog/decisions/2026-11-29-owner-voice-followup-selection.json",
+      "from_decision": "conditional",
+      "from_tier": "R2",
+      "reason": "Owner explicitly prefers 2B in this family; retain shared 3-capability architecture with distinct 2B weights. Lose 4B checkpoint and reported higher generation/embedding/decision scores (62.41/72.86/61.11 vs 55.69/70.73/55.81).",
+      "retained_active_exact_references": [],
+      "required_dependency_found_in_catalog": false,
+      "dependency_scan_scope": "Exact repo ID in materialized active row fields; not proof of full external/runtime closure; historical receipts preserved and no deletion.",
+      "publisher_full_repo_reference_bytes": 9152926978,
+      "publisher_candidate_source_reference_bytes": 9152926978,
+      "ledger_status": null,
+      "ledger_reported_source_bytes": null
+    },
+    {
+      "repo_id": "tencent/Hy-Memory-30B-A3B",
+      "owner_decision_path": "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json",
+      "from_decision": "select",
+      "from_tier": "R1",
+      "reason": "Explicit exact repo exclusion; lose independent long-term memory-specialized trained outcome; no claim other memory models exactly reproduce it.",
+      "retained_active_exact_references": [],
+      "required_dependency_found_in_catalog": false,
+      "dependency_scan_scope": "Exact repo ID in materialized active row fields; not proof of full external/runtime closure; historical receipts preserved and no deletion.",
+      "publisher_full_repo_reference_bytes": 60143804733,
+      "publisher_candidate_source_reference_bytes": null,
+      "ledger_status": "VERIFIED",
+      "ledger_reported_source_bytes": 60142911383
+    },
+    {
+      "repo_id": "Qwen/Qwen3-VL-2B-Instruct",
+      "owner_decision_path": "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json",
+      "from_decision": "select",
+      "from_tier": "R2",
+      "reason": "Explicit exact repo exclusion; lose small independent multimodal instruct checkpoint; distinct image/document specialists and other VLMs retained; no exact substitute proven.",
+      "retained_active_exact_references": [],
+      "required_dependency_found_in_catalog": false,
+      "dependency_scan_scope": "Exact repo ID in materialized active row fields; not proof of full external/runtime closure; historical receipts preserved and no deletion.",
+      "publisher_full_repo_reference_bytes": 4266648961,
+      "publisher_candidate_source_reference_bytes": null,
+      "ledger_status": "VERIFIED",
+      "ledger_reported_source_bytes": 4266647442
+    },
+    {
+      "repo_id": "OpenUncensored/Inkling-2-Mini-Uncensored-LoRA",
+      "owner_decision_path": "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json",
+      "from_decision": "conditional",
+      "from_tier": "R1",
+      "reason": "Explicit exact adapter exclusion; preserve historical provenance, not the selected adapter; lose distinct adapted learned state. No broader parent/sibling decision changed.",
+      "retained_active_exact_references": [],
+      "required_dependency_found_in_catalog": false,
+      "dependency_scan_scope": "Exact repo ID in materialized active row fields; not proof of full external/runtime closure; historical receipts preserved and no deletion.",
+      "publisher_full_repo_reference_bytes": 877939,
+      "publisher_candidate_source_reference_bytes": 877939,
+      "ledger_status": "VERIFIED",
+      "ledger_reported_source_bytes": 877939
+    }
+  ],
+  "selection_changed": true,
+  "unresolved_owner_decisions": [
+    {
+      "id": "facebook/dinov3-vith16plus-pretrain-lvd1689m",
+      "status": "KEEP_DEPENDENCY_PENDING_EXACT_IDOL_CLOSURE",
+      "reason": "Active speridlabs/idol required_dependencies_note refers to this exact model; owner excludes standalone H+ but mandatory dependency cannot be silently removed."
+    },
+    {
+      "family": "forecasting Chronos/Timestral/Toto/Simons/TinyCast",
+      "status": "PENDING_EXACT_DEPENDENCY_AND_REPLACEMENT",
+      "reason": "TimesFM3.0 public publisher metadata verified; dedicated noncommercial weight license and runtime scope not yet resolved; Chronos referenced by active assets. Cisco retained; do not erase existing prediction capabilities before dependency scope is reconciled."
+    },
+    {
+      "id": "tencent/WePocketModel1.0-2B",
+      "status": "CONDITIONAL_FORMAL_REPLACEMENT",
+      "reason": "Explicit owner decision; preserve all three task modes, not equal 4B performance."
+    },
+    {
+      "id": "datalab-to/indra-ocr",
+      "status": "PENDING_SOURCE_CLOSURE"
+    },
+    {
+      "id": "Qwen/Qwen3-Reranker-4B",
+      "status": "PENDING_SOURCE_CLOSURE"
+    }
+  ],
+  "comparison": {
+    "wepm": {
+      "paper": "https://arxiv.org/html/2611.27365v2",
+      "tasks": [
+        "generation 39",
+        "embedding 30",
+        "decision 7"
+      ],
+      "twoB": [
+        55.69,
+        70.73,
+        55.81
+      ],
+      "fourB": [
+        62.41,
+        72.86,
+        61.11
+      ],
+      "scope": "Publisher per-family aggregate; no matched owner HW/clock/batch measurement",
+      "decision": "2B for compact deployment by explicit owner preference; 4B quality loss and distinct learned outcome recorded"
+    },
+    "timesfm": {
+      "repo_id": "google/timesfm-3.0-pytorch",
+      "revision": "297aa8f81ab7e152fa70c00de64e2da596d50572",
+      "model_weight_bytes": 1322898824,
+      "publisher_stored_elements": 330710976,
+      "license": "TimesFM Non-Commercial License v1.0",
+      "source": "https://huggingface.co/google/timesfm-3.0-pytorch",
+      "decision": "HOLD_OUTSIDE_CATALOG_PENDING_OWNER_ACT_RIGHTS_AND_FULL_RUNTIME"
+    },
+    "falcon": {
+      "repo_id": "JusperLee/Falcon-LRS2",
+      "revision": "2069825380647170586f423b5242144dfc27f106",
+      "weight_reference_bytes": 47165827,
+      "license_tag": "apache-2.0",
+      "publisher_total_parameters_including_frozen_lip_encoder": 11720000,
+      "source": "https://github.com/JusperLee/Falcon",
+      "decision": "HOLD_OUTSIDE_CATALOG",
+      "reason": "Distinct streaming audio-visual target speech extraction vs DBS audio-only three-stem separation, not interchangeable; pickle trust, visual pipeline, recording rights and matched evidence unresolved. No payload download."
+    }
+  },
+  "regulation": {
+    "source": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+    "observed": "EU Article 50 applies 2026-08-02; limited pre-existing system marking/detection grace period ended 2026-12-02. Specific transparency obligations, not generalized local weights possession ban. WePM 2B/4B pinned public ungated, no verified imminent withdrawal; TimesFM noncommercial policy observed."
+  },
+  "capacity": {
+    "removed_known_full_repo_reference_bytes": 73564258611,
+    "removed_unknown_full_repo_ids": [],
+    "wepm_model_source_reduction_bytes": 4660216008,
+    "added_wepm2b_source_reference_bytes": 4492710970,
+    "dbs_new_wheel_reference_bytes": 1325994,
+    "actual_owner_incremental_bytes": null,
+    "physical_savings_bytes": null,
+    "reservation_change_bytes": 0,
+    "previous_parallel_excluded_ids": [
+      "Phips/PULSE",
+      "NeuML/colbert-atto-90k-32d",
+      "NeuML/colbert-atto-840-8d",
+      "NeuML/colbert-atto-950k-128d"
+    ]
+  },
+  "ledger_snapshot": {
+    "generated_at": "2026-12-05T04:05:49.910426+00:00",
+    "summary": {
+      "models_total": 187,
+      "models_verified": 177,
+      "models_partial": 0,
+      "models_failed": 0,
+      "models_held": 6,
+      "files_verified_total": 2936,
+      "bytes_verified_total": 2671738552126,
+      "minimum_free_bytes_observed": 202869846016,
+      "minimum_free_floor_bytes": 200000000000,
+      "free_floor_maintained": true
+    }
+  },
+  "counts": {
+    "tracked": 304,
+    "active": 236,
+    "by_tier": {
+      "R0": 18,
+      "R1": 145,
+      "HOLD": 37,
+      "EXCLUDED": 18,
+      "BACKLOG": 13,
+      "R2": 73
+    },
+    "by_decision": {
+      "conditional": 183,
+      "hold": 37,
+      "select": 53,
+      "excluded": 18,
+      "deferred": 13
+    },
+    "by_forecast_wave": {
+      "S1": {
+        "active": 75,
+        "inactive": 35
+      },
+      "S2": {
+        "active": 87,
+        "inactive": 12
+      },
+      "S3": {
+        "active": 74,
+        "inactive": 21
+      }
+    },
+    "parameter_gate": {
+      "PASS_TOTAL_PARAMS_LT_150B": 216,
+      "OVER_150B_QUANT_REVIEW_REQUIRED": 7,
+      "UNVERIFIED_BLOCK_FINAL_LOCK": 55
+    },
+    "resource_screen": {
+      "tracked": 304,
+      "source_repo_bytes_unknown": 85,
+      "active_source_repo_bytes_unknown": 58,
+      "active_ge_100GB_repo_assets": 8
+    },
+    "models": 278,
+    "datasets": 26
+  },
+  "remaining_active_unknown_parameter": 38,
+  "download_approved": false,
+  "model_execution_authorized": false,
+  "physical_delete_authorized": false,
+  "integration_parent_sha": "532fb63921b076933f655ce8f273e7651ff65da9",
+  "original_prior_paths": {
+    "catalog": "catalog/effective-portfolio-2026-12-06-v110.json",
+    "readiness": "catalog/readiness/v110-2026-12-06-r217-cosmos-all243-gates.json",
+    "preparation": "catalog/preparation/2026-12-06-insurance-bundles-v110-r217-cosmos.json",
+    "queue": "queues/proposed-v110-2026-12-06-r217-cosmos.json",
+    "access": "catalog/access/2026-12-06-v110-conditional-hub-gates.json"
+  },
+  "parallel_preservation": {
+    "manifest": "manifests/drafts/r218-2026-12-07-specialist-shared-runtime.candidate.json",
+    "ids": [
+      "MBZUAI/TerraFM",
+      "nvidia/Nemotron-3-Diarization",
+      "ai-sage/GigaEdge-Enhance"
+    ],
+    "selection_changed": false,
+    "previous_owner_exclusions": [
+      "Phips/PULSE",
+      "NeuML/colbert-atto-90k-32d",
+      "NeuML/colbert-atto-840-8d",
+      "NeuML/colbert-atto-950k-128d"
+    ],
+    "pulse_manifest": "manifests/drafts/r218-2026-12-07-pulse-codec-runtime-reference.candidate.json",
+    "prior_v111_overlay": "catalog/revisions/v111-2026-12-07.json"
+  },
+  "revision": "v112-20261207",
+  "source_evidence_round": "R218"
+}

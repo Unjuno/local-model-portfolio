@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "revision_id": "v112-20261207",
+  "previous_revision_id": "v111-20261207",
+  "decision_date_jst": "2026-12-07",
+  "target_branch": "main",
+  "kind": "OWNER_DECISION_RECONCILIATION_AND_RUNTIME_PREPARATION",
+  "previous_asset_count": 303,
+  "previous_active_count": 239,
+  "replacement_operations": [
+    {
+      "asset_kind": "model",
+      "repo_id": "tencent/WePocketModel1.0-4B",
+      "from_decision": "conditional",
+      "from_tier": "R2",
+      "to_decision": "excluded",
+      "to_tier": "EXCLUDED",
+      "reason": "Owner explicitly prefers 2B in this family; retain shared 3-capability architecture with distinct 2B weights. Lose 4B checkpoint and reported higher generation/embedding/decision scores (62.41/72.86/61.11 vs 55.69/70.73/55.81).",
+      "owner_decision_path": "catalog/decisions/2026-11-29-owner-voice-followup-selection.json",
+      "download_approved": false,
+      "physical_file_deletion": false,
+      "set_fields": {
+        "portfolio_decision": "excluded",
+        "risk_tier": "EXCLUDED",
+        "previous_decision": "conditional",
+        "previous_tier": "R2",
+        "selection_specific_rationale": "Owner explicitly prefers 2B in this family; retain shared 3-capability architecture with distinct 2B weights. Lose 4B checkpoint and reported higher generation/embedding/decision scores (62.41/72.86/61.11 vs 55.69/70.73/55.81).",
+        "user_removed_on": "2026-11-29",
+        "download_approved": false,
+        "can_enter_approved_queue": false,
+        "download_ready": false,
+        "owner_excluded": true,
+        "owner_exclusion_source": "catalog/decisions/2026-11-29-owner-voice-followup-selection.json",
+        "owner_reacquisition_blocked": true,
+        "owner_physical_status_not_verified": true,
+        "forecast_priority": {
+          "rank": 268,
+          "wave": "S3",
+          "category": "UNIFIED_MULTITASK_MULTIMODAL",
+          "scenario_status": "LEGACY_CLASSIFICATION_ONLY_NOT_ACQUISITION_ORDER",
+          "selection_eligibility": "USER_REMOVED_NO_DOWNLOAD"
+        }
+      }
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "tencent/Hy-Memory-30B-A3B",
+      "from_decision": "select",
+      "from_tier": "R1",
+      "to_decision": "excluded",
+      "to_tier": "EXCLUDED",
+      "reason": "Explicit exact repo exclusion; lose independent long-term memory-specialized trained outcome; no claim other memory models exactly reproduce it.",
+      "owner_decision_path": "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json",
+      "download_approved": false,
+      "physical_file_deletion": false,
+      "set_fields": {
+        "portfolio_decision": "excluded",
+        "risk_tier": "EXCLUDED",
+        "previous_decision": "select",
+        "previous_tier": "R1",
+        "selection_specific_rationale": "Explicit exact repo exclusion; lose independent long-term memory-specialized trained outcome; no claim other memory models exactly reproduce it.",
+        "user_removed_on": "2026-11-29",
+        "download_approved": false,
+        "can_enter_approved_queue": false,
+        "download_ready": false,
+        "owner_excluded": true,
+        "owner_exclusion_source": "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json",
+        "owner_reacquisition_blocked": true,
+        "owner_physical_status_not_verified": true,
+        "forecast_priority": {
+          "rank": 8,
+          "wave": "S1",
+          "category": "agent_high_leverage",
+          "rationale": "低人的介入で広範なタスクを遂行する重みがリスク審査対象として先行するという仮説。サイバー攻撃能力を断定しない。",
+          "scenario_status": "user_specified_stress_test_not_model_specific_prediction",
+          "current_observed_access": "public",
+          "current_access_evidence_date": "2026-10-30",
+          "rights_gate": "license_text_unverified",
+          "selection_eligibility": "USER_REMOVED_NO_DOWNLOAD"
+        }
+      }
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "Qwen/Qwen3-VL-2B-Instruct",
+      "from_decision": "select",
+      "from_tier": "R2",
+      "to_decision": "excluded",
+      "to_tier": "EXCLUDED",
+      "reason": "Explicit exact repo exclusion; lose small independent multimodal instruct checkpoint; distinct image/document specialists and other VLMs retained; no exact substitute proven.",
+      "owner_decision_path": "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json",
+      "download_approved": false,
+      "physical_file_deletion": false,
+      "set_fields": {
+        "portfolio_decision": "excluded",
+        "risk_tier": "EXCLUDED",
+        "previous_decision": "select",
+        "previous_tier": "R2",
+        "selection_specific_rationale": "Explicit exact repo exclusion; lose small independent multimodal instruct checkpoint; distinct image/document specialists and other VLMs retained; no exact substitute proven.",
+        "user_removed_on": "2026-11-29",
+        "download_approved": false,
+        "can_enter_approved_queue": false,
+        "download_ready": false,
+        "owner_excluded": true,
+        "owner_exclusion_source": "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json",
+        "owner_reacquisition_blocked": true,
+        "owner_physical_status_not_verified": true,
+        "forecast_priority": {
+          "rank": 122,
+          "wave": "S3",
+          "category": "broad_open_weights",
+          "rationale": "モデル配布全般が収縮する最終シナリオ。特定モデルの危険性・規制予告を意味しない。",
+          "scenario_status": "user_specified_stress_test_not_model_specific_prediction",
+          "current_observed_access": "public",
+          "current_access_evidence_date": "2026-10-30",
+          "rights_gate": "license_text_unverified",
+          "selection_eligibility": "USER_REMOVED_NO_DOWNLOAD"
+        }
+      }
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "OpenUncensored/Inkling-2-Mini-Uncensored-LoRA",
+      "from_decision": "conditional",
+      "from_tier": "R1",
+      "to_decision": "excluded",
+      "to_tier": "EXCLUDED",
+      "reason": "Explicit exact adapter exclusion; preserve historical provenance, not the selected adapter; lose distinct adapted learned state. No broader parent/sibling decision changed.",
+      "owner_decision_path": "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json",
+      "download_approved": false,
+      "physical_file_deletion": false,
+      "set_fields": {
+        "portfolio_decision": "excluded",
+        "risk_tier": "EXCLUDED",
+        "previous_decision": "conditional",
+        "previous_tier": "R1",
+        "selection_specific_rationale": "Explicit exact adapter exclusion; preserve historical provenance, not the selected adapter; lose distinct adapted learned state. No broader parent/sibling decision changed.",
+        "user_removed_on": "2026-11-29",
+        "download_approved": false,
+        "can_enter_approved_queue": false,
+        "download_ready": false,
+        "owner_excluded": true,
+        "owner_exclusion_source": "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json",
+        "owner_reacquisition_blocked": true,
+        "owner_physical_status_not_verified": true,
+        "forecast_priority": {
+          "wave": "S1",
+          "rank": 221,
+          "category": "INDEPENDENT_EDITED_OUTCOME_AND_NATIVE_ORIGINAL",
+          "scenario_status": "HYPOTHESIS_FUTURE_ACCESS_NOT_CERTIFIED",
+          "selection_eligibility": "USER_REMOVED_NO_DOWNLOAD"
+        }
+      }
+    }
+  ],
+  "metadata_operations": [
+    {
+      "asset_kind": "model",
+      "repo_id": "JusperLee/DBS-TIGER-DnR",
+      "expected_prior": {
+        "portfolio_decision": "conditional",
+        "upstream_revision_sha_observed": "22da7d4cd3ea63f9365181008bff1c0d2ab6fb2b",
+        "source_manifest_path": "manifests/drafts/r182-2026-11-28-dbs-audio-source-frozen.candidate.json"
+      },
+      "set_fields": {
+        "source_manifest_path": "manifests/drafts/r218-2026-12-07-dbs-tiger-runtime.candidate.json",
+        "r218_runtime_reference": "manifests/drafts/r218-2026-12-07-dbs-tiger-runtime.candidate.json",
+        "r218_preservation_completion": "L2 source + partial L3 wheel reference",
+        "historical_acquisition_reported_verified": true,
+        "historical_acquisition_ledger_revision": "22da7d4cd3ea63f9365181008bff1c0d2ab6fb2b",
+        "historical_reported_model_source_bytes": 4116715,
+        "historical_receipt_ledger_path": "catalog/execution/2026-11-19-acquisition-ledger.json",
+        "owner_live_hash_reverified": false,
+        "no_retransfer_until_owner_hash_check": true
+      }
+    }
+  ],
+  "additions": [
+    {
+      "position": 304,
+      "asset_kind": "model",
+      "repo_id": "tencent/WePocketModel1.0-2B",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-2B",
+      "group": "統合マルチモーダル生成・検索・構造化判断（2B）",
+      "risk_tier": "R2",
+      "portfolio_decision": "conditional",
+      "reason_selected": "Owner-specified compact representative replaces 4B. Independently trained shared vision-language backbone with generation, MRL embedding and typed decision heads; mandatory unimodel_aux preserved, not a quantization or copy of 4B. Human review of structured outputs required.",
+      "quality_positive": "Paper v2: 30 embedding benchmarks 70.73 (4B 72.86; Qwen3-VL Embedding 2B 70.73); 39 generation benchmarks 55.69; 7 typed decision benchmarks 55.81; three capability families in one checkpoint.",
+      "quality_negative": "4B generation 62.41, decision 61.11, embedding 72.86; 2B loses quality and unique 4B learned weights. No independent matched owner HW/clock/batch/peak RAM/latency validation; no autonomous action authorized.",
+      "risk_and_alternative_assessment": "Owner specifically prefers smaller family representative; legal benign local research only. Preserve other specialists, no claim complete substitutability. No observed model-specific imminent removal.",
+      "evidence_date": "2026-12-07",
+      "evidence_kind": "R218_RECHECKED_IMMUTABLE_PUBLISHER_TREE_EXPORT_SHA_CODE_TREE_OWNER_DECISION",
+      "evidence_urls": [
+        "https://huggingface.co/api/models/tencent/WePocketModel1.0-2B/revision/68d8975772f76ea053ce9f696e47b185d51936b4?blobs=true",
+        "https://huggingface.co/tencent/WePocketModel1.0-2B/raw/68d8975772f76ea053ce9f696e47b185d51936b4/export_complete.json",
+        "https://arxiv.org/abs/2611.27365v2",
+        "https://github.com/Tencent/WePocketModel/tree/8e32ded1ac20703599d57ff10a83230091a5b3bf"
+      ],
+      "observed_access": "public ungated fixed API metadata; owner rights unverified",
+      "license_metadata": "Apache-2.0 publisher weight/code terms; third-party and individual acts unverified",
+      "license_text_reviewed": false,
+      "dependencies_reviewed": false,
+      "download_approved": false,
+      "selected_file_bytes": null,
+      "fully_pinned_revision_sha": null,
+      "upstream_revision_sha_observed": "68d8975772f76ea053ce9f696e47b185d51936b4",
+      "upstream_all_files_bytes_observed": 4492710970,
+      "upstream_file_count_observed": 22,
+      "upstream_lfs_sha256_count": 6,
+      "upstream_all_files_are_selected": true,
+      "candidate_selected_source_file_count": 22,
+      "candidate_selected_source_file_bytes": 4492710970,
+      "source_manifest_path": "manifests/drafts/r218-2026-12-07-wepm2b-source-runtime.candidate.json",
+      "parameter_gate": {
+        "status": "UNVERIFIED_BLOCK_FINAL_LOCK",
+        "total_parameters": null,
+        "publisher_stored_backbone_elements": 2213241664,
+        "publisher_claim_parameters": 2230000000,
+        "evidence_kind": "Published stored count and mandatory auxiliary separately pinned; exact trained tensor census/complete total unverified",
+        "review_date": "2026-12-07"
+      },
+      "forecast_priority": {
+        "rank": 304,
+        "wave": "S3",
+        "category": "UNIFIED_MULTITASK_MULTIMODAL",
+        "scenario_status": "LEGACY_CLASSIFICATION_ONLY_NOT_ACQUISITION_ORDER"
+      },
+      "resource_screen": {
+        "source_all_repo_bytes": 4492710970,
+        "publisher_selected_source_bytes": 4492710970,
+        "source_bytes_are_not_selected_bytes": true,
+        "owner_hdd_verified": false,
+        "full_runtime_memory_peak_verified": false,
+        "actual_archive_incremental_bytes": null
+      },
+      "research_only_nonexecutable": true,
+      "can_enter_approved_queue": false,
+      "download_ready": false,
+      "model_payload_fetched": false,
+      "personal_access_verified": false,
+      "historical_acquisition_reported_verified": false,
+      "final_blocker": "COMPLETE_TRAINED_TOTAL_PARAMETERS",
+      "r218_preservation_completion": "L2 source + code references; L3 partial",
+      "owner_selection_source": "catalog/decisions/2026-11-29-owner-voice-followup-selection.json"
+    }
+  ],
+  "removed_assets": [],
+  "changed_prior_decisions": [
+    "tencent/WePocketModel1.0-4B",
+    "tencent/Hy-Memory-30B-A3B",
+    "Qwen/Qwen3-VL-2B-Instruct",
+    "OpenUncensored/Inkling-2-Mini-Uncensored-LoRA"
+  ],
+  "expected_asset_count": 304,
+  "expected_active_count": 236,
+  "new_approved_downloads": 0,
+  "model_payload_downloaded": false,
+  "physical_files_deleted": 0,
+  "reference_manifests": [
+    "manifests/drafts/r218-2026-12-07-wepm2b-source-runtime.candidate.json",
+    "manifests/drafts/r218-2026-12-07-dbs-tiger-runtime.candidate.json"
+  ],
+  "integration_parent_sha": "532fb63921b076933f655ce8f273e7651ff65da9",
+  "parallel_exclusions_already_materialized": [
+    "Phips/PULSE",
+    "NeuML/colbert-atto-90k-32d",
+    "NeuML/colbert-atto-840-8d",
+    "NeuML/colbert-atto-950k-128d"
+  ]
+}
