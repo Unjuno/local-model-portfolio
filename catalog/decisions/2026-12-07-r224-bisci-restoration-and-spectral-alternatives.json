@@ -1,0 +1,57 @@
+{
+  "round": "R224-bisci",
+  "date_jst": "2026-12-07",
+  "base_main_sha": "9cddc44f7a80b9240b4f0ac3a0b946de1622732c",
+  "existing": {
+    "repo_id": "CaiYuanhao/BiSCI",
+    "decision": "KEEP_CONDITIONAL",
+    "reason": "Unique binary-aware 28-band CASSI reconstruction; prior selected simulation weight unchanged; reported 15 files not independently reverified. Exact source scalar count narrows unknown but not checkpoint parity. Preserve historical unselected states; no automatic reacquisition or deletion.",
+    "source_architecture_parameters": 659319,
+    "parameter_gate_unchanged": true,
+    "manifest": "manifests/drafts/r224-2026-12-07-bisci-restoration-scope.candidate.json"
+  },
+  "alternatives": [
+    {
+      "repo_id": "M1zuk1/SCI-SSM",
+      "revision": "860371d70bc85e0f39753404e40c6862e0e32e68",
+      "decision": "RESEARCH_HOLD_NOT_ADDED",
+      "evidence": [
+        "https://doi.org/10.1016/j.patcog.2026.114455",
+        "https://github.com/M1zuk1/SCI-SSM/tree/860371d70bc85e0f39753404e40c6862e0e32e68"
+      ],
+      "value": "Mamba spatial-spectral high compression including 83 bands; author repository includes training code but no identified checkpoint in recursive tree or GitHub release assets. Rights, trained weights and matched benchmark unresolved."
+    },
+    {
+      "repo_id": "PaiDii/Phy-CoSF",
+      "revision": "71a5c9be36ee812ca7d74a2c40590547d37b6d3f",
+      "decision": "RESEARCH_HOLD_NOT_ADDED",
+      "evidence": [
+        "https://proceedings.mlr.press/v306/chen26ga.html",
+        "https://github.com/PaiDii/Phy-CoSF/tree/71a5c9be36ee812ca7d74a2c40590547d37b6d3f"
+      ],
+      "value": "Continuous wavelength reconstruction rather than fixed bands; README code forthcoming and no release/checkpoint located; no replacement evidence."
+    },
+    {
+      "repo_id": "CASSI-GS (paper)",
+      "decision": "METHOD_REFERENCE_NOT_MODEL_ADDITION",
+      "evidence": [
+        "https://arxiv.org/abs/2611.40615"
+      ],
+      "value": "Nov 30 preprint describes unsupervised explicit Gaussian representation; no evidence of downloadable pretrained model or matched dominance over BiSCI."
+    }
+  ],
+  "regulatory": {
+    "date_checked": "2026-12-07",
+    "official_sources": [
+      "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act",
+      "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations",
+      "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    ],
+    "finding": "Commission enforcement page reports new specific prohibited abusive content-generating practices applicable 2 Dec 2026; Article 50 transparency also applies with limited marking/detection transition ending 2 Dec. Not a general possession ban. No model-specific withdrawal established."
+  },
+  "selection_changes": [],
+  "new_approved": 0,
+  "new_payload_bytes": 0,
+  "physical_deleted_bytes": 0,
+  "complete_L4_manifests": 0
+}
