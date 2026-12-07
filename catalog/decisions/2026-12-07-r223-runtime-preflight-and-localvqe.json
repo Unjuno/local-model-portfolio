@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "round": "R223",
+  "date_jst": "2026-12-07",
+  "base_main_sha": "55dfd7d51a33a8535cb9df610a727beefa7a8bfb",
+  "selection_changes": [],
+  "runtime_decision": "Retain concurrent R222 15-profile union (14 wheel plus GigaEdge SDK), replace Node-dependent verifier with independently reconstructed Python-only verifier, current selection/approval guards and multiple explicit roots. No native reassignment; PULSE Linux not given Windows installer. Prior manifest and sidecars immutable.",
+  "manifest": "manifests/drafts/r222-2026-12-07-shared-runtime-union.candidate.json",
+  "summary": {
+    "profile_count": 15,
+    "wheel_profile_count": 14,
+    "native_only_profile_count": 1,
+    "logical_wheel_references": 511,
+    "unique_wheel_files": 169,
+    "logical_wheel_bytes": 2511280979,
+    "unique_wheel_bytes": 945410143,
+    "repeated_wheel_reference_bytes": 1565870836,
+    "logical_native_reference_bytes": 170179224,
+    "unique_native_reference_bytes": 65288252,
+    "unique_native_reference_files": 6,
+    "logical_total_reference_bytes": 2681460203,
+    "total_unique_reference_bytes": 1010698395,
+    "repeated_total_reference_bytes": 1670761808,
+    "new_unique_objects_vs_r214": 70,
+    "new_unique_reference_bytes_vs_r214": 465211084,
+    "additional_repeated_wheel_reference_bytes_vs_r214": 1061315383
+  },
+  "external_comparison": {
+    "repo_id": "LocalAI-io/LocalVQE",
+    "decision": "RESEARCH_HOLD_OUTSIDE_CATALOG",
+    "model_revision": "29ca38495cba9d6393a92a4dd890f28dd81f758d",
+    "gated_observed": false,
+    "private_observed": false,
+    "publisher_license_tag": "apache-2.0",
+    "publisher_rounded_parameters_per_compact_network": 49000,
+    "source_files": [
+      {
+        "path": "localvqe-pi-aec-v1-49k-f32.gguf",
+        "bytes": 2325312,
+        "sha256": "b80b75b9038d0d28079a84afe7d4f0b8f6404f723af4633c05ed4f96fb30b7b8"
+      },
+      {
+        "path": "localvqe-pi-v1-49k-f32.gguf",
+        "bytes": 2325312,
+        "sha256": "0e0c82a8e9703e818b64dedd0fc306394cf5bbb59fcec1ccca82099d352d0c26"
+      }
+    ],
+    "code_revision": "7f61cd05095d42e56a135b303f5bb4d761da22b9",
+    "ggml_submodule_gitlink": "c044a8eeae2591faa0950c8b5e514cbc4bbfc4ca",
+    "capability": "16 kHz causal mic+far-end reference speech enhancement; compact GTCRN-AEC separate architecture, joint and echo-only profiles. Candidate distinct from mono cinematic separation and generic denoising. GigaEdge SDK also has AEC where supported; do not infer absence of incumbent AEC.",
+    "quality_evidence": "Publisher compact-line Raspberry Pi 5 Cortex-A76 Ubuntu 24.04, 8 s clip, one CPU thread 388 ms (RTF 0.048), two 219 ms, four 163 ms. Publisher inference parity ~1e-6 vs its reference; not independent quality/latency on owner hardware. Not a matched comparison against GigaEdge or Inworld. No claim that full and echo-only are independently trained until provenance checked.",
+    "negative_evidence": "Requires synchronized far-end signal; 16 kHz not substitute for 48 kHz denoising or 44.1 kHz source separation. Publisher warns distressed speech can be attenuated; unsuitable for safety-critical use. Windows unverified; full file, build toolchain, libsndfile, per-act/parent-data rights and exact tensor count not closed.",
+    "incumbent_decision": "KEEP ai-sage/GigaEdge-Enhance, inworld/voice-isolator, JusperLee/DBS-TIGER-DnR. Do not replace or add before matched comparison and dependency closure. No regulatory urgency asserted.",
+    "sources": [
+      "https://huggingface.co/api/models/LocalAI-io/LocalVQE?blobs=true",
+      "https://huggingface.co/LocalAI-io/LocalVQE/tree/29ca38495cba9d6393a92a4dd890f28dd81f758d",
+      "https://github.com/localai-org/LocalVQE/tree/7f61cd05095d42e56a135b303f5bb4d761da22b9",
+      "https://arxiv.org/abs/2306.03177",
+      "https://arxiv.org/abs/2611.13243"
+    ],
+    "complete_dependency_inclusive_bytes": null,
+    "actual_owner_incremental_bytes": null,
+    "download_approved": false
+  },
+  "regulatory_evidence": {
+    "observed_date": "2026-12-07",
+    "facts": "Commission FAQ confirms Article 50 applies from 2 August 2026 and limited marking/detection transition for eligible systems already placed on the market before that date ended 2 December 2026. Scope is specified systems/providers/deployers, not blanket local model-weight possession. Commission guidelines public; no model-specific withdrawal found for LocalVQE in observed public metadata.",
+    "sources": [
+      "https://ai-act-service-desk.ec.europa.eu/en/faq",
+      "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+      "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations"
+    ],
+    "future_restriction": "uncertain; not an adoption criterion by itself"
+  },
+  "complete_L4_manifests": 0,
+  "new_L5_or_L6_assets": 0,
+  "physical_actions": 0,
+  "approvals_added": 0,
+  "physical_savings_bytes": null,
+  "actual_owner_incremental_bytes": null,
+  "additional_cross_profile_reference_reuse_bytes": 12608406
+}
