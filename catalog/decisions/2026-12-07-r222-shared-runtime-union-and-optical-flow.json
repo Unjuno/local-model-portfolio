@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "round": "R222",
+  "date_jst": "2026-12-07",
+  "base_main_sha": "3b9f8dcf0e5dd24322ffc3fb17bbd9dbde863449",
+  "catalog_revision": "v112-20261207",
+  "selection_changed": false,
+  "decisions": [
+    {
+      "scope": "15 existing active runtime profiles",
+      "decision": "CONSOLIDATE_EXACT_FILE_REFERENCES_ONLY",
+      "reason": "Same filename, SHA-256 and positive exact byte size; retain separate platform/ABI/package version and original learned weights. No model removal, no physical movement or acquisition."
+    },
+    {
+      "repo_id": "FrontiersMind/NandiBERT-150M",
+      "decision": "PRESERVE_OWNER_EXCLUSION",
+      "reason": "Historical shared runtime manifest also describes 450M; link only active 450M, do not reintroduce 150M."
+    },
+    {
+      "candidate": "princeton-vl/WAFT",
+      "decision": "RESEARCH_HOLD_NOT_REGISTERED",
+      "reason": "Dense frame-to-frame optical flow is distinct from long-horizon sparse point tracking and simultaneous stereo disparity. Authors report high benchmark accuracy and up to 4.1x speed vs similarly accurate methods, not matched to owner or SEA-RAFT. Original checkpoint distributed via publisher-linked Google Drive; fixed file SHA, complete trained total, backbone/weights rights, xformers/native ABI and source bytes remain unknown. Do not add on claimed speed or future restriction alone.",
+      "sources": [
+        "https://arxiv.org/abs/2506.21526",
+        "https://github.com/princeton-vl/WAFT"
+      ]
+    },
+    {
+      "candidate": "princeton-vl/SEA-RAFT",
+      "decision": "RESEARCH_HOLD_NOT_REGISTERED",
+      "reason": "Alternative dense optical flow with mixture-of-Laplace loss and initial flow prediction. Authors report Spring EPE 3.69; BSD-3-Clause code, weights via publisher model zoo. No matched comparison or final selected source/hash/dependency/rights scope. Do not acquire duplicate alternatives.",
+      "sources": [
+        "https://arxiv.org/abs/2405.14793",
+        "https://github.com/princeton-vl/SEA-RAFT"
+      ]
+    },
+    {
+      "repo_id": "allenai/RoboTracker",
+      "decision": "KEEP_CONDITIONAL",
+      "reason": "Long-term point tracking is not dense adjacent-frame flow; no evidence for replacement."
+    },
+    {
+      "repo_id": "nvidia/c-fast-foundationstereo",
+      "decision": "KEEP_CONDITIONAL",
+      "reason": "Stereo disparity is distinct from temporal flow; no evidence for replacement."
+    }
+  ],
+  "regulatory_context": {
+    "observed_date_jst": "2026-12-07",
+    "kind": "CURRENT_LAW_AND_NONBINDING_COMMISSION_GUIDANCE_RECHECK_NOT_NEW_PROHIBITION",
+    "fact": "EU GPAI obligations apply since 2 August 2025; qualifying free/open-source non-systemic models have partial documentation exemption, copyright/training summary obligations remain, systemic-risk models have additional duties. Commission guidelines are not legally binding. No model-specific removal, acquisition prohibition, or newly enacted restriction found for the screened optical-flow models.",
+    "sources": [
+      "https://digital-strategy.ec.europa.eu/en/faqs/guidelines-obligations-general-purpose-ai-providers",
+      "https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers"
+    ]
+  },
+  "manifest": "manifests/drafts/r222-2026-12-07-shared-runtime-union.candidate.json",
+  "summary": {
+    "profile_count": 15,
+    "wheel_profile_count": 14,
+    "native_only_profile_count": 1,
+    "logical_wheel_references": 511,
+    "unique_wheel_files": 169,
+    "logical_wheel_bytes": 2511280979,
+    "unique_wheel_bytes": 945410143,
+    "repeated_wheel_reference_bytes": 1565870836,
+    "logical_native_reference_bytes": 170179224,
+    "unique_native_reference_bytes": 65288252,
+    "unique_native_reference_files": 6,
+    "logical_total_reference_bytes": 2681460203,
+    "total_unique_reference_bytes": 1010698395,
+    "repeated_total_reference_bytes": 1670761808,
+    "new_unique_objects_vs_r214": 70,
+    "new_unique_reference_bytes_vs_r214": 465211084,
+    "additional_repeated_wheel_reference_bytes_vs_r214": 1061315383
+  },
+  "complete_manifest": false,
+  "download_approved": false,
+  "actual_owner_incremental_bytes": null,
+  "physical_savings_bytes": null
+}
