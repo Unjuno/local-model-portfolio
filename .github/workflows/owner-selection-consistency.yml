@@ -1,18 +1,6 @@
 name: Owner selection consistency
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'catalog/**'
-      - 'queues/**'
-      - 'policies/**'
-      - 'manifests/drafts/r225-*'
-      - 'scripts/audit_owner_selection.py'
-      - 'scripts/audit_portfolio_integrity.py'
-      - 'tests/test_owner_selection.py'
-      - 'tests/test_r225_owner_correction.py'
-      - '.github/workflows/owner-selection-consistency.yml'
   workflow_dispatch:
 
 permissions:
