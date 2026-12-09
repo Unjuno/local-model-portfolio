@@ -2,7 +2,7 @@
   "date_jst": "2026-12-01",
   "base_revision": "v102-20261128",
   "prior_owner_decisions": "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json",
-  "status": "owner_selection_record_pending_canonical_integration",
+  "status": "OWNER_SELECTION_RECONCILED_IN_CURRENT_V113_WITH_EXPLICIT_LATER_OVERRIDES_AND_DEPENDENCY_EXCEPTION",
   "owner_instruction": "重複するNandiBERTとDINOv3の各系列では軽量性より性能を優先し、性能の良い方だけ残す。",
   "scope": "Only these two overlapping series; no change to prior decisions for other models or general specialist selection policy.",
   "decisions": [
@@ -42,8 +42,16 @@
       "note": "DINOv3 paper Figure 16b reports ObjectNet 78.6 vs 78.9, whereas model card lists 78.6 vs 91.1; do not rely on magnitude of inconsistent ObjectNet gap."
     }
   ],
-  "canonical_integration": "pending; v102 effective catalog response empty, but v102 proposal queue independently confirms all four conditional records. Reconcile latest catalog, overlays, counts, acquisition and readiness before declaring formal exclusion applied. Preserve historical decisions and existing receipts; dependency requirements not waived.",
+  "canonical_integration": true,
   "acquisition_approved": false,
   "physical_deletion_approved": false,
-  "weights_downloaded": 0
+  "weights_downloaded": 0,
+  "historical_integration_state": {
+    "status": "owner_selection_record_pending_canonical_integration",
+    "canonical_integration": "pending; v102 effective catalog response empty, but v102 proposal queue independently confirms all four conditional records. Reconcile latest catalog, overlays, counts, acquisition and readiness before declaring formal exclusion applied. Preserve historical decisions and existing receipts; dependency requirements not waived."
+  },
+  "canonical_integration_revision": "v113-20261209",
+  "canonical_integration_path": "catalog/decisions/2026-12-09-r225-owner-selection-correction.json",
+  "current_owner_contract_path": "catalog/decisions/2026-12-09-owner-selection-contract.json",
+  "integration_interpretation": "Historical decisions remain evidence. Current effective decisions, later overrides, absence of unselected variants and mandatory-dependency exceptions are represented by the current contract; this is not download or deletion approval."
 }

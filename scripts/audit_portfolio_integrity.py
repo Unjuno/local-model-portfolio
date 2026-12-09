@@ -4,6 +4,11 @@ import collections
 import json
 from pathlib import Path
 
+if __package__:
+    from .audit_owner_selection import audit as audit_owner_selection
+else:
+    from audit_owner_selection import audit as audit_owner_selection
+
 ROOT = Path(__file__).resolve().parents[1]
 AUTH_GATES = {
     "EXPLICIT_ACQUISITION_AUTHORIZATION",
@@ -32,6 +37,7 @@ def audit(root=ROOT):
     a = read(c["latest_conditional_access_audit"]["path"])
     ready = index(r["records"])
     errors = []
+    errors.extend(audit_owner_selection(root, current=c, catalog=p))
     def check(condition, label):
         if not condition:
             errors.append(label)

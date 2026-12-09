@@ -2,8 +2,8 @@
   "schema_version": 1,
   "policy_id": "ARCHIVAL_INSURANCE_V1",
   "effective_on": "2026-11-06",
-  "goal": "Preserve valuable distinct learned outcomes and reproducibility components for lawful independent research and offline use in case public distribution channels disappear; do not reproduce a general-model popularity leaderboard.",
-  "scenario": "Hypothetical broad disappearance of public distribution, not a claim that every external copy has vanished or a ban is imminent.",
+  "goal": "Preserve important AI technologies while lawful acquisition is possible, against future legal or export restrictions, voluntary provider restrictions, withdrawal, license changes and API-only access. Maximize the learned outcomes, data and reproducibility components that can be preserved, restored and run within limited capacity, supporting technical independence and continuity of research. Research, catalog entries and commits alone are not completed preservation.",
+  "scenario": "Potential loss of access, including the user-specified S1/S2/S3 restriction cascade, is a preservation planning scenario. Record assumptions and evidence separately from observed distribution changes; do not claim that a ban or a model-specific withdrawal is certain.",
   "selection_basis": [
     "distinct learned outcome",
     "reconstruction difficulty",
@@ -13,10 +13,11 @@
     "lawful reproducibility and dependency coverage"
   ],
   "ordering_basis": [
-    "research focus: controlled comparison of over-refusal and ordinary-task quality against matched base/instruct models; independent posttraining and weight-modification research; compact high-performance and specialist models",
-    "research focus: distinct architectures, modalities and underrepresented legitimate task capabilities",
-    "general models as baselines, dependencies or demonstrated capability complements",
-    "preservation decisions use independent technical value, documented actual distribution changes, reproducibility and cost; never rank by harmful capability or safety-control evasion"
+    "technical capability lost if access disappears, non-substitutability and reconstruction difficulty",
+    "documented current withdrawal, gating, license or distribution-policy changes, with primary source and observation date",
+    "explicitly evidenced future restriction scenarios, including S1/S2/S3, as uncertain preservation-priority inputs rather than established restrictions or automatic acquisition permission",
+    "incremental capability coverage, dependency-complete preservation cost, and restoration or offline execution feasibility",
+    "task quality and negative evidence appropriate to each capability; ordinary-task comparison or defensive use does not define the entire portfolio purpose, and harmful success or safety-control evasion alone is not a preservation rationale"
   ],
   "imminent_ban_evidence_required_for_selection": false,
   "probability_of_regulation_must_not_be_invented": true,
@@ -30,6 +31,34 @@
   "original_preferred_when_budget_permits": true,
   "quantization_loss_must_be_explicit": true,
   "one_artifact_per_learned_outcome_unless_independent_reason": true,
+  "preservation_profiles_policy": {
+    "field": "preservation_profiles",
+    "same_state_quantized_or_compressed_representation": "Register as a named profile of the existing parent when it has documented preservation, restoration or execution value; do not count it as a new independently trained model.",
+    "record": [
+      "source identity and parent revision mapping",
+      "format, decoder and runtime requirements",
+      "selected file scope, hashes and byte evidence",
+      "quality loss, reversibility evidence and unresolved conditions"
+    ],
+    "shared_file_identity_is_not_lossless_reconstruction": true,
+    "lossless_requires_verified_exact_reconstruction": true,
+    "registration_authorizes_parent_deletion_download_or_execution": false
+  },
+  "owner_decision_integration": {
+    "apply_to": [
+      "canonical catalog and overlay",
+      "CURRENT pointers",
+      "candidate queue",
+      "dependency preparation",
+      "access and readiness ledgers"
+    ],
+    "same_revision_atomic_change_required": true,
+    "validate_scope_specific_ids_and_decisions_before_reporting_complete": true,
+    "assistant_recommendation_cannot_reverse_owner_decision": true,
+    "unresolved_identity_or_dependency_blocks_only_affected_item": true,
+    "required_dependency_must_be_explicit_when_standalone_selection_is_excluded": true,
+    "selection_change_does_not_rewrite_acquisition_history_or_delete_files": true
+  },
   "bundle_requirements": [
     "learned weights or datasets",
     "configuration/tokenizer/processor as applicable",
@@ -46,5 +75,6 @@
   "model_execution_authorized": false,
   "paid_cloud_authorized": false,
   "stage_boundaries_do_not_prevent_cheap_unique_supporting_artifacts": true,
-  "next_action": "Run bounded research and close existing selected bundles; avoid broad discovery of redundant general models. Separate comparison-research priority from acquisition eligibility, and record the portfolio contribution."
+  "next_action": "Apply outstanding owner selection decisions and valuable omitted preservation profiles to the canonical catalog and linked ledgers in one verified revision, while completing selected restoration bundles. Use targeted discovery to close material capability gaps; report actual preservation progress separately from research and retain all acquisition and execution gates.",
+  "purpose_corrected_on": "2026-12-09"
 }

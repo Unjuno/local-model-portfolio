@@ -25,5 +25,7 @@ jobs:
         run: python3 scripts/check_parameter_cutoff.py
       - name: Audit v17 research rights/decision protocol and source evidence
         run: python3 scripts/audit_selection_decisions.py
+      - name: Audit current owner selections and all active sidecars
+        run: python3 scripts/audit_portfolio_integrity.py
       - name: Run deterministic standard-library unit tests
         run: python3 -m unittest discover -s tests -p 'test_*.py' -v

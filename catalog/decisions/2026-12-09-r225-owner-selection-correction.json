@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "date_jst": "2026-12-09",
+  "revision_id": "v113-20261209",
+  "integration_parent_sha": "e0dc1241fe057b3493d669535239471dd01d56f1",
+  "user_instruction": "Correct required omissions and unwanted reflected items in the existing portfolio.",
+  "root_causes": [
+    "Owner selections were recorded as pending but never materialized into CURRENT-linked active data.",
+    "Subsequent assistant research repeated keep/hold recommendations inconsistent with earlier owner selections.",
+    "Independent model identity was conflated with compression/preservation representations, omitting Majorana.",
+    "Project preservation objective was narrowed by assistant wording instead of implementing the owner objective."
+  ],
+  "source_owner_decisions": [
+    "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json",
+    "catalog/decisions/2026-11-29-owner-voice-followup-selection.json",
+    "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json",
+    "catalog/decisions/2026-12-01-owner-voice-nandibert-dinov3-performance-selection.json",
+    "catalog/decisions/2026-12-01-owner-voice-kitten-tts-lightweight-selection.json"
+  ],
+  "added_repo_ids": [
+    "Qwen/Qwen4-35B-A3B",
+    "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "google/timesfm-3.0-pytorch",
+    "Qwen/Qwen3-Reranker-4B",
+    "datalab-to/indra-ocr",
+    "Ceva-IP/DPDFNet",
+    "apple/DepthPro2-S",
+    "apple/DepthPro2-focal"
+  ],
+  "excluded_repo_ids": [
+    "autogluon/chronos-2",
+    "abel-lab/Simons-297M",
+    "mistralai/Timestral-28M",
+    "mistralai/Timestral-5M",
+    "Datadog/Toto-2.0-4m",
+    "raws-labs/tinycast"
+  ],
+  "restored_conditional_repo_ids": [
+    "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224"
+  ],
+  "profile_added": {
+    "parent_repo_id": "thinkingmachines/Inkling-2-Mini",
+    "repo_id": "SyzygyResearch/Majorana-1",
+    "source_manifest": "manifests/drafts/r225-2026-12-09-majorana-inkling-profile.candidate.json"
+  },
+  "dependency_only": [
+    {
+      "asset_kind": "model",
+      "repo_id": "facebook/dinov3-vith16plus-pretrain-lvd1689m",
+      "required_by": [
+        "speridlabs/idol"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "apple/DepthPro2-focal",
+      "required_by": [
+        "apple/DepthPro2-S"
+      ]
+    }
+  ],
+  "dependency_review": {
+    "scope": "Every active v112 catalog, current candidate queue and preparation row; metadata references reviewed.",
+    "forecast_required_dependents_found": [],
+    "non_dependency_references": [
+      "IBM TTM incumbent comparison references Chronos",
+      "Excluded Simons existing comparator references Chronos"
+    ],
+    "unknown_external_dependencies_ruled_out": false,
+    "dino_hplus": "IDOL explicitly requires this encoder; remove standalone selection while preserving dependency."
+  },
+  "superseded_assistant_selection_recommendations": [
+    "catalog/decisions/2026-12-07-r221-ctsm15-timesfm3.json",
+    "docs/strategy/221-v112-ctsm15-runtime-and-timesfm3.md"
+  ],
+  "facts": {
+    "counts": {
+      "tracked": 312,
+      "active": 239,
+      "by_tier": {
+        "R0": 18,
+        "R1": 144,
+        "HOLD": 36,
+        "EXCLUDED": 24,
+        "BACKLOG": 13,
+        "R2": 77
+      },
+      "by_decision": {
+        "conditional": 188,
+        "hold": 36,
+        "select": 51,
+        "excluded": 24,
+        "deferred": 13
+      },
+      "by_forecast_wave": {
+        "S1": {
+          "active": 75,
+          "inactive": 36
+        },
+        "S2": {
+          "active": 89,
+          "inactive": 12
+        },
+        "S3": {
+          "active": 75,
+          "inactive": 25
+        }
+      },
+      "parameter_gate": {
+        "PASS_TOTAL_PARAMS_LT_150B": 223,
+        "OVER_150B_QUANT_REVIEW_REQUIRED": 7,
+        "UNVERIFIED_BLOCK_FINAL_LOCK": 56
+      },
+      "resource_screen": {
+        "tracked": 312,
+        "source_repo_bytes_unknown": 85,
+        "active_source_repo_bytes_unknown": 59,
+        "active_ge_100GB_repo_assets": 10
+      },
+      "models": 286,
+      "datasets": 26
+    },
+    "historical_verified_receipts_reconciled_without_new_transfer": [
+      "google/timesfm-3.0-pytorch",
+      "datalab-to/indra-ocr",
+      "apple/DepthPro2-S",
+      "apple/DepthPro2-focal"
+    ],
+    "model_payload_downloaded_bytes": 0,
+    "physical_files_deleted": 0,
+    "new_acquisition_approvals": 0
+  },
+  "inferences": [
+    "Distinct learned states remain separate; alternative serialization/compression of one state belongs in a named parent profile.",
+    "Explicit owner forecasting exclusions apply to these six exact active IDs after the dependency review."
+  ],
+  "uncertainties": [
+    "Owner HDD presence/hash/current free space and platform-specific runtime restoration remain unmeasured.",
+    "Atomic deletion notice does not prove all remaining GGUFs share the intended edit state.",
+    "Indra full learned pipeline tensor count is not the Latin-reader safetensors count.",
+    "DINO H+ remains only as an IDOL dependency; no claim that 7B is a compatible replacement."
+  ],
+  "contract_path": "catalog/decisions/2026-12-09-owner-selection-contract.json",
+  "canonical_paths": {
+    "catalog": "catalog/effective-portfolio-2026-12-09-v113.json",
+    "overlay": "catalog/revisions/v113-2026-12-09.json",
+    "queue": "queues/proposed-v113-2026-12-09-r225-owner-correction.json",
+    "prep": "catalog/preparation/2026-12-09-insurance-bundles-v113-r225.json",
+    "readiness": "catalog/readiness/v113-2026-12-09-r225-all239-gates.json",
+    "access": "catalog/access/2026-12-09-v113-conditional-hub-gates.json",
+    "contract": "catalog/decisions/2026-12-09-owner-selection-contract.json",
+    "decision": "catalog/decisions/2026-12-09-r225-owner-selection-correction.json",
+    "report": "docs/strategy/225-v113-owner-selection-correction.md",
+    "qwen_manifest": "manifests/drafts/r225-2026-12-09-qwen4-original-and-atomic-edit.candidate.json",
+    "majorana_manifest": "manifests/drafts/r225-2026-12-09-majorana-inkling-profile.candidate.json",
+    "specialist_manifest": "manifests/drafts/r225-2026-12-09-owner-specialist-sources.candidate.json"
+  },
+  "prior_paths": {
+    "catalog": "catalog/effective-portfolio-2026-12-07-v112.json",
+    "queue": "queues/proposed-v112-2026-12-07-r224-bisci.json",
+    "prep": "catalog/preparation/2026-12-07-insurance-bundles-v112-r224-bisci.json",
+    "readiness": "catalog/readiness/v112-2026-12-07-r224-bisci-all236-gates.json",
+    "access": "catalog/access/2026-12-07-v112-conditional-hub-gates.json"
+  },
+  "unchanged_file_sha256": {
+    "catalog/execution/2026-11-19-acquisition-ledger.json": "0b2acec0cef88560ccc17f6e26990e8998e140dd4413e52c8b17ded64b3c4160",
+    "queues/approved.json": "406e9052d7c5782d0e70febbe2a12d5a9e72046854bdac2684c4c7909900ddc3",
+    "policies/limits.json": "7ee965e87281798dcd1cf1f4c6e12cd13b1e5c7934c1eeafb010b0385ae02c11"
+  },
+  "implementation_status": "MATERIALIZED_AND_VALIDATED_CANONICAL_V113",
+  "validation": {
+    "date_jst": "2026-12-09",
+    "standard_library_tests_passed": 55,
+    "standard_library_tests_failed": 0,
+    "suites": {
+      "owner_selection": 24,
+      "r225_owner_correction": 7,
+      "decision_protocol": 6,
+      "parameter_cutoff": 11,
+      "r217_owner_exclusion_enforcement": 7
+    },
+    "current_all_sidecars_and_owner_contract_errors": [],
+    "parameter_policy_errors": [],
+    "selection_protocol_errors": [],
+    "git_diff_check": "PASS",
+    "changed_json_parse": "PASS",
+    "overlay_replay_exact": true,
+    "model_runtime_executed": false,
+    "owner_hdd_examined": false
+  },
+  "research_base_main_sha": "497309de7ce55660dc0344439af75d61cc9a0101",
+  "concurrent_main_reconciliation": {
+    "commit": "e0dc1241fe057b3493d669535239471dd01d56f1",
+    "prior_commit": "497309de7ce55660dc0344439af75d61cc9a0101",
+    "changed_path": "catalog/execution/2026-11-19-acquisition-ledger.json",
+    "changed_field": "generated_at",
+    "preserved_current_upstream_generated_at": "2026-12-09T00:18:54.457545+00:00",
+    "prior_research_snapshot_ledger_sha256": "6261d6f9b3f79577b7093de8f765fcae01a10a95fc0410a6d5a4d2f740b066df",
+    "model_receipts_counts_and_payloads_unchanged": true
+  }
+}

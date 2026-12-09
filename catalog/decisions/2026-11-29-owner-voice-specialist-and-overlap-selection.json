@@ -2,7 +2,7 @@
   "date_jst": "2026-11-29",
   "base_revision": "v102-20261128",
   "prior_owner_decisions": "catalog/decisions/2026-11-29-owner-voice-followup-selection.json",
-  "status": "owner_selection_record_pending_canonical_integration",
+  "status": "OWNER_SELECTION_RECONCILED_IN_CURRENT_V113_WITH_EXPLICIT_LATER_OVERRIDES_AND_DEPENDENCY_EXCEPTION",
   "policy_clarification": {
     "specialists": "Retain specialized models by default where they have distinct task, input/output, or demonstrated technical value; preserve existing legal, resource, runtime and acquisition gates.",
     "overlap": "Group genuinely overlapping models, compare quality, scale and architecture; ask owner before new exclusions; lightweight status alone is not sufficient.",
@@ -142,9 +142,18 @@
     "Atto entire family excluded",
     "Time-series forecasting reduced to TimesFM-3 and Cisco 1.5, subject to dependency checks"
   ],
-  "canonical_integration": false,
-  "blocker": "CURRENT v102 materialized catalog returned empty content even with line range; no safe full-catalog rewrite or dependency validation possible in this session.",
+  "canonical_integration": true,
+  "blocker": null,
   "acquisition_approved": false,
   "physical_deletion_approved": false,
-  "weights_downloaded": false
+  "weights_downloaded": false,
+  "historical_integration_state": {
+    "status": "owner_selection_record_pending_canonical_integration",
+    "canonical_integration": false,
+    "blocker": "CURRENT v102 materialized catalog returned empty content even with line range; no safe full-catalog rewrite or dependency validation possible in this session."
+  },
+  "canonical_integration_revision": "v113-20261209",
+  "canonical_integration_path": "catalog/decisions/2026-12-09-r225-owner-selection-correction.json",
+  "current_owner_contract_path": "catalog/decisions/2026-12-09-owner-selection-contract.json",
+  "integration_interpretation": "Historical decisions remain evidence. Current effective decisions, later overrides, absence of unselected variants and mandatory-dependency exceptions are represented by the current contract; this is not download or deletion approval."
 }

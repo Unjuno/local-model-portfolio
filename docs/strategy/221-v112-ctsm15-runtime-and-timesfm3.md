@@ -1,3 +1,5 @@
+> **2026-12-09 R225 correction:** The selection recommendation below to keep Chronos/Toto and leave TimesFM3 outside the catalog is superseded by the earlier owner decision, now materialized in [v113](225-v113-owner-selection-correction.md). Source/runtime/license observations remain historical evidence.
+
 # R221 / v112 — CTSM 1.5 fixed runtime references and TimesFM 3.0 licensing boundary
 
 2026-12-07 JST. Base main `ad342c6f93860c4bc0bd4a1913b43c8f1a56c89b`. No selection change, 304 tracked / 236 active (53 SELECT, 183 CONDITIONAL); all STOP. Owner exclusions preserved. Latest receipt ledger: 177 reported VERIFIED, 2671738552126 bytes, not locally reverified.

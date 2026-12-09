@@ -2,7 +2,7 @@
   "date_jst": "2026-12-01",
   "base_revision": "v102-20261128",
   "prior_owner_decisions": "catalog/decisions/2026-12-01-owner-voice-nandibert-dinov3-performance-selection.json",
-  "status": "owner_selection_record_pending_canonical_integration",
+  "status": "OWNER_SELECTION_RECONCILED_IN_CURRENT_V113_WITH_EXPLICIT_LATER_OVERRIDES_AND_DEPENDENCY_EXCEPTION",
   "owner_instruction_verbatim": "軽さだね",
   "interpretation": "For the immediately discussed Kitten TTS 2 Mini vs Pico pair, prefer lightweight deployment and retain Pico, not Mini. Not a global reversal of the earlier performance-first decisions; XTTS and other TTS unchanged.",
   "decisions": [
@@ -30,9 +30,18 @@
       "selected_source_bytes_reference": 477936075
     }
   ],
-  "limitations": "Per-language Pico parameter count is not total across 8 language-specific networks; no matched CPU latency, peak RAM or speech-quality benchmark. Source scope bytes are not runtime memory. Full canonical integration pending; verify dependencies before implementing exclusion. No change to existing rights or acquisition gates.",
-  "canonical_integration": false,
+  "limitations": "Per-language Pico count is not the sum across eight networks; no matched CPU latency/RAM/quality measurement. Prior canonical integration blocker is resolved in v113; acquisition and physical deletion remain separate.",
+  "canonical_integration": true,
   "acquisition_approved": false,
   "physical_deletion_approved": false,
-  "weights_downloaded": 0
+  "weights_downloaded": 0,
+  "historical_integration_state": {
+    "status": "owner_selection_record_pending_canonical_integration",
+    "canonical_integration": false,
+    "limitations": "Per-language Pico parameter count is not total across 8 language-specific networks; no matched CPU latency, peak RAM or speech-quality benchmark. Source scope bytes are not runtime memory. Full canonical integration pending; verify dependencies before implementing exclusion. No change to existing rights or acquisition gates."
+  },
+  "canonical_integration_revision": "v113-20261209",
+  "canonical_integration_path": "catalog/decisions/2026-12-09-r225-owner-selection-correction.json",
+  "current_owner_contract_path": "catalog/decisions/2026-12-09-owner-selection-contract.json",
+  "integration_interpretation": "Historical decisions remain evidence. Current effective decisions, later overrides, absence of unselected variants and mandatory-dependency exceptions are represented by the current contract; this is not download or deletion approval."
 }

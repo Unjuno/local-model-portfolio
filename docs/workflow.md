@@ -18,7 +18,15 @@ store等の相対名はvault_rootに対して解決し、portfolioの外側か�
 
 ## 1. 選ぶ
 
-**唯一の正式正本は[CURRENT.json](../catalog/CURRENT.json)**。固定版番号をこの手順書で正本としない。`materialized_catalog_path`、`priority_worklist_path`、`insurance_preparation_worklist_path`、`latest_conditional_access_audit.path`、`latest_active_readiness_audit.summary_path` を読み、同一revisionのID集合・採否・取得停止を照合する。選定方針は [selection.md](../policies/selection.md) 冒頭を優先し、S1/S2/S3は安全審査の歴史的ストレスシナリオとしてのみ参照する。研究、選定、取得承認、実機保存、物理削除を分離する。
+**唯一の正式正本は[CURRENT.json](../catalog/CURRENT.json)**。固定版番号をこの手順書で正本としない。`materialized_catalog_path`、`priority_worklist_path`、`insurance_preparation_worklist_path`、`latest_conditional_access_audit.path`、`latest_active_readiness_audit.summary_path` を読み、同一revisionのID集合・採否・取得停止を照合する。選定方針は [selection.md](../policies/selection.md) 冒頭を優先する。S1/S2/S3等の将来シナリオは、根拠・不確実性と現在の配布状態を分けたうえで保全優先度の判断材料にする。研究、選定、取得承認、実機保存、物理削除を分離する。
+
+### ユーザーの採否を実装する
+
+最新のユーザー指示を正確なrepo IDと版・用途に対応づけ、既存の確定判断との差分を作る。採否の出典と、後の指示で変更された範囲を残す。判断済みの追加・除外を研究メモだけに記録して完了にしない。
+
+正式カタログとoverlay、CURRENT、候補キュー、依存準備、アクセス台帳、readinessを同じ変更で更新し、各表の対象範囲に従ったID集合・採否・参照先を照合する。既に決まった採否を後日のアシスタント推奨だけで逆転させない。依存や同定が未解決の項目は、その項目の理由を残し、他の確定変更は適用する。除外済み資産を必須依存として残す場合は、依存する採用資産と役割を明記する。取得記録と現物削除の状態は選定変更から推定しない。
+
+同じ学習状態の量子化・圧縮版は、保存・復元上の価値を確認し、親の名前付き `preservation_profiles` として登録する。新しい独立モデルに数えず、親・配布元・版・ファイル範囲・decoder/runtime・品質損失・可逆性の証拠を対応づける。同じSHAのファイル共有は、原本を可逆復元できる証明ではない。取得や実行の未解決事項はプロファイルごとに残す。
 
 旧v38（193登録/146有効）の参照は歴史資料：[選定](../catalog/effective-portfolio-2026-11-15-v38.json)・[取得候補](../queues/proposed-v38-2026-11-15.json)・[依存準備](../catalog/preparation/2026-11-15-insurance-bundles-v38.json)・[採否根拠](../docs/strategy/86-v38-risk-aware-original-model-selection-2026-11-15.md)。
 

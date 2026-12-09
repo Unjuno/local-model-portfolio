@@ -1,0 +1,39 @@
+name: Owner selection consistency
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'catalog/**'
+      - 'queues/**'
+      - 'policies/**'
+      - 'manifests/drafts/r225-*'
+      - 'scripts/audit_owner_selection.py'
+      - 'scripts/audit_portfolio_integrity.py'
+      - 'tests/test_owner_selection.py'
+      - 'tests/test_r225_owner_correction.py'
+      - '.github/workflows/owner-selection-consistency.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  owner-selection:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      HF_HUB_OFFLINE: '1'
+      TRANSFORMERS_OFFLINE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit CURRENT joins and owner decisions
+        run: python3 scripts/audit_portfolio_integrity.py
+      - name: Check preservation parameter and selection gates
+        run: |
+          python3 scripts/check_parameter_cutoff.py
+          python3 scripts/audit_selection_decisions.py
+      - name: Test missing and reversed owner selections
+        run: |
+          python3 -m unittest discover -s tests -p 'test_owner_selection.py' -v
+          python3 -m unittest discover -s tests -p 'test_r225_owner_correction.py' -v

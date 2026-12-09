@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "kind": "OWNER_DIRECTED_SELECTION_DECISIONS_PENDING_CANONICAL_MATERIALIZATION",
+  "kind": "OWNER_DIRECTED_SELECTION_DECISIONS_RECONCILED_V113",
   "date_jst": "2026-11-29",
   "baseline_observed": "v102-20261128",
   "keep": [
@@ -85,8 +85,8 @@
     "Qwen3-Embedding-8B",
     "Depth Pro 2 B/L/H+"
   ],
-  "canonical_materialization_complete": false,
-  "reason": "Current materialized catalog fetch returned empty content; cannot validate full row set or regenerate all linked sidecars safely. Preserve historical entries and receipts. Owner selection decisions must be applied in the next validated canonical revision, not treated as already materialized.",
+  "canonical_materialization_complete": true,
+  "reason": "Original empty-fetch blocker resolved by full main checkout. Later 4B/0.6B, Nandi, DINO and Kitten decisions take precedence; exact dependency-only exceptions are explicit.",
   "download_execution_authorized": false,
   "approved_queue_changed": false,
   "physical_files_deleted": 0,
@@ -94,5 +94,16 @@
     "Owner wants catalog completion only at this stage; previous v2.1 download intent is not a manifest-specific executable approval.",
     "No model payload fetched or executed.",
     "Group similar variants in future reviews; compare numeric quality, size, architecture, and existing overlap before presenting."
-  ]
+  ],
+  "historical_integration_state": {
+    "canonical_materialization_complete": false,
+    "reason": "Current materialized catalog fetch returned empty content; cannot validate full row set or regenerate all linked sidecars safely. Preserve historical entries and receipts. Owner selection decisions must be applied in the next validated canonical revision, not treated as already materialized.",
+    "kind": "OWNER_DIRECTED_SELECTION_DECISIONS_PENDING_CANONICAL_MATERIALIZATION"
+  },
+  "canonical_integration": true,
+  "status": "OWNER_SELECTION_RECONCILED_IN_CURRENT_V113_WITH_EXPLICIT_LATER_OVERRIDES_AND_DEPENDENCY_EXCEPTION",
+  "canonical_integration_revision": "v113-20261209",
+  "canonical_integration_path": "catalog/decisions/2026-12-09-r225-owner-selection-correction.json",
+  "current_owner_contract_path": "catalog/decisions/2026-12-09-owner-selection-contract.json",
+  "integration_interpretation": "Historical decisions remain evidence. Current effective decisions, later overrides, absence of unselected variants and mandatory-dependency exceptions are represented by the current contract; this is not download or deletion approval."
 }

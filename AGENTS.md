@@ -1,3 +1,15 @@
+# v113 / R225：指示済み採否の統合（2026-12-09 JST）
+
+正式状態は [catalog/CURRENT.json](catalog/CURRENT.json) を起点とする。`owner_selection_contract_path` が示す [採否拘束記録](catalog/decisions/2026-12-09-owner-selection-contract.json) と現行カタログ・候補キュー・依存準備・アクセス・readinessを照合する。ユーザーが決めた追加・維持・除外を報告だけで終えず、同じrevisionの現行表へ一括反映して検証する。後日のアシスタント推奨だけで確定判断を逆転させない。必須依存として残す例外は依存先と役割を明記する。
+
+本来の目的は、将来の規制・配布制限・公開停止等に備え、合法的に取得できる重要AI技術と復元・実行部品を限られた容量で保全すること。通常タスク品質の比較や防御的用途だけに対象を限定しない。S1/S2/S3等は根拠・不確実性を明示した保全優先度の判断材料とし、確定規制や取得許可に読み替えない。詳細は [選定基準](policies/selection.md) 冒頭と [保全方針](policies/archival-insurance.json) に従う。
+
+`Qwen/Qwen4-35B-A3B` と `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` は公式状態と編集済み状態を区別して登録する。`SyzygyResearch/Majorana-1` は既存の `thinkingmachines/Inkling-2-Mini` の名前付き `preservation_profiles` に反映し、独立学習モデルとして二重計上しない。ファイル共有・圧縮率と原本の可逆復元を混同しない。
+
+この更新による重み取得・モデル実行・所有者HDD操作は行っていない。過去の取得台帳と履歴は保持し、選定反映を現物保存・復元の実証に読み替えない。既存の権利・本人同意・容量・取得承認・実行条件は維持する。以下の版別件数と作業記録は当時の履歴であり、現行値はCURRENTを参照する。
+
+---
+
 > **R203 / v107 (2026-12-04 JST):** Watermark Anything (MIT-declared SA-1B) conditional research-only; preserve all 302 prior rows incl. AudioSeal. 303 tracked / 247 active / 56 select / 191 conditional; all 247 STOP, 0 approvals, zero physical acquisition/deletion. Publisher checkpoint reference 377,825,938 B, final capacity unknown. See docs/strategy/203-v107-watermark-provenance.md and catalog/CURRENT.json.
 
 > **現行 v106 / R202 (2026-12-04)**：302登録、246有効（SELECT 56 / CONDITIONAL 190）、全246 STOP。AudioSeal base detectorを防御的研究限定で追加。旧301行不変、取得・承認・実行・削除・予約増分0。固定core pointer 34,667,641 B、依存込み・実機増分未確定。[R202報告](docs/strategy/202-v106-audio-watermark-detector.md)／[正式CURRENT](catalog/CURRENT.json)。以下の旧版記述は履歴。
@@ -84,13 +96,13 @@ Formal catalog `catalog/effective-portfolio-2026-11-28-v90.json`; 284 tracked / 
 
 278登録・222有効（SELECT 56、CONDITIONAL 166）。独立学習済みTerraFM-B（多センサー地球観測）を研究限定CONDITIONALへ追加、Fluid Speech Proは研究HOLD、Granite 470Mは同一重みKEEP。並行更新を含む旧277行・133取得報告保持。全222取得STOP、承認・重量DL・実行・物理削除0。配布元候補451,895,030 B、依存込みowner増分未確定。[調査と正式選定](docs/strategy/180-v84-terrafm-and-asr-source-research.md)。
 
-# 現行のモデル選定方針（固定規約）
+# 現行のモデル選定方針（R225目的訂正）
 
-一般的な高性能モデルの網羅ではなく、無検閲・低拒否と称されるモデルの正当な用途での過剰拒否・通常品質の比較研究、独立後学習・重み編集の研究、極小・小型高性能、専門能力・独自構造を重点とする。汎用モデルは比較基盤・必須依存・能力補完として選ぶ。候補ごとに既存との差、正負の性能証拠、再現困難性、依存込み増分容量、復元可能性を明示する。低拒否ラベルのみや通常量子化の重複だけでは採用しない。
+将来の法規制、輸出管理、企業の自主規制、公開停止、ライセンス変更、API限定化等でアクセスが失われる場合に備え、重要な学習成果と復元・実行部品を合法的に保全する。失った場合の技術的損失、代替・再構築の困難さ、現在の配布変化、根拠付きの将来シナリオ、依存込み増分容量と復元可能性を判断軸とする。通常品質比較や防御的用途は評価項目であり、全般の目的・対象範囲を置き換えない。
 
-二重用途性・潜在的悪用可能性は安全性・権利・研究管理上の独立評価軸とし、一律の研究除外理由にはしない。危害の実行能力や安全制御回避の強さを取得順位にしない。S1/S2/S3は歴史的ストレスシナリオ・安全審査の参考分類であり、実際の規制予測や自動取得順ではない。
+二重用途性・潜在的悪用可能性は安全性・権利・研究管理上の独立評価軸とし、一律の研究除外理由にはしない。危害の実行能力や安全制御回避の強さ自体ではなく、具体的な技術の保全価値を示す。S1/S2/S3はユーザー指定の仮説的な制限連鎖として保全優先度の判断材料に用い、観測事実・不確実性・取得資格を分ける。
 
-詳細は [選定基準](policies/selection.md)・[保全方針](policies/archival-insurance.json)・[機械判定規約](policies/selection-decision-v17.json)。現行状態は catalog/CURRENT.json を参照。研究重点・採否・取得承認を分け、全既存の法的・安全・容量・承認ゲートを維持する。以下の旧版の選定優先順位は履歴であり、現行の重点は本節に従う。
+詳細は [選定基準](policies/selection.md)・[保全方針](policies/archival-insurance.json)・[機械判定規約](policies/selection-decision-v17.json)。現行状態とユーザーの採否拘束記録は catalog/CURRENT.json から参照する。指示済み判断の同revision反映を確認し、全既存の法的・安全・容量・承認ゲートを維持する。以下の旧版の選定優先順位は履歴であり、現行の目的は本節と冒頭のR225規約に従う。
 
 ---
 
@@ -710,7 +722,7 @@ HOLD/BACKLOGのS1項目も権利や重複の調査を先に実施する。ただ
 
 全132件について [資源監査](catalog/revisions/v6-2026-11-03.json)を確認。**モデルの重み保存に必要なバイト数**と**GPUピークVRAM・ホストRAM・SSD streamingの可否**、**性能測定結果**を分離する。8GB VRAM参考シナリオはユーザーの実機ではない。Qwen3-Coder-Nextの8GB試験は非公式な未マージPR・FP8・SSD expert offload・32GB RAMによる約1.8token/sの単独報告のみ。未知の実行可否を成功にしない。
 
-**予防アーカイブレーン**は独自の学習成果・復元困難性・実証された保存価値を評価し、S1/S2/S3は安全審査の参考分類として扱い、**日常実行レーン**は低容量・バックエンド互換・速度/精度・CPU/GPU RAMによる実測を評価。HDDを高速SSDであると仮定しない。ダウンロード時にモデルや第三者コードをimport/executeしない。未知の選択ファイルサイズ・依存を0と数えない。
+**予防アーカイブレーン**は独自の学習成果・復元困難性・実証された保存価値を評価し、S1/S2/S3は根拠・不確実性を明示した保全優先度の判断材料として扱い、**日常実行レーン**は低容量・バックエンド互換・速度/精度・CPU/GPU RAMによる実測を評価。HDDを高速SSDであると仮定しない。ダウンロード時にモデルや第三者コードをimport/executeしない。未知の選択ファイルサイズ・依存を0と数えない。
 
 ## 今回の初期状態
 

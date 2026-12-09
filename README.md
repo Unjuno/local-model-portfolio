@@ -1,3 +1,15 @@
+# v113 / R225：反映漏れと選定方針の訂正（2026-12-09 JST）
+
+正式状態は [catalog/CURRENT.json](catalog/CURRENT.json) を参照する。`owner_selection_contract_path` の [採否拘束記録](catalog/decisions/2026-12-09-owner-selection-contract.json) に沿い、ユーザーが決めた追加・維持・除外をカタログと候補キュー・依存準備・アクセス・readinessへ同じrevisionで統合する。判断記録だけを追加して完了にせず、現行表のID集合・採否・参照先を検証する。後日のアシスタント推奨だけで確定判断を逆転させない。
+
+本プロジェクトの目的は、将来の規制・配布制限・公開停止等に備え、合法的に取得可能な重要AI技術を限られた容量で保存・復元・実行できる状態へ近づけ、技術的自立性と研究の継続性を確保すること。通常タスク品質の比較や防御的用途だけに対象を限定しない。配布変更の観測事実と、S1/S2/S3等の将来シナリオを区別して保全優先度を判断する。[選定基準](policies/selection.md)・[保全方針](policies/archival-insurance.json)・[反映手順](docs/workflow.md)。
+
+`Qwen/Qwen4-35B-A3B` と `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` は公式と編集済みの別状態として登録する。`SyzygyResearch/Majorana-1` は既存 `thinkingmachines/Inkling-2-Mini` の名前付き `preservation_profiles` に反映し、独立モデルとして二重計上しない。圧縮・共有の証拠を、原本の可逆復元の証明と扱わない。
+
+今回のカタログ修正は、新規の重み取得、モデル実行、所有者HDD操作や物理削除の実績ではない。過去の取得台帳と履歴を保持し、未確認の現物保存・復元を完了扱いしない。以下の版別件数と作業記録は当時の履歴であり、現在の件数・採否はCURRENTが示す正式カタログに従う。
+
+---
+
 > **R203 / v107 (2026-12-04 JST):** Watermark Anything (MIT-declared SA-1B) conditional research-only; preserve all 302 prior rows incl. AudioSeal. 303 tracked / 247 active / 56 select / 191 conditional; all 247 STOP, 0 approvals, zero physical acquisition/deletion. Publisher checkpoint reference 377,825,938 B, final capacity unknown. See docs/strategy/203-v107-watermark-provenance.md and catalog/CURRENT.json.
 
 > **現行 v106 / R202 (2026-12-04)**：302登録、246有効（SELECT 56 / CONDITIONAL 190）、全246 STOP。AudioSeal base detectorを防御的研究限定で追加。旧301行不変、取得・承認・実行・削除・予約増分0。固定core pointer 34,667,641 B、依存込み・実機増分未確定。[R202報告](docs/strategy/202-v106-audio-watermark-detector.md)／[正式CURRENT](catalog/CURRENT.json)。以下の旧版記述は履歴。
