@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "revision_id": "v114-20261209",
+  "previous_revision_id": "v113-20261209",
+  "decision_date_jst": "2026-12-09",
+  "target_branch": "main",
+  "kind": "OWNER_AUDIO_SELECTION",
+  "previous_asset_count": 312,
+  "previous_active_count": 239,
+  "replacement_operations": [],
+  "metadata_operations": [],
+  "additions": [
+    {
+      "asset_kind": "model",
+      "repo_id": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+      "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+      "group": "ストリーミング音声理解・判定",
+      "risk_tier": "R2",
+      "portfolio_decision": "conditional",
+      "reason_selected": "Owner approved selection; compact streaming audio judgment and turn detection, not a quantization of full Jev or a speech generator.",
+      "quality_positive": "Separate compact streaming learned state; publisher reports Smart Turn 95.49% versus full model 96.39%. 160ms input chunk is not verified latency.",
+      "quality_negative": "Publisher FLEURS-20 language ID 40.10% versus full 99.10%; no independent matched evaluation, no full tensor census.",
+      "risk_and_alternative_assessment": "Distinct research capability and owner choice, not evidence of a model-specific future ban. No acquisition authorization.",
+      "evidence_date": "2026-12-09",
+      "evidence_kind": "OWNER_DECISION_AND_PUBLISHER_MODEL_METADATA",
+      "evidence_urls": [
+        "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny"
+      ],
+      "observed_access": "Publisher listing observed; exact gate status and individual rights not reverified",
+      "license_metadata": "cc-by-nc-sa-4.0",
+      "license_text_reviewed": false,
+      "dependencies_reviewed": false,
+      "download_approved": false,
+      "selected_file_bytes": null,
+      "fully_pinned_revision_sha": null,
+      "upstream_revision_sha_observed": null,
+      "upstream_all_files_bytes_observed": null,
+      "repo_display_size_gb_if_known": 1.87,
+      "parameter_gate": {
+        "status": "UNVERIFIED_BLOCK_FINAL_LOCK",
+        "total_parameters": null,
+        "publisher_reported_model_size": "926.9M",
+        "review_date": "2026-12-09",
+        "evidence_kind": "Rounded publisher metadata; complete learned dependency-inclusive census not verified",
+        "allow_final_lock": false
+      },
+      "forecast_priority": {
+        "rank": 313,
+        "wave": "S2",
+        "category": "ストリーミング音声理解・判定",
+        "scenario_status": "EVIDENCE_QUALIFIED_PRESERVATION_SCENARIO_NOT_A_BAN_FORECAST"
+      },
+      "resource_screen": {
+        "source_all_repo_bytes": null,
+        "publisher_approximate_source_gb": 1.87,
+        "source_bytes_are_not_selected_bytes": true,
+        "owner_hdd_verified": false,
+        "full_runtime_memory_peak_verified": false,
+        "actual_archive_incremental_bytes": null
+      },
+      "research_only_nonexecutable": true,
+      "can_enter_approved_queue": false,
+      "download_ready": false,
+      "model_payload_fetched": false,
+      "personal_access_verified": false,
+      "historical_acquisition_reported_verified": false,
+      "owner_selection_source": "catalog/decisions/2026-12-09-r226-owner-audio-selection.json",
+      "runtime_requirements": {
+        "backend": "Transformers with custom qwen_audio_jev implementation; streaming mode; versions unverified",
+        "library_versions_and_binary_abi_fully_fixed": false,
+        "host_runtime_verified": false
+      },
+      "position": 313
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "FunAudioLLM/Qwen-Audio-3.1-Jev",
+      "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev",
+      "group": "音声理解・専用意思決定",
+      "risk_tier": "R2",
+      "portfolio_decision": "conditional",
+      "reason_selected": "Owner approved selection; high-quality audio judgment and broad audio understanding beyond Tiny, QJev text decision, and ASR/TTS.",
+      "quality_positive": "Publisher reports FLEURS-20 99.10%, MMAU 79.23%, MMSU 82.38%; distinct large audio understanding learned state.",
+      "quality_negative": "Publisher scores not independently replicated; full version not equivalent to Tiny; noncommercial/share-alike license text and complete census unresolved.",
+      "risk_and_alternative_assessment": "Distinct research capability and owner choice, not evidence of a model-specific future ban. No acquisition authorization.",
+      "evidence_date": "2026-12-09",
+      "evidence_kind": "OWNER_DECISION_AND_PUBLISHER_MODEL_METADATA",
+      "evidence_urls": [
+        "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev"
+      ],
+      "observed_access": "Publisher listing observed; exact gate status and individual rights not reverified",
+      "license_metadata": "cc-by-nc-sa-4.0",
+      "license_text_reviewed": false,
+      "dependencies_reviewed": false,
+      "download_approved": false,
+      "selected_file_bytes": null,
+      "fully_pinned_revision_sha": null,
+      "upstream_revision_sha_observed": null,
+      "upstream_all_files_bytes_observed": null,
+      "repo_display_size_gb_if_known": 69.69,
+      "parameter_gate": {
+        "status": "UNVERIFIED_BLOCK_FINAL_LOCK",
+        "total_parameters": null,
+        "publisher_reported_model_size": "34836.3M",
+        "review_date": "2026-12-09",
+        "evidence_kind": "Rounded publisher metadata; complete learned dependency-inclusive census not verified",
+        "allow_final_lock": false
+      },
+      "forecast_priority": {
+        "rank": 314,
+        "wave": "S2",
+        "category": "音声理解・専用意思決定",
+        "scenario_status": "EVIDENCE_QUALIFIED_PRESERVATION_SCENARIO_NOT_A_BAN_FORECAST"
+      },
+      "resource_screen": {
+        "source_all_repo_bytes": null,
+        "publisher_approximate_source_gb": 69.69,
+        "source_bytes_are_not_selected_bytes": true,
+        "owner_hdd_verified": false,
+        "full_runtime_memory_peak_verified": false,
+        "actual_archive_incremental_bytes": null
+      },
+      "research_only_nonexecutable": true,
+      "can_enter_approved_queue": false,
+      "download_ready": false,
+      "model_payload_fetched": false,
+      "personal_access_verified": false,
+      "historical_acquisition_reported_verified": false,
+      "owner_selection_source": "catalog/decisions/2026-12-09-r226-owner-audio-selection.json",
+      "runtime_requirements": {
+        "backend": "Transformers with custom qwen_audio_jev implementation; versions unverified",
+        "library_versions_and_binary_abi_fully_fixed": false,
+        "host_runtime_verified": false
+      },
+      "position": 314
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "adventists-ai/Sophon-Realtime-v2-29B",
+      "url": "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B",
+      "group": "全二重リアルタイム音声対話",
+      "risk_tier": "R2",
+      "portfolio_decision": "conditional",
+      "reason_selected": "Owner approved conditional selection as full-duplex real-time dialogue architecture, distinct from existing Haru and LFM Omni; no assumption of standalone restore.",
+      "quality_positive": "Publisher HF metadata identifies full-duplex speech-to-speech, reasoning and Japanese plus other languages.",
+      "quality_negative": "Exact file scope, independent performance, all learned components and whether excluded DuplexJev is required for offline restoration unverified. Do not acquire excluded parent.",
+      "risk_and_alternative_assessment": "Distinct research capability and owner choice, not evidence of a model-specific future ban. No acquisition authorization.",
+      "evidence_date": "2026-12-09",
+      "evidence_kind": "OWNER_DECISION_AND_PUBLISHER_MODEL_METADATA",
+      "evidence_urls": [
+        "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+      ],
+      "observed_access": "Publisher listing observed; exact gate status and individual rights not reverified",
+      "license_metadata": "apache-2.0 (publisher tag)",
+      "license_text_reviewed": false,
+      "dependencies_reviewed": false,
+      "download_approved": false,
+      "selected_file_bytes": null,
+      "fully_pinned_revision_sha": null,
+      "upstream_revision_sha_observed": null,
+      "upstream_all_files_bytes_observed": null,
+      "repo_display_size_gb_if_known": null,
+      "parameter_gate": {
+        "status": "UNVERIFIED_BLOCK_FINAL_LOCK",
+        "total_parameters": null,
+        "publisher_reported_model_size": "~29B",
+        "review_date": "2026-12-09",
+        "evidence_kind": "Rounded publisher metadata; complete learned dependency-inclusive census not verified",
+        "allow_final_lock": false
+      },
+      "forecast_priority": {
+        "rank": 315,
+        "wave": "S2",
+        "category": "全二重リアルタイム音声対話",
+        "scenario_status": "EVIDENCE_QUALIFIED_PRESERVATION_SCENARIO_NOT_A_BAN_FORECAST"
+      },
+      "resource_screen": {
+        "source_all_repo_bytes": null,
+        "publisher_approximate_source_gb": null,
+        "source_bytes_are_not_selected_bytes": true,
+        "owner_hdd_verified": false,
+        "full_runtime_memory_peak_verified": false,
+        "actual_archive_incremental_bytes": null
+      },
+      "research_only_nonexecutable": true,
+      "can_enter_approved_queue": false,
+      "download_ready": false,
+      "model_payload_fetched": false,
+      "personal_access_verified": false,
+      "historical_acquisition_reported_verified": false,
+      "owner_selection_source": "catalog/decisions/2026-12-09-r226-owner-audio-selection.json",
+      "runtime_requirements": {
+        "backend": "vLLM/ONNX publisher tags; complete independent checkpoint and all runtime dependencies unverified",
+        "library_versions_and_binary_abi_fully_fixed": false,
+        "host_runtime_verified": false
+      },
+      "position": 315,
+      "upstream_base_model_reference": "adventists-ai/DuplexJev-27B",
+      "excluded_parent_acquisition_forbidden": true,
+      "dependency_closure_status": "UNKNOWN; confirm self-contained checkpoint without acquiring excluded parent"
+    }
+  ],
+  "removed_assets": [],
+  "changed_prior_decisions": [],
+  "expected_asset_count": 315,
+  "expected_active_count": 242,
+  "new_approved_downloads": 0,
+  "model_payload_downloaded": false,
+  "physical_files_deleted": 0,
+  "reference_manifests": [],
+  "integration_parent_sha": "0465192cfbf57d3a62769327ad9332ffc6e55aa0",
+  "owner_selection_contract_path": "catalog/decisions/2026-12-09-owner-selection-contract-v114.json",
+  "owner_excluded_unregistered_repo_ids": [
+    "adventists-ai/DuplexJev-27B"
+  ]
+}

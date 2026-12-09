@@ -1,0 +1,702 @@
+{
+  "schema_version": 1,
+  "revision_id": "v114-20261209",
+  "date_jst": "2026-12-09",
+  "purpose": "Explicit latest owner selections constrain current materialization; future assistant recommendations alone cannot reverse these decisions.",
+  "source_decision_paths": [
+    "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json",
+    "catalog/decisions/2026-11-29-owner-voice-followup-selection.json",
+    "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json",
+    "catalog/decisions/2026-12-01-owner-voice-nandibert-dinov3-performance-selection.json",
+    "catalog/decisions/2026-12-01-owner-voice-kitten-tts-lightweight-selection.json",
+    "catalog/decisions/2026-12-09-r225-owner-selection-correction.json",
+    "catalog/decisions/2026-12-09-owner-voice-aya-qjev-retention.json",
+    "catalog/decisions/2026-12-09-r226-owner-audio-selection.json"
+  ],
+  "required_active": [
+    {
+      "asset_kind": "model",
+      "repo_id": "thinkingmachines/Inkling-2-Mini",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "satellitedown/Inkling-2-Mini-abliterated-ingine",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "nokeepai/Inkling-2-Mini-Unbound",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "Qwen/Qwen3-Embedding-0.6B",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "facebook/esm2_t33_650M_UR50D",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "google/siglip2-base-patch16-224",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "apple/DepthPro2-S",
+      "allowed_decisions": [
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "datalab-to/indra-ocr",
+      "allowed_decisions": [
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-followup-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "tencent/WePocketModel1.0-2B",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-followup-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "google/timesfm-3.0-pytorch",
+      "allowed_decisions": [
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-followup-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "cisco-ai/cisco-time-series-model-1.5",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-followup-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "ltlltl2006/seislm-base",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "ShwayW/shorter-formulae",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "davidotte/RASR-94M-S",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "zhaoyangjia/PULSE",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "MBZUAI/TerraFM",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "Duane245/DGNO",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "hanyuyuan/STSF-TPLS-weights",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "CaiYuanhao/BiSCI",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "btrkeks/transcoda-v2.1",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "FrontiersMind/NandiBERT-450M",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-01-owner-voice-nandibert-dinov3-performance-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "porkr/Tofazzol-v2.1-1.5B",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "Horizon-Labs/multilingual-reranker-small",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "Qwen/Qwen3-Reranker-4B",
+      "allowed_decisions": [
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "ai-sage/GigaEdge-Enhance",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "inworld/voice-isolator",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "Ceva-IP/DPDFNet",
+      "allowed_decisions": [
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "microsoft/table-transformer-structure-recognition-v1.1-all",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "Tabimpute/MatrixFormer",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "nvidia/c-fast-foundationstereo",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "BAAI/bge-m3",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "facebook/dinov3-vit7b16-pretrain-lvd1689m",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-01-owner-voice-nandibert-dinov3-performance-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "KittenML/kitten-tts-2-pico",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-01-owner-voice-kitten-tts-lightweight-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "Qwen/Qwen4-35B-A3B",
+      "allowed_decisions": [
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-09-r225-owner-selection-correction.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "allowed_decisions": [
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-09-r225-owner-selection-correction.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "apple/DepthPro2-focal",
+      "allowed_decisions": [
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "CohereLabs/aya-vision-32b",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-09-owner-voice-aya-qjev-retention.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "AnkitNayak-dev/QJev-1.5B-Abliterated",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-09-owner-voice-aya-qjev-retention.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-09-r226-owner-audio-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "FunAudioLLM/Qwen-Audio-3.1-Jev",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-09-r226-owner-audio-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "adventists-ai/Sophon-Realtime-v2-29B",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-09-r226-owner-audio-selection.json"
+      ]
+    }
+  ],
+  "required_excluded": [
+    {
+      "asset_kind": "model",
+      "repo_id": "tencent/Hy-Memory-30B-A3B",
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "autogluon/chronos-2",
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-followup-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "nvidia/nemotron-labs-unified-asr-0.6b",
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-09-r225-owner-selection-correction.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "PerceptronAI/Isaac-0.2-2B-Preview",
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-09-r225-owner-selection-correction.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "qvac/TranscribePsy-250M-EU",
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-09-r225-owner-selection-correction.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "Qwen/Qwen3-Reranker-0.6B",
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "Qwen/Qwen3-VL-2B-Instruct",
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "state-spaces/mamba-2.8b",
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-09-r225-owner-selection-correction.json"
+      ]
+    },
+    {
+      "asset_kind": "dataset",
+      "repo_id": "Wigtn/KoGovDoc-Bench",
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-09-r225-owner-selection-correction.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "Wigtn/Qwen3-VL-2B-WigtnOCR",
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-09-r225-owner-selection-correction.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "abel-lab/Simons-297M",
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-followup-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "KittenML/kitten-tts-2-mini",
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-01-owner-voice-kitten-tts-lightweight-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "OpenUncensored/Inkling-2-Mini-Uncensored-LoRA",
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "mistralai/Timestral-28M",
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-followup-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "mistralai/Timestral-5M",
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-followup-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "Datadog/Toto-2.0-4m",
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-followup-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "tencent/WePocketModel1.0-4B",
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-followup-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "nvidia/Nemotron-3.5-Parse",
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-followup-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "FrontiersMind/NandiBERT-150M",
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-01-owner-voice-nandibert-dinov3-performance-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "Phips/PULSE",
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "raws-labs/tinycast",
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-followup-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "NeuML/colbert-atto-90k-32d",
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "NeuML/colbert-atto-840-8d",
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "NeuML/colbert-atto-950k-128d",
+      "source_decision_paths": [
+        "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json"
+      ]
+    }
+  ],
+  "forbidden_active_repo_ids": [
+    "thinkingmachines/TML-d24-varloop-research",
+    "Wigtn/Qwen3-VL-2B-WigtnOCR",
+    "NeuML/colbert-atto-9k-16d",
+    "NeuML/colbert-atto-4m-384d",
+    "NeuML/atto-90k-2048d-embeddings",
+    "Qwen/Qwen3-Reranker-8B",
+    "Qwen/Qwen3-Embedding-4B",
+    "Qwen/Qwen3-Embedding-8B",
+    "apple/DepthPro2-B",
+    "apple/DepthPro2-L",
+    "apple/DepthPro2-H+",
+    "ltlltl2006/seislm-large",
+    "btrkeks/transcoda-59M-zeroshot-v1",
+    "Horizon-Labs/multilingual-reranker-base",
+    "adventists-ai/DuplexJev-27B"
+  ],
+  "dependency_only": [
+    {
+      "asset_kind": "model",
+      "repo_id": "facebook/dinov3-vith16plus-pretrain-lvd1689m",
+      "required_by": [
+        "speridlabs/idol"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "apple/DepthPro2-focal",
+      "required_by": [
+        "apple/DepthPro2-S"
+      ]
+    }
+  ],
+  "required_preservation_profiles": [
+    {
+      "asset_kind": "model",
+      "parent_repo_id": "thinkingmachines/Inkling-2-Mini",
+      "profile_repo_id": "SyzygyResearch/Majorana-1",
+      "profile_id": "majorana-1-packed-inkling-text"
+    }
+  ],
+  "version_restrictions": [
+    {
+      "repo_id": "nokeepai/Inkling-2-Mini-Unbound",
+      "retained_version": "v2.1",
+      "excluded_version": "v3",
+      "source_decision_path": "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json",
+      "expected_source_manifest_path": "manifests/drafts/r167-2026-11-25-inkling2-mini-unbound-v21-compact-3stage-replay-scope.candidate.json"
+    }
+  ],
+  "update_rule": "Change this contract only with a later specific owner decision or documented required-dependency correction; retain prior evidence.",
+  "resolved_family_identities": [
+    {
+      "repo_id": "Horizon-Labs/multilingual-reranker-base",
+      "owner_family": "Horizon 308M reranker",
+      "evidence_path": "catalog/decisions/2026-12-05-r214-horizon-reranker-preservation.json",
+      "decision": "do_not_add",
+      "source_decision_path": "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json"
+    }
+  ]
+}

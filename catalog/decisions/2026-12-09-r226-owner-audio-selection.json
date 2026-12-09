@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "date_jst": "2026-12-09",
+  "revision_id": "v114-20261209",
+  "base_main_sha": "0465192cfbf57d3a62769327ad9332ffc6e55aa0",
+  "owner_instruction": "Adopt the recommended three audio models; explicitly cut DuplexJev, not HOLD.",
+  "added_repo_ids": [
+    "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+    "FunAudioLLM/Qwen-Audio-3.1-Jev",
+    "adventists-ai/Sophon-Realtime-v2-29B"
+  ],
+  "excluded_unregistered_repo_ids": [
+    "adventists-ai/DuplexJev-27B"
+  ],
+  "exclusion_rule": "Do not register, select or acquire DuplexJev as standalone or automatically acquire it as dependency. If Sophon actually requires it, report incompatibility to owner before revising either decision.",
+  "sources": [
+    {
+      "repo_id": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+      "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+      "reported_size": "926.9M",
+      "license": "cc-by-nc-sa-4.0",
+      "independent_eval_verified": false
+    },
+    {
+      "repo_id": "FunAudioLLM/Qwen-Audio-3.1-Jev",
+      "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev",
+      "reported_size": "34836.3M",
+      "license": "cc-by-nc-sa-4.0",
+      "independent_eval_verified": false
+    },
+    {
+      "repo_id": "adventists-ai/Sophon-Realtime-v2-29B",
+      "url": "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B",
+      "reported_size": "~29B",
+      "license": "apache-2.0 (publisher tag)",
+      "independent_eval_verified": false
+    }
+  ],
+  "prior_paths": {
+    "cat": "catalog/effective-portfolio-2026-12-09-v113.json",
+    "queue": "queues/proposed-v113-2026-12-09-r225-owner-correction.json",
+    "prep": "catalog/preparation/2026-12-09-insurance-bundles-v113-r225.json",
+    "ready": "catalog/readiness/v113-2026-12-09-r225-all239-gates.json",
+    "access": "catalog/access/2026-12-09-v113-conditional-hub-gates.json",
+    "contract": "catalog/decisions/2026-12-09-owner-selection-contract.json"
+  },
+  "canonical_paths": {
+    "cat": "catalog/effective-portfolio-2026-12-09-v114.json",
+    "queue": "queues/proposed-v114-2026-12-09-r226-audio.json",
+    "prep": "catalog/preparation/2026-12-09-insurance-bundles-v114-r226.json",
+    "ready": "catalog/readiness/v114-2026-12-09-r226-all242-gates.json",
+    "access": "catalog/access/2026-12-09-v114-conditional-hub-gates.json",
+    "contract": "catalog/decisions/2026-12-09-owner-selection-contract-v114.json",
+    "overlay": "catalog/revisions/v114-2026-12-09.json",
+    "decision": "catalog/decisions/2026-12-09-r226-owner-audio-selection.json",
+    "report": "docs/strategy/226-v114-owner-audio-selection.md"
+  },
+  "counts": {
+    "tracked": 315,
+    "active": 242,
+    "by_tier": {
+      "R0": 18,
+      "R1": 144,
+      "HOLD": 36,
+      "EXCLUDED": 24,
+      "BACKLOG": 13,
+      "R2": 80
+    },
+    "by_decision": {
+      "conditional": 191,
+      "hold": 36,
+      "select": 51,
+      "excluded": 24,
+      "deferred": 13
+    },
+    "by_forecast_wave": {
+      "S1": {
+        "active": 75,
+        "inactive": 36
+      },
+      "S2": {
+        "active": 92,
+        "inactive": 12
+      },
+      "S3": {
+        "active": 75,
+        "inactive": 25
+      }
+    },
+    "parameter_gate": {
+      "PASS_TOTAL_PARAMS_LT_150B": 223,
+      "OVER_150B_QUANT_REVIEW_REQUIRED": 7,
+      "UNVERIFIED_BLOCK_FINAL_LOCK": 59
+    },
+    "resource_screen": {
+      "tracked": 315,
+      "source_repo_bytes_unknown": 88,
+      "active_source_repo_bytes_unknown": 62,
+      "active_ge_100GB_repo_assets": 10
+    },
+    "models": 289,
+    "datasets": 26
+  },
+  "download_approved": false,
+  "physical_deletion": false,
+  "full_source_revision_and_file_hashes_verified": false,
+  "actual_owner_incremental_bytes": null
+}
