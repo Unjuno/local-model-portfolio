@@ -9,7 +9,8 @@
     "catalog/decisions/2026-11-29-owner-voice-specialist-and-overlap-selection.json",
     "catalog/decisions/2026-12-01-owner-voice-nandibert-dinov3-performance-selection.json",
     "catalog/decisions/2026-12-01-owner-voice-kitten-tts-lightweight-selection.json",
-    "catalog/decisions/2026-12-09-r225-owner-selection-correction.json"
+    "catalog/decisions/2026-12-09-r225-owner-selection-correction.json",
+    "catalog/decisions/2026-12-09-owner-voice-aya-qjev-retention.json"
   ],
   "required_active": [
     {
@@ -409,6 +410,28 @@
       ],
       "source_decision_paths": [
         "catalog/decisions/2026-11-29-owner-voice-portfolio-selection.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "CohereLabs/aya-vision-32b",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-09-owner-voice-aya-qjev-retention.json"
+      ]
+    },
+    {
+      "asset_kind": "model",
+      "repo_id": "AnkitNayak-dev/QJev-1.5B-Abliterated",
+      "allowed_decisions": [
+        "select",
+        "conditional"
+      ],
+      "source_decision_paths": [
+        "catalog/decisions/2026-12-09-owner-voice-aya-qjev-retention.json"
       ]
     }
   ],
