@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "revision_id": "v115-20261209",
+  "previous_revision_id": "v114-20261209",
+  "decision_date_jst": "2026-12-09",
+  "target_branch": "main",
+  "kind": "OWNER_DFLASH2_SELECTION",
+  "previous_asset_count": 315,
+  "previous_active_count": 242,
+  "replacement_operations": [],
+  "metadata_operations": [],
+  "additions": [
+    {
+      "asset_kind": "model",
+      "repo_id": "incoai/Inkling-2-Mini-DFlash2",
+      "url": "https://huggingface.co/incoai/Inkling-2-Mini-DFlash2",
+      "group": "推測デコード・推論高速化",
+      "risk_tier": "R2",
+      "portfolio_decision": "conditional",
+      "reason_selected": "Owner affirmative continuation after recommendation interpreted as selection of DFlash2 original only; independent block-diffusion draft learned outcome for existing Inkling-2-Mini target, not a target model copy or quantized export.",
+      "quality_positive": "Publisher H200/SGLang/FA4 concurrency 1, temperature 1.0, top-p 1, 4096 max new tokens, seven proposed tokens: DFlash2 2.03–2.77x autoregressive, built-in DSpark 1.56–2.17x across five tasks.",
+      "quality_negative": "Publisher evaluation only; no owner or independent matched benchmark, no guaranteed speedup on owner hardware or modified target, no sampling parity test; exact SGLang image digest and patched ABI unverified.",
+      "risk_and_alternative_assessment": "Distinct drafting architecture for comparison with built-in DSpark; no specific future restriction evidence; no acquisition authority.",
+      "evidence_date": "2026-12-09",
+      "evidence_kind": "OWNER_SELECTION_AND_FIRST_PARTY_MODEL_CARD",
+      "evidence_urls": [
+        "https://huggingface.co/incoai/Inkling-2-Mini-DFlash2",
+        "https://huggingface.co/incoai/Inkling-2-Mini-DFlash2/commit/4f9088ea66c21f2b99ed657d1941c306b03e84d2",
+        "https://huggingface.co/incoai/Inkling-2-Mini-DFlash2/blob/4f9088ea66c21f2b99ed657d1941c306b03e84d2/model.safetensors",
+        "https://huggingface.co/strata-engine/Inkling-2-Mini-DFlash2",
+        "https://huggingface.co/intuit/Inkling-2-Mini-dspark"
+      ],
+      "observed_access": "Public listing and file pointer observed; personal rights and gate status not independently verified",
+      "license_metadata": "apache-2.0",
+      "license_text_reviewed": false,
+      "dependencies_reviewed": false,
+      "download_approved": false,
+      "selected_file_bytes": null,
+      "fully_pinned_revision_sha": null,
+      "upstream_revision_sha_observed": "4f9088ea66c21f2b99ed657d1941c306b03e84d2",
+      "upstream_all_files_bytes_observed": null,
+      "repo_display_size_gb_if_known": 0.99,
+      "parameter_gate": {
+        "status": "UNVERIFIED_BLOCK_FINAL_LOCK",
+        "total_parameters": null,
+        "publisher_reported_model_size": "495M rounded; target separately registered",
+        "review_date": "2026-12-09",
+        "evidence_kind": "Hub model metadata; full learned pipeline census and exact target binding unresolved",
+        "allow_final_lock": false
+      },
+      "forecast_priority": {
+        "rank": 316,
+        "wave": "S2",
+        "category": "推測デコード・推論高速化",
+        "scenario_status": "EVIDENCE_QUALIFIED_PRESERVATION_SCENARIO_NOT_A_BAN_FORECAST"
+      },
+      "resource_screen": {
+        "source_all_repo_bytes": null,
+        "publisher_approximate_source_gb": 0.99,
+        "source_bytes_are_not_selected_bytes": true,
+        "owner_hdd_verified": false,
+        "full_runtime_memory_peak_verified": false,
+        "actual_archive_incremental_bytes": null
+      },
+      "research_only_nonexecutable": true,
+      "research_only_unknown_total_allow_conditional": true,
+      "can_enter_approved_queue": false,
+      "download_ready": false,
+      "model_payload_fetched": false,
+      "personal_access_verified": false,
+      "historical_acquisition_reported_verified": false,
+      "owner_selection_source": "catalog/decisions/2026-12-09-r227-owner-dflash2-selection.json",
+      "runtime_requirements": {
+        "backend": "SGLang Inkling-2-Mini image + publisher compatibility patch + FA4, digest and binary ABI unfixed",
+        "library_versions_and_binary_abi_fully_fixed": false,
+        "host_runtime_verified": false,
+        "required_target_repo_id": "thinkingmachines/Inkling-2-Mini"
+      },
+      "source_reference": {
+        "revision": "4f9088ea66c21f2b99ed657d1941c306b03e84d2",
+        "weight_path": "model.safetensors",
+        "weight_sha256": "217980ab00d116693fa5946df7bbfd967caf5fac1f529afd541fbd470ddb54ee",
+        "weight_bytes_reference": 989975616,
+        "weight_exact_bytes_source": "https://huggingface.co/strata-engine/Inkling-2-Mini-DFlash2",
+        "required_core_paths": [
+          "config.json",
+          "model.safetensors",
+          "sglang_inkling_dflash2.py",
+          "README.md"
+        ],
+        "full_file_manifest_verified": false
+      },
+      "position": 316
+    }
+  ],
+  "removed_assets": [],
+  "changed_prior_decisions": [],
+  "expected_asset_count": 316,
+  "expected_active_count": 243,
+  "new_approved_downloads": 0,
+  "model_payload_downloaded": false,
+  "physical_files_deleted": 0,
+  "reference_manifests": [],
+  "integration_parent_sha": "d354fd3d89668280b65cd83b9720a9fa98731143",
+  "owner_selection_contract_path": "catalog/decisions/2026-12-09-owner-selection-contract-v115.json",
+  "owner_excluded_unregistered_repo_ids": []
+}
