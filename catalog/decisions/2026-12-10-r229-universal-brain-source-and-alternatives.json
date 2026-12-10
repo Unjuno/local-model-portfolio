@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "round": "R229",
+  "date_jst": "2026-12-10",
+  "kind": "EVIDENCE_ONLY_SOURCE_COMPLETION_AND_COMPARISON",
+  "base_main_sha": "40034e5cc15ca655ad9f5ba4231904393c03e162",
+  "revision_id": "v117-20261210",
+  "prior_paths": {
+    "cat": "catalog/effective-portfolio-2026-12-10-v116.json",
+    "queue": "queues/proposed-v116-2026-12-10-r228-brain-nanbeige.json",
+    "prep": "catalog/preparation/2026-12-10-insurance-bundles-v116-r228.json",
+    "ready": "catalog/readiness/v116-2026-12-10-r228-all245-gates.json",
+    "access": "catalog/access/2026-12-10-v116-conditional-hub-gates.json",
+    "contract": "catalog/decisions/2026-12-10-owner-selection-contract-v116.json"
+  },
+  "canonical_paths": {
+    "cat": "catalog/effective-portfolio-2026-12-10-v117.json",
+    "queue": "queues/proposed-v117-2026-12-10-r229.json",
+    "prep": "catalog/preparation/2026-12-10-insurance-bundles-v117-r229.json",
+    "ready": "catalog/readiness/v117-2026-12-10-r229-all245-gates.json",
+    "access": "catalog/access/2026-12-10-v117-conditional-hub-gates.json",
+    "overlay": "catalog/revisions/v117-2026-12-10.json",
+    "manifest": "manifests/drafts/r229-2026-12-10-universal-brain-original-source.candidate.json",
+    "decision": "catalog/decisions/2026-12-10-r229-universal-brain-source-and-alternatives.json",
+    "report": "docs/strategy/229-v117-universal-brain-original-source.md",
+    "test": "tests/test_r229_universal_brain_source.mjs"
+  },
+  "repo_id": "facebook/universal-brain-base",
+  "decision": "KEEP_CONDITIONAL",
+  "selection_changed": false,
+  "alternatives": [
+    {
+      "repo_id": "MannasAI/pratibha-2",
+      "source": "https://huggingface.co/MannasAI/pratibha-2",
+      "paper": "https://arxiv.org/abs/2609.13717",
+      "publisher_reported_parameters": "92.8M",
+      "license_tag": "apache-2.0",
+      "difference": "EEG-only distinct constrained waveform/spectral reconstruction; no five-modality coverage",
+      "decision": "HOLD_UNREGISTERED",
+      "reason": "No matched quality or dependency-inclusive cost demonstrating incremental value beyond the owner's selected Base; custom code and dataset rights unresolved."
+    },
+    {
+      "repo_id": "MannasAI/pratibha-axon",
+      "source": "https://huggingface.co/MannasAI/pratibha-axon",
+      "paper": "https://arxiv.org/abs/2609.08788",
+      "publisher_reported_parameters": "118.6M",
+      "license_tag": "apache-2.0",
+      "difference": "EEG-only axis-factorized attention, publisher comparison",
+      "decision": "HOLD_UNREGISTERED",
+      "reason": "Different objective, but no matched Base comparison or full source cost; preserve option without new active row."
+    },
+    {
+      "repo_id": "brain-bzh/reve-base",
+      "source": "https://huggingface.co/brain-bzh/reve-base",
+      "publisher_reported_parameters": "69.2M",
+      "license_tag": "other",
+      "difference": "EEG representation alternative",
+      "decision": "HOLD_UNREGISTERED",
+      "reason": "Rights, fixed file scope and matched incremental benefit unresolved."
+    }
+  ],
+  "comparison_limitations": "Publisher-only metadata and heterogeneous evaluation; no owner hardware/batch/clock or paired Base benchmark; no claim of quality dominance. Large not released per publisher; released Base partial-data snapshot.",
+  "regulatory_evidence": {
+    "provider_obligation_url": "https://digital-strategy.ec.europa.eu/en/faqs/guidelines-obligations-general-purpose-ai-providers",
+    "law_url": "https://eur-lex.europa.eu/eli/reg/2024/1689",
+    "conclusion": "EU GPAI provider obligations applicable since 2025-08-02; conditional open-source documentation exemptions and separate systemic-risk duties. No evidence of model-specific removal or blanket personal possession ban from these sources. NC weight license and intended-use limitations are publisher policy, not legal prohibition."
+  },
+  "completion": {
+    "prior": "L1",
+    "current": "L2",
+    "scope": "publisher model and official source fixed; transitive runtime resources not complete",
+    "L3_partial": true,
+    "L4": false,
+    "L5": false,
+    "L6": false
+  },
+  "summary": {
+    "model_file_count": 4,
+    "model_reference_bytes": 521635323,
+    "code_reference_file_count": 42,
+    "code_reference_bytes": 7951102,
+    "gross_reference_bytes": 529586425,
+    "complete_dependency_inclusive_bytes": null,
+    "physical_savings_bytes": null,
+    "actual_owner_incremental_bytes": null
+  },
+  "approval_added": 0,
+  "physical_files_deleted": 0,
+  "model_payload_downloaded_bytes": 0,
+  "reservation_change_bytes": 0,
+  "owner_HDD_verified": false,
+  "ledger_unchanged": true,
+  "owner_contract_unchanged": true
+}
