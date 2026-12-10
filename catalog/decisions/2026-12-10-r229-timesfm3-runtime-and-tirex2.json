@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "round": "R229-timesfm3",
+  "date_jst": "2026-12-10",
+  "base_main_sha": "217e1b05dc42465e6d93fb12527e638b9af1ac0e",
+  "selection_revision": "v117-20261210",
+  "decision": "KEEP_OWNER_CONDITIONAL_TIMESFM3; NO_NEW_SELECTION",
+  "comparisons": [
+    {
+      "repo_id": "google/timesfm-3.0-pytorch",
+      "decision": "maintain",
+      "reason": "owner-confirmed multivariate forecaster; prior verified receipt matches fixed source, separate official code/runtime recovery reference reduces unresolved source scope"
+    },
+    {
+      "repo_id": "NX-AI/TiRex-2",
+      "decision": "comparison_only_not_added",
+      "evidence": [
+        "https://arxiv.org/abs/2607.01204v2",
+        "https://huggingface.co/NX-AI/TiRex-2"
+      ],
+      "reason": "distinct xLSTM recurrent streaming architecture and Apache-2.0; incremental portfolio benefit and matched owner test not established; do not add unneeded conditional row"
+    },
+    {
+      "repo_id": "raws-labs/tinycast",
+      "decision": "maintain_existing_excluded",
+      "evidence": [
+        "https://arxiv.org/abs/2608.15767"
+      ],
+      "reason": "preserve existing owner decision; small size alone insufficient to reverse exclusion"
+    },
+    {
+      "repo_id": "mistralai/Timestral-5M",
+      "decision": "maintain_existing_excluded"
+    },
+    {
+      "repo_id": "mistralai/Timestral-28M",
+      "decision": "maintain_existing_excluded"
+    }
+  ],
+  "policy_observation": {
+    "effective_rules": "EU AI Act staged implementation; selected synthetic-content transition ended 2026-12-02; high-risk milestones 2027-12-02 and 2028-08-02",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline",
+    "not_blanket_open_weight_ban": true,
+    "model_specific_takedown_verified": false,
+    "distribution_terms_generation_change": "TimesFM <=2.5 Apache-2.0 weights versus 3.0 noncommercial/nonproduction",
+    "source_code_license_separate": true
+  },
+  "completion": {
+    "before": "L2",
+    "after": "L2",
+    "l3_partial": true,
+    "delta": "19 immutable code references and four direct shared wheel references; fixed package hashes, loader source reviewed, synthetic identity verifier tested",
+    "L3_full": false,
+    "L4": false,
+    "L5_new": false,
+    "L6": false
+  },
+  "manifest": "manifests/drafts/r229-2026-12-10-timesfm3-source-runtime.candidate.json",
+  "tests": {
+    "command": "python -m unittest discover -s tests -p test_r229_timesfm3_local.py -v",
+    "environment": "Python 3.13.5 / Linux x86_64",
+    "synthetic_tests_passed": 8,
+    "synthetic_tests_failed": 0,
+    "model_executed": false,
+    "owner_files_tested": false,
+    "verifier_sha256": "10f89a32bce47cc32bf11b1b1122b1da080c170339b230bbadb216ce598f15d8",
+    "test_sha256": "d543a8b48bfb081196d1b3cfe05cb7e865060b73c54bdb5b697991919a161ea3"
+  },
+  "tracked": 318,
+  "active": 245,
+  "counts": {
+    "conditional": 194,
+    "hold": 36,
+    "select": 51,
+    "excluded": 24,
+    "deferred": 13
+  },
+  "selection_changed": false,
+  "approval_added": 0,
+  "downloaded_model_bytes": 0,
+  "physical_deletion": false,
+  "reservation_change_bytes": 0,
+  "physical_savings_bytes": null,
+  "actual_owner_incremental_bytes": null,
+  "prior_paths": {
+    "preparation": "catalog/preparation/2026-12-10-insurance-bundles-v117-r229.json",
+    "readiness": "catalog/readiness/v117-2026-12-10-r229-all245-gates.json",
+    "queue": "queues/proposed-v117-2026-12-10-r229.json"
+  }
+}
