@@ -26,7 +26,10 @@ STORE = Path("D:/AI_VAULT/store/huggingface/model")
 STATE = Path("D:/AI_VAULT/state")
 LEDGER = STATE / "ledger" / "acquisition-ledger.json"
 LOG = STATE / "logs" / "preserve_execute.log"
-MIN_FREE = 200_000_000_000
+# Default policy floor. The owner may explicitly lower it for real transfers
+# (the repository 200GB figure is a planning reservation, not a disk limit),
+# but a small safety margin is always kept so the volume is never filled.
+MIN_FREE = int(os.environ.get("PRESERVE_MIN_FREE_BYTES", "200000000000"))
 # Tags are only initial screens; any transfer requires an explicit approved manifest.
 # Nonstandard, source-available and restricted licenses require an individual act review.
 PERMISSIVE = {"apache-2.0", "mit", "bsd-2-clause", "bsd-3-clause", "cc0-1.0"}
