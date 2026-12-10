@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-09T22:53:42.854105+00:00",
+  "generated_at": "2026-12-10T13:55:08.307823+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -15,15 +15,15 @@
   },
   "summary": {
     "models_total": 187,
-    "models_verified": 177,
+    "models_verified": 179,
     "models_partial": 0,
     "models_failed": 0,
-    "models_held": 6,
-    "files_verified_total": 2936,
-    "bytes_verified_total": 2671738552126,
-    "minimum_free_bytes_observed": 202869846016,
+    "models_held": 4,
+    "files_verified_total": 2978,
+    "bytes_verified_total": 2674077240540,
+    "minimum_free_bytes_observed": 133295489024,
     "minimum_free_floor_bytes": 200000000000,
-    "free_floor_maintained": true
+    "free_floor_maintained": false
   },
   "models": [
     {
@@ -8345,36 +8345,76 @@
       "revision_sha": "c7c95951e04a87b884a4ad479401b1128c3903bd",
       "source_manifest": "local-discovered/v109-abacusai__Smaug-AI-Image-Detector.json",
       "priority_group": "",
-      "status": "HOLD_CAPACITY_200GB_FLOOR",
+      "status": "VERIFIED",
       "license": "apache-2.0",
       "hold_reason": null,
-      "files_total": 0,
-      "files_verified": 0,
-      "source_bytes": 0,
-      "verification_methods": {},
-      "file_status_counts": {},
-      "weight_files_sha256": [],
-      "started_at": "2026-12-05T04:01:10.142982+00:00",
-      "finished_at": null,
-      "free_bytes_after": null
+      "files_total": 17,
+      "files_verified": 17,
+      "source_bytes": 909819809,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 14,
+        "sha256-vs-publisher": 3
+      },
+      "file_status_counts": {
+        "VERIFIED": 17
+      },
+      "weight_files_sha256": [
+        {
+          "path": "3_Dense/model.safetensors",
+          "sha256": "b09918c3838ef3b9dbd7057b0a8d382eced8fa06363ed62a5f60abe65cc65809"
+        },
+        {
+          "path": "model.safetensors",
+          "sha256": "c5ae3fac7470126f25d2dca2386d8728f7c828fae53e8ac9eb006937821ea006"
+        },
+        {
+          "path": "tokenizer.json",
+          "sha256": "4d777ef5bdc1aa36227abdfb77c3e49e7b9c892d16e1b6bda41c393504828be4"
+        }
+      ],
+      "started_at": "2026-12-10T00:44:44.284430+00:00",
+      "finished_at": "2026-12-10T02:09:41.117109+00:00",
+      "free_bytes_after": 135725699072
     },
     {
       "repo_id": "Horizon-Labs/pii-redactor-small",
       "revision_sha": "d68e6d89698de9bd91c1dadc49d16479024b7213",
       "source_manifest": "local-discovered/v109-Horizon-Labs__pii-redactor-small.json",
       "priority_group": "",
-      "status": "HOLD_CAPACITY_200GB_FLOOR",
+      "status": "VERIFIED",
       "license": "apache-2.0",
       "hold_reason": null,
-      "files_total": 0,
-      "files_verified": 0,
-      "source_bytes": 0,
-      "verification_methods": {},
-      "file_status_counts": {},
-      "weight_files_sha256": [],
-      "started_at": "2026-12-05T04:01:10.752358+00:00",
-      "finished_at": null,
-      "free_bytes_after": null
+      "files_total": 25,
+      "files_verified": 25,
+      "source_bytes": 1428868605,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 21,
+        "sha256-vs-publisher": 4
+      },
+      "file_status_counts": {
+        "VERIFIED": 25
+      },
+      "weight_files_sha256": [
+        {
+          "path": "model.safetensors",
+          "sha256": "026ba83dfd0a7f656d92451fd19d3ce5dcc2c0b27f21fb72c23e4c3f6b37766e"
+        },
+        {
+          "path": "onnx/model.onnx",
+          "sha256": "24bdaf50f5f073a9925e74d1507ced8ae250b99f58561eee981ffc00d6069b91"
+        },
+        {
+          "path": "onnx/model_quantized.onnx",
+          "sha256": "0866ce86f352b1a1149049e87511aa68b1cb87958a3a4fa5ef5f63536d94ffa0"
+        },
+        {
+          "path": "tokenizer.json",
+          "sha256": "ac6fc8196d1db9ef82e68f6088e8d77d711b8c6f07589cec7d9d59c4adfc9a1e"
+        }
+      ],
+      "started_at": "2026-12-10T02:09:41.471985+00:00",
+      "finished_at": "2026-12-10T13:54:07.172285+00:00",
+      "free_bytes_after": 133295489024
     },
     {
       "repo_id": "mistralai/Mistral-Small-4-119B-2603",
