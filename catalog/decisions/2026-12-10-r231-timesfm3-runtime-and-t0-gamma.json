@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "round": "R231-timesfm3",
+  "repo_id": "google/timesfm-3.0-pytorch",
+  "manifest": "manifests/drafts/r231-2026-12-10-timesfm3-source-declared-runtime.candidate.json",
+  "report": "docs/strategy/231-v117-timesfm3-source-declared-runtime.md",
+  "decision": "catalog/decisions/2026-12-10-r231-timesfm3-runtime-and-t0-gamma.json",
+  "regression": "tests/test_r231_timesfm3_runtime.mjs",
+  "base_main_sha": "3e24c95eae99bf920503b77c5d03efe291700e9a",
+  "prior_paths": {
+    "cat": "catalog/effective-portfolio-2026-12-10-v117-r230-brain-runtime.json",
+    "prep": "catalog/preparation/2026-12-10-insurance-bundles-v117-r230-brain-runtime.json",
+    "rd": "catalog/readiness/v117-2026-12-10-r230-brain-runtime-all245-gates.json",
+    "q": "queues/proposed-v117-2026-12-10-r230-brain-runtime.json"
+  },
+  "direct_publisher_sha_matches": 4,
+  "source_declared_dependency_count": 14,
+  "additional_unverified_candidate_count": 9,
+  "candidate_wheel_count": 27,
+  "candidate_wheel_reference_bytes": 155685297,
+  "gross_candidate_reference_bytes": 1478754686,
+  "partial_L3": true,
+  "preservation_completion_level": "L2",
+  "complete_manifest": false,
+  "approval_ready": false,
+  "download_approved": false,
+  "offline_restore_verified": false,
+  "actual_owner_incremental_bytes": null,
+  "reservation_change_bytes": 0,
+  "tests": {
+    "environment": "JavaScript V8 isolate; in-memory JSON static validation",
+    "positive_checks": 8,
+    "negative_cases_rejected": 6,
+    "canonical_active_id_join": true,
+    "receipt_metadata_join": true,
+    "model_executed": false,
+    "owner_files_tested": false
+  },
+  "date_jst": "2026-12-10",
+  "selection_revision": "v117-20261210",
+  "selection_changed": false,
+  "decision_summary": "Maintain owner CONDITIONAL TimesFM3, defer unregistered t0-gamma; preserve all existing decisions and gates.",
+  "comparison": {
+    "repo_id": "theforecastingcompany/t0-gamma",
+    "decision": "DEFER_UNSELECTED",
+    "publisher_url": "https://huggingface.co/theforecastingcompany/t0-gamma",
+    "paper": "https://arxiv.org/abs/2609.24559",
+    "license_declared": "Apache-2.0",
+    "parameters_approx": 256000000,
+    "capability": "multivariate probabilistic forecasting, 21 quantiles, historical and known-future covariates",
+    "requires": "tfc-t0[torch]>=0.6.1; Python>=3.11, torch>=2.4",
+    "publisher_benchmarks": {
+      "gift_eval_crps": {
+        "gamma": 0.4503,
+        "beta": 0.4738,
+        "alpha": 0.4941
+      },
+      "gift_eval_mase": {
+        "gamma": 0.658,
+        "beta": 0.6865,
+        "alpha": 0.724
+      },
+      "fev_skill": {
+        "gamma": 49.4,
+        "beta": 46.65,
+        "alpha": 42.2
+      },
+      "hw_batch_clock_not_confirmed": true
+    },
+    "existing_comparators": [
+      "google/timesfm-3.0-pytorch",
+      "cisco-ai/cisco-time-series-model-1.5",
+      "autogluon/chronos-2",
+      "abel-lab/Simons-297M",
+      "Datadog/Toto-2.0-4m"
+    ],
+    "reason": "Independent publisher and permissive-license comparator; no demonstrated same-condition incremental capability or replacement advantage over owner-retained TimesFM3/CTSM or compact representatives. Do not add merely for better scores than its own earlier family. Fixed source scope, actual capacity, independent benchmark and runtime unresolved."
+  },
+  "policy_observation": {
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/when-does-enforcement-start",
+    "effective": "2026-12-02 transition for Article 50(2) marking/detection and specific new prohibitions; not blanket open-weight restriction",
+    "new_model_specific_takedown_verified": false,
+    "source_license_observation": "TimesFM <=2.5 Apache-2.0; 3.0 separate noncommercial/nonproduction terms; https://github.com/google-research/timesfm",
+    "not_new_change_since_R229": true
+  },
+  "scope": {
+    "direct_count": 4,
+    "direct_bytes": 140188214,
+    "source_declared_dependency_count": 14,
+    "source_declared_dependency_bytes": 14315218,
+    "additional_unverified_candidate_count": 9,
+    "additional_unverified_candidate_bytes": 1181865,
+    "candidate_wheel_count": 27,
+    "candidate_wheel_reference_bytes": 155685297,
+    "excluded_ctsm_reference_count": 4,
+    "excluded_ctsm_reference_bytes": 11570716,
+    "model_reference_bytes": 1322910491,
+    "code_reference_bytes": 158898,
+    "gross_candidate_reference_bytes": 1478754686,
+    "new_unique_wheel_reference_bytes_vs_r222": 0,
+    "complete_dependency_inclusive_bytes": null,
+    "actual_owner_incremental_bytes": null,
+    "peak_staging_bytes": null,
+    "physical_savings_bytes": null
+  },
+  "owner_receipt_reported": {
+    "generated_at": "2026-12-09T22:53:42.854105+00:00",
+    "status": "VERIFIED",
+    "bytes": 1322910491,
+    "local_rehash": false
+  },
+  "physical_download_bytes": 0,
+  "physical_delete": false
+}
