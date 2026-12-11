@@ -2,10 +2,10 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 187 (verified 179, partial 0, failed 0, held 4)
-- Verified files: 2978
-- Verified source bytes: 2674077240540
-- Minimum observed free bytes: 133295489024 (200 GB floor maintained: False)
+- Models: 188 (verified 180, partial 0, failed 0, held 4)
+- Verified files: 3012
+- Verified source bytes: 2729663550087
+- Minimum observed free bytes: 124362403840 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
 | --- | --- | --- | --- | --- |
@@ -185,6 +185,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `fudan-generative-ai/Qwen3.8-27B-REMORY-1.9B` | `5ada60e61d5425012b92a7c2b2796fc0b0f29241` | VERIFIED | 20/20 | mit |
 | `abacusai/Smaug-AI-Image-Detector` | `c7c95951e04a87b884a4ad479401b1128c3903bd` | VERIFIED | 17/17 | apache-2.0 |
 | `Horizon-Labs/pii-redactor-small` | `d68e6d89698de9bd91c1dadc49d16479024b7213` | VERIFIED | 25/25 | apache-2.0 |
+| `RadixArk/DaisyRose-27B` | `64a4ec665091bb0c1931babce4e97e686eef3c5c` | VERIFIED | 34/34 | apache-2.0 |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
