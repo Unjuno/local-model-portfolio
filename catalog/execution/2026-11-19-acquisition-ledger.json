@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-11T12:29:41.563203+00:00",
+  "generated_at": "2026-12-11T14:09:44.644536+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,14 +14,14 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 188,
-    "models_verified": 180,
+    "models_total": 193,
+    "models_verified": 185,
     "models_partial": 0,
     "models_failed": 0,
     "models_held": 4,
-    "files_verified_total": 3012,
-    "bytes_verified_total": 2729663550087,
-    "minimum_free_bytes_observed": 124362403840,
+    "files_verified_total": 3205,
+    "bytes_verified_total": 2800417828810,
+    "minimum_free_bytes_observed": 68341252096,
     "minimum_free_floor_bytes": 200000000000,
     "free_floor_maintained": false
   },
@@ -8438,6 +8438,402 @@
       "started_at": "2026-12-11T12:17:52.095957+00:00",
       "finished_at": "2026-12-11T12:27:53.909399+00:00",
       "free_bytes_after": 124362403840
+    },
+    {
+      "repo_id": "Ceva-IP/DPDFNet",
+      "revision_sha": "dd6818d00f50c836fed43a6243ebe49116de5964",
+      "source_manifest": "local-discovered/v117-Ceva-IP__DPDFNet.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 26,
+      "files_verified": 26,
+      "source_bytes": 302577854,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 2,
+        "sha256-vs-publisher": 24
+      },
+      "file_status_counts": {
+        "VERIFIED": 26
+      },
+      "weight_files_sha256": [
+        {
+          "path": "baseline.tflite",
+          "sha256": "cc92c5e51781e3916ca8666e4cbdf031bffea4c095e7a4a474bf27283125b53a"
+        },
+        {
+          "path": "checkpoints/baseline.pth",
+          "sha256": "2946fb28c186b15c10fa0945edec83fdafaacac8503c3cf3ad2354a8c79a28e5"
+        },
+        {
+          "path": "checkpoints/dpdfnet2.pth",
+          "sha256": "96dc1e4a1c7a2c792189ee3638613ac27d8254ea2934a8ea204fc970a8ea61a5"
+        },
+        {
+          "path": "checkpoints/dpdfnet2_48khz_hr.pth",
+          "sha256": "f4eb984dc80d66d6e417a8d6ad8855b4fd0b559452db1e68950f028234109d5c"
+        },
+        {
+          "path": "checkpoints/dpdfnet2_8khz.pth",
+          "sha256": "30a881b16ec63403c9aa61687becafc33196739195195033fc2443a8df230cbf"
+        },
+        {
+          "path": "checkpoints/dpdfnet4.pth",
+          "sha256": "782f617c5d7388a857a7e2614e8151f868bff3b87dd4a7e5c414beb88aa13853"
+        },
+        {
+          "path": "checkpoints/dpdfnet8.pth",
+          "sha256": "34b8c6b010f46e41286c382269f88fbc6715a393de0c76a3312972dbb948e125"
+        },
+        {
+          "path": "checkpoints/dpdfnet8_48khz_hr.pth",
+          "sha256": "7ade8f393e6b845a7f7e8e42b6c7cf169f6821e8489faf8f7fe0792b30482abe"
+        },
+        {
+          "path": "checkpoints/dpdfnet8_8khz.pth",
+          "sha256": "73344e00468223d656a0c419b7b39cedc5db6cfd1acfe0ece84dae04e2f1f1c9"
+        },
+        {
+          "path": "dpdfnet2.tflite",
+          "sha256": "5dc04b92bb9e8d3365772d5fb221b0dba7a3f1f643171c7c09931a71bd0177de"
+        },
+        {
+          "path": "dpdfnet2_48khz_hr.tflite",
+          "sha256": "515ee352986e74149819bc829dd82c507b926d6edcde08fe4ef27cfc60c8957a"
+        },
+        {
+          "path": "dpdfnet2_8khz.tflite",
+          "sha256": "4a9f9ec357420b0366263f1439e894c9328e50d352dd47a910723da4b0dbb1f5"
+        },
+        {
+          "path": "dpdfnet4.tflite",
+          "sha256": "d544a0f9e65180b0f67d1442cb9d33cec33347076dc427af97a461a75dd19c06"
+        },
+        {
+          "path": "dpdfnet8.tflite",
+          "sha256": "c7e07d2aac73b451a0d6cda6daf2a6194a1ec0e9e597ee86e2ecfc1356b6d6e1"
+        },
+        {
+          "path": "dpdfnet8_48khz_hr.tflite",
+          "sha256": "3a28291a00b359592eaf6e853f49344eb6aac23dc992739de28da0f9face44c3"
+        },
+        {
+          "path": "dpdfnet8_8khz.tflite",
+          "sha256": "95ecd5e82872f1e81eb74a6328ffa548b3851d1b29c5157c9e4969d0a6cfbb2b"
+        },
+        {
+          "path": "onnx/baseline.onnx",
+          "sha256": "371d26182aff0e1e0d31354e24c81f79cd57458f5a7dd003fc10a7ebf64255e0"
+        },
+        {
+          "path": "onnx/dpdfnet2.onnx",
+          "sha256": "4f0ee28935b4a32abecc717d745416976565834d839601acf43031094b4dc94c"
+        },
+        {
+          "path": "onnx/dpdfnet2_48khz_hr.onnx",
+          "sha256": "7f0575a5cec0ba4ffd8f8bd657e06d007e4ccdd955d76faab922b9d3291dc14b"
+        },
+        {
+          "path": "onnx/dpdfnet2_8khz.onnx",
+          "sha256": "6218f1dbd6e4bac5768c63b7d899fe7b84b3788f2a35c4e246d4ab0946165c5d"
+        },
+        {
+          "path": "onnx/dpdfnet4.onnx",
+          "sha256": "42a386d3601922f474c4309927e1f471cce422e9bd8e3fd3967bb943bac36c01"
+        },
+        {
+          "path": "onnx/dpdfnet8.onnx",
+          "sha256": "899d4f23f3ff86edbffa8c537e4bcbdc49da1b4e84e0ef390611e0604a3b26cb"
+        },
+        {
+          "path": "onnx/dpdfnet8_48khz_hr.onnx",
+          "sha256": "7b3afbb260a08fe9af3d16e3bda992971be1e7e951d1dee7c2d235f5c43f5631"
+        },
+        {
+          "path": "onnx/dpdfnet8_8khz.onnx",
+          "sha256": "c061bcc56b803fa2fa97d448a45db6d966f7d17aff1304e464455d748745ea62"
+        }
+      ],
+      "started_at": "2026-12-11T12:42:19.099855+00:00",
+      "finished_at": "2026-12-11T12:43:46.649472+00:00",
+      "free_bytes_after": 135265390592
+    },
+    {
+      "repo_id": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+      "revision_sha": "9f341de24bfb00180f1b847274256e9b65a3a32e",
+      "source_manifest": "local-discovered/v117-microsoft__BiomedCLIP-PubMedBERT_256-vit_base_patch16_224.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "mit",
+      "hold_reason": null,
+      "files_total": 20,
+      "files_verified": 20,
+      "source_bytes": 789399849,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 19,
+        "sha256-vs-publisher": 1
+      },
+      "file_status_counts": {
+        "VERIFIED": 20
+      },
+      "weight_files_sha256": [
+        {
+          "path": "open_clip_pytorch_model.bin",
+          "sha256": "52cc993c5c5ff962bd0c60931874bc001e7e9b41666a385530f4a036294576be"
+        }
+      ],
+      "started_at": "2026-12-11T12:43:47.044088+00:00",
+      "finished_at": "2026-12-11T12:45:01.462250+00:00",
+      "free_bytes_after": 134475931648
+    },
+    {
+      "repo_id": "incoai/Inkling-2-Mini-DFlash2",
+      "revision_sha": "4f9088ea66c21f2b99ed657d1941c306b03e84d2",
+      "source_manifest": "local-discovered/v117-incoai__Inkling-2-Mini-DFlash2.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 6,
+      "files_verified": 6,
+      "source_bytes": 990278829,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 4,
+        "sha256-vs-publisher": 2
+      },
+      "file_status_counts": {
+        "VERIFIED": 6
+      },
+      "weight_files_sha256": [
+        {
+          "path": "assets/dflash2-figure.png",
+          "sha256": "6d8dcc9a9472bddb644c881fe83050b5343d09bf5ffb0912e5598e55fe671e99"
+        },
+        {
+          "path": "model.safetensors",
+          "sha256": "217980ab00d116693fa5946df7bbfd967caf5fac1f529afd541fbd470ddb54ee"
+        }
+      ],
+      "started_at": "2026-12-11T12:45:01.756455+00:00",
+      "finished_at": "2026-12-11T12:46:29.445708+00:00",
+      "free_bytes_after": 133485621248
+    },
+    {
+      "repo_id": "Nanbeige/Nanbeige4.3-3B",
+      "revision_sha": "2840e39d4ab71e0b7fc34c9ee2b3acfcae134a12",
+      "source_manifest": "local-discovered/v117-Nanbeige__Nanbeige4.3-3B.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 18,
+      "files_verified": 18,
+      "source_bytes": 8362019582,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 11,
+        "sha256-vs-publisher": 7
+      },
+      "file_status_counts": {
+        "VERIFIED": 18
+      },
+      "weight_files_sha256": [
+        {
+          "path": "figures/logo_nanbeige.png",
+          "sha256": "c1bb2a0ff847de0df7d26542af510bccbdae16c16ab34f08553b4d0b05dac260"
+        },
+        {
+          "path": "figures/nanbeige43_3b_home_figure_2x4.png",
+          "sha256": "8394bd5e6edb7dbfbb72cc63c5386e78cf05b8aa9815ba94e76606184d869cb8"
+        },
+        {
+          "path": "model-00001-of-00002.safetensors",
+          "sha256": "77c7bb12fccd97c6a8df862029a2433519b4d183222450f8f0627dcd7420fe5f"
+        },
+        {
+          "path": "model-00002-of-00002.safetensors",
+          "sha256": "eb7d0fdba95d4491c6da9473099b5143964d398a0c68510def3ac0c3027b2405"
+        },
+        {
+          "path": "report.pdf",
+          "sha256": "3654c6dc153eb8ee2be0d650ed461eac78939e4a771810312e4a47f839a4c667"
+        },
+        {
+          "path": "tokenizer.json",
+          "sha256": "1d858a0fc007f22af6ae18bfa1ae52d30e398aa9cd1ea06e7777176869346a3f"
+        },
+        {
+          "path": "tokenizer.model",
+          "sha256": "fb41d04798b714520a9b075727b0226538b7330254299062742c50ec8374bc36"
+        }
+      ],
+      "started_at": "2026-12-11T12:46:29.738936+00:00",
+      "finished_at": "2026-12-11T12:58:52.338268+00:00",
+      "free_bytes_after": 125123551232
+    },
+    {
+      "repo_id": "adventists-ai/Sophon-Realtime-v2-29B",
+      "revision_sha": "4bef90167c658d7bcf6f038ea04c998ce3d5b755",
+      "source_manifest": "local-discovered/v117-adventists-ai__Sophon-Realtime-v2-29B.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 123,
+      "files_verified": 123,
+      "source_bytes": 60310002609,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 88,
+        "sha256-vs-publisher": 35
+      },
+      "file_status_counts": {
+        "VERIFIED": 123
+      },
+      "weight_files_sha256": [
+        {
+          "path": "adapters/identity/adapter_model.safetensors",
+          "sha256": "05c40e2aabb61760933ebf4365fff9d3e5557797a705ee87cf8c63871373e93f"
+        },
+        {
+          "path": "assets/Sophon-Realtime-v2_demo_en.mp4",
+          "sha256": "3bf568c86a820db9c8f0d9acb82cdf5a860d3b30c5ceb67b026543dd35b4a4d1"
+        },
+        {
+          "path": "assets/Sophon-Realtime-v2_demo_zh.mp4",
+          "sha256": "4d00ad0d976a139c63ac555f16db965798568d76248c8081b691fa198603c77a"
+        },
+        {
+          "path": "assets/card/banner_v2_en.png",
+          "sha256": "b8d9b5e62cf909398bf259e43237375d0e28f29b976e0d61d8e6a25ab0f0b6cb"
+        },
+        {
+          "path": "assets/card/bba_en.png",
+          "sha256": "620d9afcbf14fa856fa65c88487f0e4ed725db100d30328210c0763926ed1352"
+        },
+        {
+          "path": "assets/card/demo_poster_en.png",
+          "sha256": "8a8c7bf48835d43c7d2e166af60303fdf05632c5a75c3e3e0e125006ff62fe10"
+        },
+        {
+          "path": "assets/card/think_demo.gif",
+          "sha256": "6f18234e8a05d1bde327ec9b7962d6baacae40e2a338e2e9384443d1342ac147"
+        },
+        {
+          "path": "assets/card/v1v2_en.png",
+          "sha256": "bb41f94f7df39fd58474aa3467ddcda51172145a09c08f29a4a0420ecc9ce1c7"
+        },
+        {
+          "path": "assets/card/vision_demo_en.png",
+          "sha256": "7f1f031528aae6cee3e622eff021f16682ce6a092e7ef5534a3466699353cb7b"
+        },
+        {
+          "path": "assets/how/arch_en.png",
+          "sha256": "a59509c7a401068b89d1ad1a8a8eaf096da030aec4d48396b1de281d388effa3"
+        },
+        {
+          "path": "assets/how/controlled_en.png",
+          "sha256": "4489c7fd48e3d31489897f2e26e90907c47cf12f0d186bb01b02082f36f526e7"
+        },
+        {
+          "path": "assets/how/finetune_en.png",
+          "sha256": "2762209cc13d6f7cd98e4b5d683b16c60f857773e68d623b086e5a819118c435"
+        },
+        {
+          "path": "assets/how/pacing_en.png",
+          "sha256": "8d7ecbbc1a64df55d0230930829d5df711ac3881f579acd5c7c6ee1fbcc5b896"
+        },
+        {
+          "path": "assets/how/road_en.png",
+          "sha256": "8ffa0247aeb9e4b981fb12737f55e4d0723e83d0fc8cf28877e3d3f5427e173c"
+        },
+        {
+          "path": "assets/how/timeline_en.png",
+          "sha256": "a6d5ce16d2ea9ec0da57c4a5310895e1774ce66b23674cc114d047f9146f844d"
+        },
+        {
+          "path": "live/sophon_live_v2/silero_vad.onnx",
+          "sha256": "1a153a22f4509e292a94e67d6f9b85e8deb25b4988682b7e174c65279d8788e3"
+        },
+        {
+          "path": "minimal/qwen_tts/core/tokenizer_25hz/vq/assets/mel_filters.npz",
+          "sha256": "7450ae70723a5ef9d341e3cee628c7cb0177f36ce42c44b7ed2bf3325f0f6d4c"
+        },
+        {
+          "path": "talker/model.safetensors",
+          "sha256": "91d1add98094bbb480b147e166aee385bfefe585a0ff419c3cabc9279cc3b816"
+        },
+        {
+          "path": "talker/speech_tokenizer/model.safetensors",
+          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+        },
+        {
+          "path": "thinker/model-00001-of-00014.safetensors",
+          "sha256": "88d0d9ce0599143e41f5b8ec29348c248bbe5facf31b5984eb0bc7744b1439e7"
+        },
+        {
+          "path": "thinker/model-00002-of-00014.safetensors",
+          "sha256": "04f3385c140d42c40582346334eed9d9b0f11030149fdf3c2ed698c8c3d481cc"
+        },
+        {
+          "path": "thinker/model-00003-of-00014.safetensors",
+          "sha256": "813631b21a0ac5a6c9551312a9fc97180d7c35fb407aaab46383bd0215f3ee9c"
+        },
+        {
+          "path": "thinker/model-00004-of-00014.safetensors",
+          "sha256": "0b7f1bd4577e793561eb2583037903518fc216d84e12c3d6cef3027033fd92e3"
+        },
+        {
+          "path": "thinker/model-00005-of-00014.safetensors",
+          "sha256": "99d86dbc7e77ac89d3cdca641e870620255061901718b1588c5ae28833d30fea"
+        },
+        {
+          "path": "thinker/model-00006-of-00014.safetensors",
+          "sha256": "911e1e798d8f2aed51641015a069eb71fb0d700453f753d475461b5ebb806cd2"
+        },
+        {
+          "path": "thinker/model-00007-of-00014.safetensors",
+          "sha256": "dea0e31accd6b5ee831e5a2e93dac4649151fa2c1eec8f58c079f750deb61e4f"
+        },
+        {
+          "path": "thinker/model-00008-of-00014.safetensors",
+          "sha256": "f10abbf792103957497d8d19780c73caf9d2ad59f056301512993d38bce7c536"
+        },
+        {
+          "path": "thinker/model-00009-of-00014.safetensors",
+          "sha256": "cda3d2190a0eb5b3bdfd632a2a71603a411e26608c8d8f6025f4fcedede6cc09"
+        },
+        {
+          "path": "thinker/model-00010-of-00014.safetensors",
+          "sha256": "7efc32166d4858ce46e7ff527575587ef67e88cad0926ff4b837879daa5c30bf"
+        },
+        {
+          "path": "thinker/model-00011-of-00014.safetensors",
+          "sha256": "47a0873ab30121e466324fecef1a27ddcddd8fdcfed29661e0ac1ad4b6a0dbb3"
+        },
+        {
+          "path": "thinker/model-00012-of-00014.safetensors",
+          "sha256": "225a1e93a9327726e8e9b20978db05ce0d049189de516aeb76f6dac3f6101b68"
+        },
+        {
+          "path": "thinker/model-00013-of-00014.safetensors",
+          "sha256": "d3f63e06ebf8f1bbc8d526350b9bb6066e8db5182dd7974a95360c2d78f0b1e4"
+        },
+        {
+          "path": "thinker/model-00014-of-00014.safetensors",
+          "sha256": "33f0ddc6179d25bc3103cb74440c2bf6d0e539ede00fe7fae67e688c2b13260e"
+        },
+        {
+          "path": "thinker/tokenizer.json",
+          "sha256": "390be1b2ce64c56acc60e5c0ae980b30405b0587b608cc41cf795d5d7822c3a6"
+        },
+        {
+          "path": "vision/visual.safetensors",
+          "sha256": "d7defc90994f7bbc58a8feb8d3c4144895babb434a9be9f47e88ae3646e1df33"
+        }
+      ],
+      "started_at": "2026-12-11T12:58:52.728364+00:00",
+      "finished_at": "2026-12-11T14:09:02.806515+00:00",
+      "free_bytes_after": 68341252096
     },
     {
       "repo_id": "mistralai/Mistral-Small-4-119B-2603",

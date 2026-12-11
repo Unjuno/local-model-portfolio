@@ -2,10 +2,10 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 188 (verified 180, partial 0, failed 0, held 4)
-- Verified files: 3012
-- Verified source bytes: 2729663550087
-- Minimum observed free bytes: 124362403840 (200 GB floor maintained: False)
+- Models: 193 (verified 185, partial 0, failed 0, held 4)
+- Verified files: 3205
+- Verified source bytes: 2800417828810
+- Minimum observed free bytes: 68341252096 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
 | --- | --- | --- | --- | --- |
@@ -186,6 +186,11 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `abacusai/Smaug-AI-Image-Detector` | `c7c95951e04a87b884a4ad479401b1128c3903bd` | VERIFIED | 17/17 | apache-2.0 |
 | `Horizon-Labs/pii-redactor-small` | `d68e6d89698de9bd91c1dadc49d16479024b7213` | VERIFIED | 25/25 | apache-2.0 |
 | `RadixArk/DaisyRose-27B` | `64a4ec665091bb0c1931babce4e97e686eef3c5c` | VERIFIED | 34/34 | apache-2.0 |
+| `Ceva-IP/DPDFNet` | `dd6818d00f50c836fed43a6243ebe49116de5964` | VERIFIED | 26/26 | apache-2.0 |
+| `microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224` | `9f341de24bfb00180f1b847274256e9b65a3a32e` | VERIFIED | 20/20 | mit |
+| `incoai/Inkling-2-Mini-DFlash2` | `4f9088ea66c21f2b99ed657d1941c306b03e84d2` | VERIFIED | 6/6 | apache-2.0 |
+| `Nanbeige/Nanbeige4.3-3B` | `2840e39d4ab71e0b7fc34c9ee2b3acfcae134a12` | VERIFIED | 18/18 | apache-2.0 |
+| `adventists-ai/Sophon-Realtime-v2-29B` | `4bef90167c658d7bcf6f038ea04c998ce3d5b755` | VERIFIED | 123/123 | apache-2.0 |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
