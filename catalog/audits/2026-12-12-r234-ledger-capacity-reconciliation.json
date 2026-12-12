@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "round": "R234-ledger-capacity-reconciliation",
+  "date_jst": "2026-12-12",
+  "base_main_sha": "43ec747d044ac5dfecb973e46d9701c1867e9ef5",
+  "inputs": {
+    "catalog": {
+      "path": "catalog/effective-portfolio-2026-12-10-v117-r233-timesfm3-wheel-closure.json",
+      "blob_sha": "6439350bf83d9b1736b0166b0b56eba992629d91"
+    },
+    "ledger": {
+      "path": "catalog/execution/2026-11-19-acquisition-ledger.json",
+      "blob_sha": "e8926bb405882220eb6427329443597baf0bf7c6"
+    },
+    "preparation": {
+      "path": "catalog/preparation/2026-12-10-insurance-bundles-v117-r233-timesfm3-wheel-closure.json",
+      "blob_sha": "67172c6500013a50587276370c2f99d039aeeee3"
+    },
+    "readiness": {
+      "path": "catalog/readiness/v117-2026-12-10-r233-timesfm3-wheel-closure-all245-gates.json",
+      "blob_sha": "38c50e9c8b7d8059681636f65122e18d5e08adda"
+    },
+    "approved": {
+      "path": "queues/approved.json",
+      "blob_sha": "df0e369abda4b765533e0af3921c54a5cb164787"
+    },
+    "owner_contract": {
+      "path": "catalog/decisions/2026-12-10-owner-selection-contract-v116.json",
+      "blob_sha": "8a2bb448d0c8464d6af63e4e865075c45b0c72bc"
+    }
+  },
+  "catalog_revision": "v117-20261210",
+  "ledger_generated_at": "2026-12-11T14:09:44.644536+00:00",
+  "tracked": 318,
+  "active": 245,
+  "active_models": 227,
+  "active_datasets": 18,
+  "receipt_status_counts": {
+    "VERIFIED": 185,
+    "HOLD_GATED_OR_PRIVATE": 1,
+    "HOLD_RIGHTS_UNCLEAR": 3,
+    "EXCLUDED_BY_OWNER": 4
+  },
+  "verified_receipt_groups": {
+    "conditional": {
+      "receipts": 117,
+      "source_bytes": 1248889145133,
+      "files": 2067
+    },
+    "select": {
+      "receipts": 43,
+      "source_bytes": 1358095818731,
+      "files": 681
+    },
+    "excluded": {
+      "receipts": 9,
+      "source_bytes": 65055650028,
+      "files": 128
+    },
+    "unmatched": {
+      "receipts": 16,
+      "source_bytes": 128377214918,
+      "files": 329
+    }
+  },
+  "active_model_receipt_statuses": {
+    "HOLD_GATED_OR_PRIVATE": 1,
+    "VERIFIED": 160,
+    "NO_REPORT": 63,
+    "HOLD_RIGHTS_UNCLEAR": 3
+  },
+  "active_verified_identity_match_count": 160,
+  "active_verified_pinned_revision_match": 2,
+  "active_verified_observed_revision_match": 127,
+  "active_verified_neither_revision_match": 33,
+  "active_verified_either_revision_match": 127,
+  "reported_files": 3205,
+  "reported_bytes": 2800417828810,
+  "hash_reference_count": 1163,
+  "distinct_hash_reference_count": 1126,
+  "historical_capacity": {
+    "minimum_free_bytes": 68341252096,
+    "floor_bytes": 200000000000,
+    "shortfall_bytes": 131658747904,
+    "samples_below_floor": 8,
+    "latest_dated_sample": {
+      "finished_at": "2026-12-11T14:09:02.806515+00:00",
+      "free_bytes_after": 68341252096
+    },
+    "all_samples_dated": true,
+    "free_floor_maintained": false,
+    "current_free_bytes": null,
+    "physical_savings_bytes": null,
+    "actual_archive_bytes": null,
+    "acquisition_gate": "STOP_PENDING_FRESH_OWNER_CAPACITY_AND_APPROVAL"
+  },
+  "selection_checks": {
+    "required_active": 45,
+    "required_excluded": 24,
+    "forbidden_active": 15,
+    "prep_and_readiness_active_sets_match": true,
+    "approved_entries": 0
+  },
+  "full_offline_restore_verified": 0,
+  "owner_disk_rehashed": false,
+  "model_execution_authorized": false,
+  "download_approved": false,
+  "deletion_authorized": false,
+  "tests": {
+    "environment": "JavaScript V8 isolate; same function as committed script, in-memory snapshot and synthetic fixtures",
+    "passed": 13,
+    "cases": [
+      "historic floor breach not current capacity",
+      "matching receipt not restore",
+      "duplicate receipt",
+      "duplicate catalog",
+      "missing readiness",
+      "approval entry present",
+      "owner decision mismatch",
+      "incorrect summary",
+      "invalid verified receipt",
+      "incorrect historic floor summary",
+      "invalid free bytes",
+      "catalog approval",
+      "real snapshot"
+    ],
+    "standalone_node_not_run": true
+  },
+  "limitations": [
+    "Exact repo-id join is not an alias resolution or local receipt rehash.",
+    "Revision equality is metadata only; neither match is not proof of corruption.",
+    "Weight hash reference cardinality has no byte-size or disk-allocation evidence; not physical dedup savings.",
+    "Ledger minimum and latest dated sample are historical, not current owner capacity.",
+    "Owner contract profile, dependency-only and version-restriction semantics not reaudited; selection files unchanged.",
+    "No model weights, dependencies, local files, or offline runtime tested."
+  ]
+}
