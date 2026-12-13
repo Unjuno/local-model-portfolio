@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "round": "R237-universal-brain-direct-closure",
+  "date_jst": "2026-12-13",
+  "base_main_sha": "729fd1e525594b69760b3ebc8bd004dee0ad6715",
+  "repo_id": "facebook/universal-brain-base",
+  "decision": "KEEP_OWNER_CONDITIONAL; COMPLETE DIRECT ROOT REFERENCE SCOPE ONLY",
+  "manifest": "manifests/drafts/r237-2026-12-13-universal-brain-direct-closure.candidate.json",
+  "previous": "manifests/drafts/r230-2026-12-10-universal-brain-direct-runtime.candidate.json",
+  "summary": {
+    "direct_runtime_requirement_count": 8,
+    "direct_runtime_references_pinned": 8,
+    "direct_build_requirement_count": 1,
+    "direct_build_references_pinned": 1,
+    "direct_wheel_reference_count": 9,
+    "direct_wheel_reference_bytes": 15331058,
+    "previous_direct_wheel_reference_bytes": 2491935,
+    "new_direct_reference_bytes": 12839123,
+    "shared_pool_reference_count": 3,
+    "shared_pool_reference_bytes": 1110914,
+    "new_reference_bytes_vs_r230_excluding_existing_pool": 11728209,
+    "model_and_full_official_code_reference_bytes": 529586425,
+    "gross_known_reference_bytes": 544917483,
+    "complete_dependency_inclusive_bytes": null,
+    "actual_owner_incremental_bytes": null,
+    "physical_savings_bytes": null,
+    "peak_staging_bytes": null
+  },
+  "source_research": [
+    {
+      "repo_id": "facebook/universal-brain-xtiny",
+      "revision": "7efc94d6b562e96b2ac4f0c1746153bc999e8488",
+      "url": "https://huggingface.co/facebook/universal-brain-xtiny",
+      "stored_f32_elements": 46131310,
+      "source_repo_bytes": 184608655,
+      "gated": false,
+      "license": "cc-by-nc-4.0",
+      "decision": "RESEARCH_ONLY_NOT_ADOPTED",
+      "reason": "Distinct smaller learned state, same five-modality role; no matched evaluation proving additional value over owner-selected Base."
+    },
+    {
+      "repo_id": "facebook/universal-brain-tiny",
+      "revision": "ff11aae548ba58e318f041e2aed581ee69f85383",
+      "url": "https://huggingface.co/facebook/universal-brain-tiny",
+      "stored_f32_elements": 49957568,
+      "source_repo_bytes": 199919759,
+      "gated": false,
+      "license": "cc-by-nc-4.0",
+      "decision": "RESEARCH_ONLY_NOT_ADOPTED",
+      "reason": "Same role; no matched quality/runtime proof."
+    }
+  ],
+  "regulation_review": {
+    "law": "EU Regulation 2026/1744 in force 2026-07-27",
+    "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1744",
+    "timeline": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+    "finding": "Applicable synthetic-content marking transition 2026-12-02; high-risk Annex III 2027-12-02, products 2028-08-02; not a general ban on private archives or evidence of model-specific withdrawal."
+  },
+  "tests": {
+    "environment": "V8 JavaScript static validation of actual snapshots",
+    "positive": 1,
+    "negative_rejected": 9,
+    "unrelated_rows_unchanged": true,
+    "selection_capacity_unchanged": true,
+    "full_ci_run": false,
+    "owner_file_tests_run": false,
+    "model_execution": false,
+    "rebased_from_concurrent_main": "729fd1e525594b69760b3ebc8bd004dee0ad6715",
+    "rebased_positive": 1,
+    "rebased_negative_rejected": 9,
+    "prior_round_R236_preserved": true
+  },
+  "owner_device": "Connected Linux aarch64 Python 3.12.3, owner Windows archive not accessible",
+  "owner_actual_free_bytes": null,
+  "physical_download_bytes": 0,
+  "physical_savings_bytes": null,
+  "selection_changes": 0,
+  "approval_added": 0,
+  "reservation_change_bytes": 0
+}
