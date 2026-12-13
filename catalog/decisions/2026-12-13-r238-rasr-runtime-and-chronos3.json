@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "round": "R238-rasr-linux-cpu-lock",
+  "date_jst": "2026-12-13",
+  "base_main_sha": "78d1ac0e7f4bc57da86e98108acf8855eed14352",
+  "catalog_revision": "v117-20261210",
+  "selection_changed": false,
+  "decisions": [
+    {
+      "repo_id": "davidotte/RASR-94M-S",
+      "decision": "MAINTAIN_CONDITIONAL",
+      "reason": "Scientific symbolic regression has distinct equation recovery capability; fixed Linux CPU runtime reference advances partial L3; Windows Triton gap and all owner gates remain."
+    },
+    {
+      "repo_id": "amazon/chronos-3-tiny",
+      "decision": "NOT_ADOPTED_RESEARCH_ONLY",
+      "reason": "Publisher reports 25M parameters and forecasting gains; incremental utility against retained TimesFM3 and Cisco has not been established, optional text conditioning introduces additional encoder/translation dependencies. Chronos-2 owner exclusion unchanged.",
+      "sources": [
+        "https://huggingface.co/amazon/chronos-3-tiny",
+        "https://huggingface.co/amazon/chronos-3-mini"
+      ]
+    }
+  ],
+  "regulatory": {
+    "fact": "EU GPAI provider obligations began applying 2025-08-02; general AI Act application 2026-08-02 with exceptions. This does not establish a blanket personal local-model archive ban.",
+    "model_specific_withdrawal": "Not verified for reviewed models.",
+    "sources": [
+      "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers"
+    ]
+  },
+  "prior": {
+    "catalog": "catalog/effective-portfolio-2026-12-13-v117-r237-brain-direct-closure.json",
+    "preparation": "catalog/preparation/2026-12-13-insurance-bundles-v117-r237-brain-direct-closure.json",
+    "readiness": "catalog/readiness/v117-2026-12-13-r237-brain-direct-closure-all245-gates.json",
+    "queue": "queues/proposed-v117-2026-12-13-r237-brain-direct-closure.json"
+  },
+  "manifest": "manifests/drafts/r238-2026-12-13-rasr-linux-cpu-lock-reference.candidate.json",
+  "metadata_tests": {
+    "result": "PASS",
+    "scope": "fixed-target marker and wheel-tag checks, exact lock blob, two target graph projections and PyPI SimpliPy release metadata",
+    "assertions_include": [
+      "Linux no missing wheel",
+      "Windows missing Triton only",
+      "CPU torch version",
+      "SimpliPy SHA and release metadata",
+      "fsspec http extra",
+      "unique wheel hashes",
+      "no CUDA wheels",
+      "platform and glibc tag rejection",
+      "older abi3 support",
+      "reject unsupported marker AST"
+    ]
+  },
+  "physical_downloads": 0,
+  "model_executions": 0,
+  "physical_deletions": 0,
+  "approval_added": 0,
+  "static_regression": {
+    "result": "PASS",
+    "checks": [
+      "Linux graph dimensions",
+      "reference byte sum",
+      "unique SHA and positive size",
+      "executed Python checks",
+      "Windows gap",
+      "reference union arithmetic",
+      "coverage",
+      "unique target",
+      "selection and parameter gate",
+      "approval queue closed",
+      "all non-target rows unchanged",
+      "capacity and reservations unchanged",
+      "no acquisition authorization added",
+      "current references agree",
+      "typed identities unique"
+    ],
+    "execution": "V8 on exact base and candidate JSON before commit"
+  }
+}
