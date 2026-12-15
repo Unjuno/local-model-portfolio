@@ -1,3 +1,15 @@
+# 現行 v117 / R239：最新版調査とNanbeigeソース・取得報告の統合（2026-12-15 JST）
+
+正式状態は [catalog/CURRENT.json](catalog/CURRENT.json)。318登録・245有効（SELECT 51 / CONDITIONAL 194）、採否変更なし。主要7系統と専門4候補を一次資料で確認し、調査した範囲では12月13日以降の新しい重み版を確認しなかった。全318資産の最新性を保証する調査ではない。
+
+既存採用Nanbeige4.3-3Bについて、現行revisionが既取得報告と一致することを確認し、19ファイル・8,362,019,582 Bの配布元参照と7件のLFS SHA照合を追加。カタログの未固定ソース・取得未報告という不整合を訂正した。現物再ハッシュ・オフライン復元・取得承認には読み替えない。配布元19ファイルと取得台帳18ファイルの差は未解決として保持。
+
+TimesFM3は重みを維持し、ソースversion 3.0.2と既存固定コードとの差を要審査として記録。ライブラリの最新版とチェックポイント互換性を分離した。所有者の確定採否・4 TB計画・200 GB空き条件・空の承認キューを維持する。
+
+[調査・技術保全報告](docs/strategy/239-v117-latest-source-and-nanbeige-reconciliation.md) ／ [固定参照マニフェスト](manifests/drafts/r239-2026-12-15-nanbeige-source-reconciliation.candidate.json) ／ [更新判断・一次資料](catalog/research/2026-12-15-r239-upstream-review.json)。以下の版別記録は履歴。
+
+---
+
 # v113 / R225：反映漏れと選定方針の訂正（2026-12-09 JST）
 
 正式状態は [catalog/CURRENT.json](catalog/CURRENT.json) を参照する。`owner_selection_contract_path` の [採否拘束記録](catalog/decisions/2026-12-09-owner-selection-contract.json) に沿い、ユーザーが決めた追加・維持・除外をカタログと候補キュー・依存準備・アクセス・readinessへ同じrevisionで統合する。判断記録だけを追加して完了にせず、現行表のID集合・採否・参照先を検証する。後日のアシスタント推奨だけで確定判断を逆転させない。

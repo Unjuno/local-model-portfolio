@@ -1,0 +1,950 @@
+{
+  "schema_version": 1,
+  "round": "R239-source-reconciliation",
+  "checked_on_jst": "2026-12-15",
+  "base_main_sha": "487c57689afdf024d651b9441655898c6579b6ce",
+  "priority_window": {
+    "start_jst": "2026-12-13",
+    "end_jst": "2026-12-15",
+    "calendar_day_difference": 2
+  },
+  "scope": {
+    "primary_model_repositories": 7,
+    "portfolio_tracked": 318,
+    "whole_portfolio_freshness_claimed": false
+  },
+  "primary_models": [
+    {
+      "repo_id": "Qwen/Qwen4-35B-A3B",
+      "publisher_api_url": "https://huggingface.co/api/models/Qwen/Qwen4-35B-A3B",
+      "checked_on_jst": "2026-12-15",
+      "observed_revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+      "publisher_last_modified_utc": "2026-12-08T06:25:25.000Z",
+      "previous_catalog_revision_observed": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+      "hub_gated": false,
+      "private": false,
+      "publisher_license_tag": "apache-2.0",
+      "selected_model_decision_unchanged": true,
+      "automatically_replaces_selected_revision": false,
+      "decision": "KEEP_CURRENT",
+      "new_learned_state_verified": false
+    },
+    {
+      "repo_id": "thinkingmachines/Inkling-2-Mini",
+      "publisher_api_url": "https://huggingface.co/api/models/thinkingmachines/Inkling-2-Mini",
+      "checked_on_jst": "2026-12-15",
+      "observed_revision": "5703cc202c340ac1bfcaa761345d5fd4cfc1d21c",
+      "publisher_last_modified_utc": "2026-12-11T22:01:41.000Z",
+      "previous_catalog_revision_observed": "1fb4134b9a74f9681054f4ef82e4bf1f458a2337",
+      "hub_gated": false,
+      "private": false,
+      "publisher_license_tag": "apache-2.0",
+      "selected_model_decision_unchanged": true,
+      "automatically_replaces_selected_revision": false,
+      "decision": "KEEP_SELECTED_SOURCE_RECORD_UPSTREAM_METADATA_DRIFT",
+      "change_scope": "Latest commit links the base model in card metadata; no weight replacement authorized",
+      "new_learned_state_verified": false
+    },
+    {
+      "repo_id": "incoai/Inkling-2-Mini-DFlash2",
+      "publisher_api_url": "https://huggingface.co/api/models/incoai/Inkling-2-Mini-DFlash2",
+      "checked_on_jst": "2026-12-15",
+      "observed_revision": "4f9088ea66c21f2b99ed657d1941c306b03e84d2",
+      "publisher_last_modified_utc": "2026-11-24T00:53:30.000Z",
+      "previous_catalog_revision_observed": "4f9088ea66c21f2b99ed657d1941c306b03e84d2",
+      "hub_gated": false,
+      "private": false,
+      "publisher_license_tag": "apache-2.0",
+      "selected_model_decision_unchanged": true,
+      "automatically_replaces_selected_revision": false,
+      "decision": "KEEP_CURRENT",
+      "new_learned_state_verified": false
+    },
+    {
+      "repo_id": "facebook/universal-brain-base",
+      "publisher_api_url": "https://huggingface.co/api/models/facebook/universal-brain-base",
+      "checked_on_jst": "2026-12-15",
+      "observed_revision": "dacd78fe5461a94a094c3fbba84858eff74de3a7",
+      "publisher_last_modified_utc": "2026-12-09T10:02:59.000Z",
+      "previous_catalog_revision_observed": "dacd78fe5461a94a094c3fbba84858eff74de3a7",
+      "hub_gated": false,
+      "private": false,
+      "publisher_license_tag": "cc-by-nc-4.0",
+      "selected_model_decision_unchanged": true,
+      "automatically_replaces_selected_revision": false,
+      "decision": "KEEP_CURRENT",
+      "new_learned_state_verified": false
+    },
+    {
+      "repo_id": "google/timesfm-3.0-pytorch",
+      "publisher_api_url": "https://huggingface.co/api/models/google/timesfm-3.0-pytorch",
+      "checked_on_jst": "2026-12-15",
+      "observed_revision": "297aa8f81ab7e152fa70c00de64e2da596d50572",
+      "publisher_last_modified_utc": "2026-11-27T07:27:25.000Z",
+      "previous_catalog_revision_observed": "297aa8f81ab7e152fa70c00de64e2da596d50572",
+      "hub_gated": false,
+      "private": false,
+      "publisher_license_tag": "other",
+      "selected_model_decision_unchanged": true,
+      "automatically_replaces_selected_revision": false,
+      "decision": "KEEP_WEIGHTS_REVIEW_NEWER_CODE",
+      "runtime_review": {
+        "checked_on": "2026-12-15",
+        "sources": {
+          "pyproject": "https://github.com/google-research/timesfm/blob/918df02c9d366b2145bc5876135fa2131d3ed2a6/pyproject.toml",
+          "compare": "https://github.com/google-research/timesfm/compare/331c6d33cb1ac2611de3056d0ac7164aab6301eb...918df02c9d366b2145bc5876135fa2131d3ed2a6"
+        },
+        "selected_code_revision": "331c6d33cb1ac2611de3056d0ac7164aab6301eb",
+        "observed_code_revision": "918df02c9d366b2145bc5876135fa2131d3ed2a6",
+        "observed_source_version": "3.0.2",
+        "source_pyproject_git_blob_oid": "580baf72e06f40ae281afcb748f1fe7b5073707d",
+        "status": "ahead",
+        "ahead_by": 121,
+        "behind_by": 0,
+        "total_commits": 121,
+        "revision_automatically_replaced": false,
+        "release_tag_verified": false,
+        "decision": "UPSTREAM_CODE_REVIEW_REQUIRED",
+        "reason": "Backend layout and optional dependencies changed; existing v3.0.0 runtime references do not validate 3.0.2.",
+        "dependency_closure_complete": false,
+        "approved": false
+      },
+      "new_learned_state_verified": false
+    },
+    {
+      "repo_id": "davidotte/RASR-94M-S",
+      "publisher_api_url": "https://huggingface.co/api/models/davidotte/RASR-94M-S",
+      "checked_on_jst": "2026-12-15",
+      "observed_revision": "c5cea10300c1d62bd892ec981be9693b2e7fbaa9",
+      "publisher_last_modified_utc": "2026-10-14T06:02:02.000Z",
+      "previous_catalog_revision_observed": "b764ebf857a20509de7ba86fa0dc90757b89f3e7",
+      "hub_gated": false,
+      "private": false,
+      "publisher_license_tag": "mit",
+      "selected_model_decision_unchanged": true,
+      "automatically_replaces_selected_revision": false,
+      "decision": "KEEP_EXISTING_SOURCE_RECORD_KNOWN_METADATA_DRIFT",
+      "change_scope": "Latest card adds paper citation; current code matches prior pinned source",
+      "new_learned_state_verified": false
+    },
+    {
+      "repo_id": "Nanbeige/Nanbeige4.3-3B",
+      "publisher_api_url": "https://huggingface.co/api/models/Nanbeige/Nanbeige4.3-3B",
+      "checked_on_jst": "2026-12-15",
+      "observed_revision": "2840e39d4ab71e0b7fc34c9ee2b3acfcae134a12",
+      "publisher_last_modified_utc": "2026-12-11T05:36:43.000Z",
+      "previous_catalog_revision_observed": null,
+      "hub_gated": false,
+      "private": false,
+      "publisher_license_tag": "apache-2.0",
+      "selected_model_decision_unchanged": true,
+      "automatically_replaces_selected_revision": false,
+      "decision": "RECONCILE_EXISTING_RECEIPT_AND_PIN_SOURCE",
+      "evidence_manifest_path": "manifests/drafts/r239-2026-12-15-nanbeige-source-reconciliation.candidate.json",
+      "new_learned_state_verified": false
+    }
+  ],
+  "timesfm_code_evidence": {
+    "checked_on": "2026-12-15",
+    "sources": {
+      "pyproject": "https://github.com/google-research/timesfm/blob/918df02c9d366b2145bc5876135fa2131d3ed2a6/pyproject.toml",
+      "compare": "https://github.com/google-research/timesfm/compare/331c6d33cb1ac2611de3056d0ac7164aab6301eb...918df02c9d366b2145bc5876135fa2131d3ed2a6"
+    },
+    "selected_code_revision": "331c6d33cb1ac2611de3056d0ac7164aab6301eb",
+    "observed_code_revision": "918df02c9d366b2145bc5876135fa2131d3ed2a6",
+    "observed_source_version": "3.0.2",
+    "source_pyproject_git_blob_oid": "580baf72e06f40ae281afcb748f1fe7b5073707d",
+    "status": "ahead",
+    "ahead_by": 121,
+    "behind_by": 0,
+    "total_commits": 121,
+    "files": [
+      {
+        "path": ".github/workflows/manual_publish.yml",
+        "status": "modified",
+        "additions": 50,
+        "deletions": 10
+      },
+      {
+        "path": "AGENTS.md",
+        "status": "modified",
+        "additions": 14,
+        "deletions": 2
+      },
+      {
+        "path": "README.md",
+        "status": "modified",
+        "additions": 82,
+        "deletions": 13
+      },
+      {
+        "path": "pyproject.toml",
+        "status": "modified",
+        "additions": 33,
+        "deletions": 11
+      },
+      {
+        "path": "src/timesfm/__init__.py",
+        "status": "modified",
+        "additions": 51,
+        "deletions": 8
+      },
+      {
+        "path": "src/timesfm/configs.py",
+        "status": "modified",
+        "additions": 9,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm/flax/normalization.py",
+        "status": "modified",
+        "additions": 7,
+        "deletions": 1
+      },
+      {
+        "path": "src/timesfm/flax/util.py",
+        "status": "modified",
+        "additions": 3,
+        "deletions": 2
+      },
+      {
+        "path": "src/timesfm/py.typed",
+        "status": "added",
+        "additions": 0,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm/timesfm_2p5/timesfm_2p5_base.py",
+        "status": "modified",
+        "additions": 26,
+        "deletions": 7
+      },
+      {
+        "path": "src/timesfm/timesfm_2p5/timesfm_2p5_flax.py",
+        "status": "modified",
+        "additions": 15,
+        "deletions": 1
+      },
+      {
+        "path": "src/timesfm/timesfm_2p5/timesfm_2p5_torch.py",
+        "status": "modified",
+        "additions": 20,
+        "deletions": 3
+      },
+      {
+        "path": "src/timesfm/torch/normalization.py",
+        "status": "modified",
+        "additions": 7,
+        "deletions": 1
+      },
+      {
+        "path": "src/timesfm/torch/util.py",
+        "status": "modified",
+        "additions": 3,
+        "deletions": 2
+      },
+      {
+        "path": "src/timesfm/utils/xreg_lib.py",
+        "status": "modified",
+        "additions": 15,
+        "deletions": 5
+      },
+      {
+        "path": "src/timesfm3/__init__.py",
+        "status": "modified",
+        "additions": 46,
+        "deletions": 12
+      },
+      {
+        "path": "src/timesfm3/backward_compat_test.py",
+        "status": "added",
+        "additions": 69,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/configs.py",
+        "status": "modified",
+        "additions": 6,
+        "deletions": 50
+      },
+      {
+        "path": "src/timesfm3/cpm_revin_refine.py",
+        "status": "modified",
+        "additions": 5,
+        "deletions": 132
+      },
+      {
+        "path": "src/timesfm3/dense.py",
+        "status": "modified",
+        "additions": 6,
+        "deletions": 97
+      },
+      {
+        "path": "src/timesfm3/evaluator.py",
+        "status": "modified",
+        "additions": 6,
+        "deletions": 244
+      },
+      {
+        "path": "src/timesfm3/mlx/__init__.py",
+        "status": "added",
+        "additions": 37,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/mlx/configs.py",
+        "status": "added",
+        "additions": 103,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/mlx/cpm_revin_refine.py",
+        "status": "added",
+        "additions": 74,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/mlx/dense.py",
+        "status": "added",
+        "additions": 63,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/mlx/model.py",
+        "status": "added",
+        "additions": 404,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/mlx/model_parity_test.py",
+        "status": "added",
+        "additions": 435,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/mlx/normalization.py",
+        "status": "added",
+        "additions": 54,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/mlx/timesfm3_forecaster.py",
+        "status": "added",
+        "additions": 344,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/mlx/timesfm3_forecaster_test.py",
+        "status": "added",
+        "additions": 383,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/mlx/transformations.py",
+        "status": "added",
+        "additions": 57,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/mlx/transformer.py",
+        "status": "added",
+        "additions": 176,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/mlx/util.py",
+        "status": "added",
+        "additions": 127,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/model.py",
+        "status": "modified",
+        "additions": 5,
+        "deletions": 633
+      },
+      {
+        "path": "src/timesfm3/normalization.py",
+        "status": "modified",
+        "additions": 6,
+        "deletions": 33
+      },
+      {
+        "path": "src/timesfm3/timesfm3_forecaster.py",
+        "status": "modified",
+        "additions": 6,
+        "deletions": 748
+      },
+      {
+        "path": "src/timesfm3/timesfm3_forecaster_test.py",
+        "status": "removed",
+        "additions": 0,
+        "deletions": 198
+      },
+      {
+        "path": "src/timesfm3/torch/__init__.py",
+        "status": "added",
+        "additions": 37,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/torch/configs.py",
+        "status": "added",
+        "additions": 66,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/torch/cpm_revin_refine.py",
+        "status": "added",
+        "additions": 144,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/torch/cpm_revin_refine_test.py",
+        "status": "renamed",
+        "additions": 0,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/torch/dense.py",
+        "status": "added",
+        "additions": 113,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/torch/evaluator.py",
+        "status": "added",
+        "additions": 258,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/torch/evaluator_test.py",
+        "status": "added",
+        "additions": 384,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/torch/model.py",
+        "status": "added",
+        "additions": 649,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/torch/model_test.py",
+        "status": "renamed",
+        "additions": 84,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/torch/normalization.py",
+        "status": "added",
+        "additions": 49,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/torch/primitives_test.py",
+        "status": "renamed",
+        "additions": 101,
+        "deletions": 2
+      },
+      {
+        "path": "src/timesfm3/torch/timesfm3_forecaster.py",
+        "status": "added",
+        "additions": 825,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/torch/timesfm3_forecaster_test.py",
+        "status": "added",
+        "additions": 565,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/torch/transformations.py",
+        "status": "added",
+        "additions": 92,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/torch/transformer.py",
+        "status": "added",
+        "additions": 634,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/torch/transformer_test.py",
+        "status": "added",
+        "additions": 292,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/torch/util.py",
+        "status": "added",
+        "additions": 376,
+        "deletions": 0
+      },
+      {
+        "path": "src/timesfm3/transformations.py",
+        "status": "modified",
+        "additions": 5,
+        "deletions": 71
+      },
+      {
+        "path": "src/timesfm3/transformer.py",
+        "status": "modified",
+        "additions": 5,
+        "deletions": 580
+      },
+      {
+        "path": "src/timesfm3/transformer_test.py",
+        "status": "removed",
+        "additions": 0,
+        "deletions": 157
+      },
+      {
+        "path": "src/timesfm3/util.py",
+        "status": "modified",
+        "additions": 6,
+        "deletions": 372
+      },
+      {
+        "path": "tests/test_base_utils.py",
+        "status": "modified",
+        "additions": 45,
+        "deletions": 11
+      },
+      {
+        "path": "tests/test_cpm_anchor_selection.py",
+        "status": "added",
+        "additions": 77,
+        "deletions": 0
+      },
+      {
+        "path": "tests/test_csv_time_grid.py",
+        "status": "added",
+        "additions": 83,
+        "deletions": 0
+      },
+      {
+        "path": "tests/test_force_flip_invariance.py",
+        "status": "modified",
+        "additions": 3,
+        "deletions": 0
+      },
+      {
+        "path": "tests/test_forecast_inputs.py",
+        "status": "added",
+        "additions": 91,
+        "deletions": 0
+      },
+      {
+        "path": "tests/test_forecast_with_covariates.py",
+        "status": "added",
+        "additions": 89,
+        "deletions": 0
+      },
+      {
+        "path": "tests/test_forecaster_batch_horizon.py",
+        "status": "added",
+        "additions": 59,
+        "deletions": 0
+      },
+      {
+        "path": "tests/test_forecaster_output_ranks.py",
+        "status": "added",
+        "additions": 60,
+        "deletions": 0
+      },
+      {
+        "path": "tests/test_forecaster_query_validation.py",
+        "status": "added",
+        "additions": 104,
+        "deletions": 0
+      },
+      {
+        "path": "tests/test_input_normalization.py",
+        "status": "added",
+        "additions": 41,
+        "deletions": 0
+      },
+      {
+        "path": "tests/test_model_loading.py",
+        "status": "modified",
+        "additions": 8,
+        "deletions": 1
+      },
+      {
+        "path": "tests/test_optional_backend_errors.py",
+        "status": "added",
+        "additions": 182,
+        "deletions": 0
+      },
+      {
+        "path": "tests/test_output_patch_gather.py",
+        "status": "added",
+        "additions": 61,
+        "deletions": 0
+      },
+      {
+        "path": "tests/test_running_stats_allocation.py",
+        "status": "added",
+        "additions": 72,
+        "deletions": 0
+      },
+      {
+        "path": "tests/test_stitch_output.py",
+        "status": "added",
+        "additions": 58,
+        "deletions": 0
+      },
+      {
+        "path": "tests/test_timesfm3_optional_backend_errors.py",
+        "status": "added",
+        "additions": 163,
+        "deletions": 0
+      },
+      {
+        "path": "tests/test_torch_utils.py",
+        "status": "modified",
+        "additions": 27,
+        "deletions": 0
+      },
+      {
+        "path": "tests/test_xreg_lib.py",
+        "status": "added",
+        "additions": 90,
+        "deletions": 0
+      },
+      {
+        "path": "timesfm-forecasting/examples/covariates-forecasting/demo_covariates.py",
+        "status": "modified",
+        "additions": 70,
+        "deletions": 44
+      },
+      {
+        "path": "timesfm-forecasting/examples/covariates-forecasting/output/covariates_metadata.json",
+        "status": "modified",
+        "additions": 5,
+        "deletions": 4
+      },
+      {
+        "path": "timesfm-forecasting/scripts/check_system.py",
+        "status": "modified",
+        "additions": 17,
+        "deletions": 2
+      },
+      {
+        "path": "timesfm-forecasting/scripts/forecast_csv.py",
+        "status": "modified",
+        "additions": 5,
+        "deletions": 1
+      },
+      {
+        "path": "v1/src/timesfm/xreg_lib.py",
+        "status": "modified",
+        "additions": 9,
+        "deletions": 4
+      }
+    ],
+    "revision_automatically_replaced": false,
+    "release_tag_verified": false
+  },
+  "deep_research": {
+    "provider": "Exa Agent plus targeted Exa and primary API/GitHub verification",
+    "run_completed": true,
+    "agent_search_calls": 12,
+    "targeted_search_result_slots_not_unique_sources": 25,
+    "agent_stop_reason": "iteration_limit_reached",
+    "raw_agent_claims_not_adopted_without_verification": true,
+    "bounded_review_not_exhaustive": true
+  },
+  "validated_additional_findings": {
+    "main_targets": [
+      {
+        "repo_id": "Qwen/Qwen4-35B-A3B",
+        "existing_observed_revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+        "current_observed_revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+        "current_last_modified_utc": "2026-12-08T06:25:25.000Z",
+        "publisher_license_metadata": "apache-2.0",
+        "proposed_action": "KEEP_CURRENT",
+        "change_classification": "Current observed publisher revision matches existing R225 pin. Card notes December 7 MTP update with main model weights unchanged.",
+        "preservation_note": "Keep reference tokenizer/processor and its tiktoken dependency explicit; card warns the backward-compatible Jinja template can produce different token IDs despite same formatted text.",
+        "no_post_priority_window_weight_change_proven": true,
+        "primary_urls": [
+          "https://huggingface.co/api/models/Qwen/Qwen4-35B-A3B",
+          "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "https://github.com/QwenLM/Qwen4"
+        ]
+      },
+      {
+        "repo_id": "thinkingmachines/Inkling-2-Mini",
+        "existing_observed_revision": "1fb4134b9a74f9681054f4ef82e4bf1f458a2337",
+        "current_observed_revision": "5703cc202c340ac1bfcaa761345d5fd4cfc1d21c",
+        "current_last_modified_utc": "2026-12-11T22:01:41.000Z",
+        "publisher_license_metadata": "apache-2.0",
+        "additional_terms": "Model Acceptable Use Policy is separately linked by publisher.",
+        "proposed_action": "UPDATE_OBSERVED_METADATA_KEEP_PRESERVED_WEIGHT_IDENTITY",
+        "change_classification": "Latest commit links Inkling-2-Mini-Base in model-card metadata. Earlier history after original upload contains config dtype and README changes. Full original-to-current weight tree diff was not performed in this review.",
+        "preservation_note": "Do not replace preserved original revision solely because the model-card relation changed. Existing owner decision to retain Unbound v2.1 and exclude v3 remains separate.",
+        "no_post_priority_window_weight_change_proven": true,
+        "primary_urls": [
+          "https://huggingface.co/api/models/thinkingmachines/Inkling-2-Mini",
+          "https://huggingface.co/api/models/thinkingmachines/Inkling-2-Mini/commits/main",
+          "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "https://huggingface.co/thinkingmachines/Inkling-2-Mini/commit/5703cc202c340ac1bfcaa761345d5fd4cfc1d21c"
+        ]
+      },
+      {
+        "repo_id": "incoai/Inkling-2-Mini-DFlash2",
+        "existing_observed_revision": "4f9088ea66c21f2b99ed657d1941c306b03e84d2",
+        "current_observed_revision": "4f9088ea66c21f2b99ed657d1941c306b03e84d2",
+        "current_last_modified_utc": "2026-11-24T00:53:30.000Z",
+        "publisher_license_metadata": "apache-2.0",
+        "proposed_action": "KEEP_CURRENT",
+        "change_classification": "Current publisher revision matches the existing catalog. Broad-agent approximate December 12 date is contradicted by the exact HF API date.",
+        "preservation_note": "Drafter requires the target Inkling model, compatible SGLang patch/image and attention backend; not a standalone language model.",
+        "no_post_priority_window_weight_change_proven": true,
+        "primary_urls": [
+          "https://huggingface.co/api/models/incoai/Inkling-2-Mini-DFlash2",
+          "https://huggingface.co/incoai/Inkling-2-Mini-DFlash2"
+        ]
+      },
+      {
+        "repo_id": "Nanbeige/Nanbeige4.3-3B",
+        "existing_catalog_observed_revision": null,
+        "existing_historical_receipt_revision": "2840e39d4ab71e0b7fc34c9ee2b3acfcae134a12",
+        "current_observed_revision": "2840e39d4ab71e0b7fc34c9ee2b3acfcae134a12",
+        "current_last_modified_utc": "2026-12-11T05:36:43.000Z",
+        "previous_comparison_revision": "963be8dceaa1c122bf76d50bbc56c5eaff3c0e23",
+        "publisher_license_metadata": "apache-2.0",
+        "proposed_action": "RECONCILE_SOURCE_AND_EXISTING_RECEIPT",
+        "change_classification": "December 11 code/config correction only: config.json and modeling_nanbeige.py differ from December 10; the two weight shards and tokenizer identities match.",
+        "exact_publisher_tensor_element_count": 4169800704,
+        "current_recursive_file_count": 19,
+        "current_recursive_file_reference_bytes": 8362019582,
+        "current_weight_shard_reference_bytes": 8339624728,
+        "historical_receipt_reported_file_count": 18,
+        "receipt_count_note": "Current tree includes a zero-byte .conversion_complete file, but a count difference alone does not prove which path was omitted from the historical receipt. The unresolved path-level scope is retained in the R239 manifest.",
+        "changed_files_current_reference_bytes": 91192,
+        "changed_files_previous_reference_bytes": 86905,
+        "byte_difference_is_not_physical_storage_change": true,
+        "preservation_note": "Keep acquisition, local hash, dependency closure and runtime verification gates blocked. Do not create another learned-state profile or infer a new download from source reconciliation.",
+        "no_post_priority_window_weight_change_proven": true,
+        "primary_urls": [
+          "https://huggingface.co/api/models/Nanbeige/Nanbeige4.3-3B",
+          "https://huggingface.co/api/models/Nanbeige/Nanbeige4.3-3B/commits/main",
+          "https://huggingface.co/Nanbeige/Nanbeige4.3-3B/commit/2840e39d4ab71e0b7fc34c9ee2b3acfcae134a12",
+          "https://huggingface.co/api/models/Nanbeige/Nanbeige4.3-3B/tree/2840e39d4ab71e0b7fc34c9ee2b3acfcae134a12?recursive=true&expand=false",
+          "https://huggingface.co/api/models/Nanbeige/Nanbeige4.3-3B/tree/963be8dceaa1c122bf76d50bbc56c5eaff3c0e23?recursive=true&expand=false"
+        ]
+      },
+      {
+        "repo_id": "facebook/universal-brain-base",
+        "existing_observed_revision": "dacd78fe5461a94a094c3fbba84858eff74de3a7",
+        "current_observed_revision": "dacd78fe5461a94a094c3fbba84858eff74de3a7",
+        "current_last_modified_utc": "2026-12-09T10:02:59.000Z",
+        "existing_code_revision": "8bb91c7dfe6336eb3839436aee4568d4b9bad0ed",
+        "current_main_code_revision": "8bb91c7dfe6336eb3839436aee4568d4b9bad0ed",
+        "latest_release_tag": "v0.1.1",
+        "latest_release_published_utc": "2026-12-09T11:04:23Z",
+        "latest_release_tag_commit": "8c70c6383f466d627f1efa59ae22bc38068f78ad",
+        "publisher_weight_license_metadata": "cc-by-nc-4.0",
+        "publisher_code_license": "MIT",
+        "proposed_action": "KEEP_CURRENT",
+        "change_classification": "Observed model and main-code revisions match current pins. Release v0.1.1 is a distinct tag identity; do not conflate it with main.",
+        "preservation_note": "Updated/larger checkpoints remain marked forthcoming. Keep neuroai/MNE/coordinate preprocessing closure separate from model identity.",
+        "no_post_priority_window_weight_change_proven": true,
+        "primary_urls": [
+          "https://huggingface.co/api/models/facebook/universal-brain-base",
+          "https://huggingface.co/facebook/universal-brain-base",
+          "https://api.github.com/repos/facebookresearch/universal-brain/commits?per_page=5",
+          "https://github.com/facebookresearch/universal-brain/releases/tag/v0.1.1",
+          "https://api.github.com/repos/facebookresearch/universal-brain/git/ref/tags/v0.1.1"
+        ]
+      },
+      {
+        "repo_id": "google/timesfm-3.0-pytorch",
+        "existing_observed_revision": "297aa8f81ab7e152fa70c00de64e2da596d50572",
+        "current_observed_revision": "297aa8f81ab7e152fa70c00de64e2da596d50572",
+        "current_last_modified_utc": "2026-11-27T07:27:25.000Z",
+        "existing_code_revision": "331c6d33cb1ac2611de3056d0ac7164aab6301eb",
+        "current_master_code_revision": "918df02c9d366b2145bc5876135fa2131d3ed2a6",
+        "current_master_code_commit_date_utc": "2026-11-13T04:53:10Z",
+        "current_source_package_version": "3.0.2",
+        "ahead_of_existing_code_commits": 121,
+        "source_version_bump_commit": "8cb0628371af142e16b8c232cc9fbf667ffb12f9",
+        "source_version_bump_date_utc": "2026-09-09T22:05:56Z",
+        "release_v3_0_2_api_status": 404,
+        "publisher_weight_license_metadata": "timesfm-non-commercial-license-v1.0",
+        "publisher_code_license": "Apache-2.0",
+        "proposed_action": "KEEP_WEIGHT_PIN_AND_RECORD_UPSTREAM_CODE_REVIEW_REQUIRED",
+        "change_classification": "Weights match current pin. Newer source code has torch/MLX backend layouts and optional dependency groups. Source version 3.0.2 is verified; a GitHub release object at tag v3.0.2 was not found.",
+        "preservation_note": "Do not relabel old-code dependency closure as complete for current source. Do not infer new weights or import the broad-agent nonexistent-release URL as a verified release.",
+        "no_post_priority_window_weight_change_proven": true,
+        "primary_urls": [
+          "https://huggingface.co/api/models/google/timesfm-3.0-pytorch",
+          "https://huggingface.co/google/timesfm-3.0-pytorch/commits/main",
+          "https://api.github.com/repos/google-research/timesfm/branches/master",
+          "https://github.com/google-research/timesfm/compare/331c6d33cb1ac2611de3056d0ac7164aab6301eb...918df02c9d366b2145bc5876135fa2131d3ed2a6",
+          "https://github.com/google-research/timesfm/blob/918df02c9d366b2145bc5876135fa2131d3ed2a6/pyproject.toml",
+          "https://github.com/google-research/timesfm/commit/8cb0628371af142e16b8c232cc9fbf667ffb12f9",
+          "https://api.github.com/repos/google-research/timesfm/releases/tags/v3.0.2"
+        ]
+      },
+      {
+        "repo_id": "davidotte/RASR-94M-S",
+        "existing_catalog_observed_revision": "b764ebf857a20509de7ba86fa0dc90757b89f3e7",
+        "existing_historical_receipt_revision": "c5cea10300c1d62bd892ec981be9693b2e7fbaa9",
+        "current_observed_revision": "c5cea10300c1d62bd892ec981be9693b2e7fbaa9",
+        "current_last_modified_utc": "2026-10-14T06:02:02.000Z",
+        "existing_code_revision": "f7bdf878a46f0a691d55146d7b4cf1ddac605db7",
+        "current_code_revision": "f7bdf878a46f0a691d55146d7b4cf1ddac605db7",
+        "publisher_license_metadata": "mit",
+        "proposed_action": "KEEP_CURRENT_WITH_KNOWN_METADATA_DRIFT",
+        "change_classification": "Latest model-card citation commit is already the receipt revision; no new learned-state evidence. Current code matches R232.",
+        "preservation_note": "R238's Linux runtime reference is still partial and independent of actual local restoration. Exact publisher stored element count is already recorded; do not treat it as proof of the complete trainable/runtime closure.",
+        "no_post_priority_window_weight_change_proven": true,
+        "primary_urls": [
+          "https://huggingface.co/api/models/davidotte/RASR-94M-S",
+          "https://huggingface.co/davidotte/RASR-94M-S/commit/c5cea10300c1d62bd892ec981be9693b2e7fbaa9",
+          "https://github.com/automl/rasr/commit/f7bdf878a46f0a691d55146d7b4cf1ddac605db7"
+        ]
+      }
+    ],
+    "specialist_leads": [
+      {
+        "repo_id": "allenai/vernier",
+        "existing_catalog_row_present": false,
+        "current_observed_revision": "7ac583cc36c8f15745f6daa2ec6de4fb1597ace2",
+        "current_last_modified_utc": "2026-12-05T01:18:23.000Z",
+        "publisher_license_metadata": "olmoearth-artifact-license",
+        "proposed_action": "RESEARCH_ONLY_DO_NOT_AUTO_ADD",
+        "novelty_verified": "Distinct deterministic and probabilistic 100 m weather downscaling learned states; six released checkpoints.",
+        "limits": "HRRR continental-US domain; terrain and OlmoEarth land-surface embeddings required; complete selected data/runtime closure not pinned. Small parameter counts do not imply small complete archive.",
+        "size_note": "HF usedStorage=6621481408 B is repository aggregate storage, not verified selected-bundle bytes. Training dataset reported as 525 GB; exact inference-only subset not established here.",
+        "post_priority_window_new_weight_release_proven": false,
+        "primary_urls": [
+          "https://huggingface.co/api/models/allenai/vernier",
+          "https://huggingface.co/allenai/vernier",
+          "https://github.com/allenai/Vernier"
+        ]
+      },
+      {
+        "repo_id": "psaegert/flash-ansr-v25.0-T8-3M",
+        "existing_catalog_row_present": false,
+        "current_observed_revision": "d1324395d53191833e4b5927d3e5322aea902ade",
+        "current_last_modified_utc": "2026-09-14T13:45:32.000Z",
+        "publisher_license_metadata": "mit",
+        "exact_publisher_tensor_element_count": 3509746,
+        "latest_library_release": "v0.20.2",
+        "latest_library_release_published_utc": "2026-12-06T12:24:14Z",
+        "latest_library_release_commit": "d57c45a0b3ef8963f3882f1dac4e9c31c99233f7",
+        "compatible_published_model_versions": {
+          "flash-ansr": "0.19.1",
+          "simplipy": "0.14.8"
+        },
+        "proposed_action": "RESEARCH_ONLY_RECORD_ARTIFACT_RUNTIME_INCOMPATIBILITY",
+        "novelty_verified": "Separate small symbolic-regression checkpoint; incremental portfolio value over RASR not tested.",
+        "limits": "Published v25.0-T8 engines were mined with SimpliPy 0.14. flash-ansr 0.20 uses SimpliPy 0.15 and refuses these rule files; substituting the new engine changes model answers. Official v0.20.2 release documents the compatible old-version pair.",
+        "post_priority_window_new_weight_release_proven": false,
+        "primary_urls": [
+          "https://huggingface.co/api/models/psaegert/flash-ansr-v25.0-T8-3M",
+          "https://huggingface.co/psaegert/flash-ansr-v25.0-T8-3M",
+          "https://github.com/psaegert/flash-ansr/releases/tag/v0.20.2",
+          "https://api.github.com/repos/psaegert/flash-ansr/releases/latest"
+        ]
+      },
+      {
+        "repo_id": "lightonai/LightOnOCR-2-1B",
+        "existing_catalog_row_present": false,
+        "existing_active_newer_family_member": "lightonai/LightOnOCR-3-0.8B",
+        "existing_active_newer_family_decision": "select",
+        "observed_release_date": "2026-01-19",
+        "current_observed_revision": null,
+        "publisher_license_metadata": "apache-2.0",
+        "proposed_action": "FILTER_OUT_AS_STALE_LATEST_UPDATE_LEAD",
+        "limits": "January 2026 family is older than the catalog's selected third-generation model. No independent incremental preservation value was established; do not add based on broad-agent novelty framing.",
+        "post_priority_window_new_weight_release_proven": false,
+        "primary_urls": [
+          "https://huggingface.co/blog/lightonai/lightonocr-2",
+          "https://huggingface.co/lightonai/LightOnOCR-3-0.8B"
+        ]
+      },
+      {
+        "repo_id": "CohereLabs/cohere-transcribe-2.0-nano",
+        "related_sibling": "CohereLabs/cohere-transcribe-2.0",
+        "existing_catalog_row_present": false,
+        "current_observed_revision": "d99838e261282b5198596c33d7a106ca66230ff0",
+        "current_last_modified_utc": "2026-12-14T16:53:17.000Z",
+        "current_last_modified_jst": "2026-12-15T01:53:17+09:00",
+        "public_release_date": "2026-12-07",
+        "original_model_upload_revision": "bf13328378932fad899ac9512a792075df9b2316",
+        "original_model_upload_date_utc": "2026-12-04T16:26:28.000Z",
+        "publisher_license_metadata": "apache-2.0",
+        "exact_publisher_tensor_element_count": 456018823,
+        "declared_runtime_minimum": {
+          "python": "3.11",
+          "transformers": "5.27.0"
+        },
+        "proposed_action": "VERIFIED_PUBLIC_RESEARCH_LEAD_DO_NOT_AUTO_ADD",
+        "novelty_verified": "Independent ASR learned state with 14 languages, timestamp heads and forced alignment; primary public weights verified.",
+        "latest_change_classification": "Current Dec14 UTC/Dec15 JST commit is README.md only, +8/-2, synchronizing ecosystem links/apps. Dec13 history also names ecosystem/link edits. New weight version in Dec13-15 window not proven.",
+        "limits": "Need exact selected file/runtime closure and incremental comparison with existing speech portfolio. Japanese alignment is token-by-token per model card, not ordinary whitespace word segmentation.",
+        "post_priority_window_new_weight_release_proven": false,
+        "primary_urls": [
+          "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+          "https://huggingface.co/api/models/CohereLabs/cohere-transcribe-2.0-nano",
+          "https://huggingface.co/api/models/CohereLabs/cohere-transcribe-2.0-nano/commits/main",
+          "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/commit/d99838e261282b5198596c33d7a106ca66230ff0",
+          "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+          "https://docs.cohere.com/changelog/transcribe-2",
+          "https://cohere.com/blog/transcribe-2"
+        ]
+      }
+    ],
+    "false_positive_filters": [
+      {
+        "issue": "TimesFM version versus release",
+        "correction": "3.0.2 source package version and September9 version-bump commit are real; GitHub release object /releases/tags/v3.0.2 returned404. Current November13 master must be identified by full SHA."
+      },
+      {
+        "issue": "Modification date versus weight release",
+        "correction": "Cohere Nano's December14 current commit edits only README ecosystem links; do not label it new weights."
+      },
+      {
+        "issue": "Latest library versus artifact compatibility",
+        "correction": "Flash-ANSR latest0.20.2 documents that current published v25T8 checkpoints need flash-ansr0.19.1 with simplipy0.14.8."
+      },
+      {
+        "issue": "Old family discovered as new",
+        "correction": "LightOnOCR2 is January2026 and portfolio already selects LightOnOCR3-0.8B."
+      },
+      {
+        "issue": "Insufficient search mistaken for no public artifact",
+        "correction": "Cohere2 and Nano public publisher model cards and weights exist; broad-agent UNVERIFIED was a research gap, not evidence of absence."
+      },
+      {
+        "issue": "Approximate relative date",
+        "correction": "DFlash2 exact API date is November24, not broad-agent approximatelyDecember12."
+      },
+      {
+        "issue": "License not visible in truncated excerpt",
+        "correction": "Official API/card metadata explicitly declares Apache2 for Qwen, Nanbeige and DFlash2, MIT for RASR; rights verification remains separate."
+      },
+      {
+        "issue": "Reference file count versus receipt scope",
+        "correction": "Nanbeige current19 versus historical18 alone cannot identify a missing file; R239 preserves the receipt and reports the unresolved path-level difference."
+      }
+    ],
+    "verification": {
+      "targeted_exa_search_calls": 5,
+      "targeted_exa_requested_result_slots": 25,
+      "search_slots_are_not_unique_sources_reviewed": true,
+      "publisher_performance_claims_independently_reproduced": false,
+      "exact_physical_disk_delta_measured": false
+    }
+  },
+  "new_post_dec13_weight_release_verified_in_primary_scope": false,
+  "selection_changed": false,
+  "download_approved": false
+}

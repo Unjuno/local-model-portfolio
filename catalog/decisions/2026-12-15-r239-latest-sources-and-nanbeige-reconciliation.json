@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "round": "R239-source-reconciliation",
+  "date_jst": "2026-12-15",
+  "base_main_sha": "487c57689afdf024d651b9441655898c6579b6ce",
+  "catalog_revision": "v117-20261210",
+  "owner_selection_contract_path": "catalog/decisions/2026-12-10-owner-selection-contract-v116.json",
+  "source_manifest_path": "manifests/drafts/r239-2026-12-15-nanbeige-source-reconciliation.candidate.json",
+  "research_path": "catalog/research/2026-12-15-r239-upstream-review.json",
+  "report_path": "docs/strategy/239-v117-latest-source-and-nanbeige-reconciliation.md",
+  "decisions": [
+    {
+      "repo_id": "Nanbeige/Nanbeige4.3-3B",
+      "action": "KEEP_CONDITIONAL_RECONCILE_SOURCE_AND_REPORTED_RECEIPT",
+      "reason": "Current fixed source equals already reported acquired revision; close missing source metadata without replacing learned weights or claiming new owner verification."
+    },
+    {
+      "repo_id": "google/timesfm-3.0-pytorch",
+      "action": "KEEP_SELECTED_RUNTIME_PIN_AND_RECORD_3_0_2_SOURCE_REVIEW",
+      "reason": "121 upstream code commits and dependency layout changes require a new validated restoration closure; a source version string is not proof of a published release tag."
+    }
+  ],
+  "new_independent_model_admissions": 0,
+  "new_acquisition_approvals": 0,
+  "model_payload_downloads": 0,
+  "model_executions": 0,
+  "physical_deletions": 0,
+  "owner_version_restrictions_preserved": [
+    "nokeepai/Inkling-2-Mini-Unbound v2.1 retained; v3 excluded"
+  ],
+  "historical_ledger_unchanged": true,
+  "all_existing_selection_decisions_unchanged": true,
+  "remaining_blockers": [
+    "FINAL_SELECTED_BYTES_AND_SHA",
+    "ALL_RUNTIME_AND_LEARNED_DEPENDENCIES",
+    "LICENSE_POLICY_AND_ACT_RIGHTS",
+    "OWNER_HDD_ACTUAL_CAPACITY_AND_STAGING",
+    "OWNER_LOCAL_HASH_AND_OFFLINE_RESTORE",
+    "EXPLICIT_ACQUISITION_AUTHORIZATION",
+    "COMPLETE_TRAINED_TOTAL_PARAMETERS",
+    "NANBEIGE_CUSTOM_CODE_AGENT_HARNESS_AND_OFFLINE_RESTORE_UNVERIFIED"
+  ],
+  "actual_owner_incremental_bytes": null,
+  "reservation_change_bytes": 0,
+  "integration": {
+    "prior_paths": {
+      "catalog": "catalog/effective-portfolio-2026-12-13-v117-r238-rasr-linux-cpu-lock.json",
+      "queue": "queues/proposed-v117-2026-12-13-r238-rasr-linux-cpu-lock.json",
+      "preparation": "catalog/preparation/2026-12-13-insurance-bundles-v117-r238-rasr-linux-cpu-lock.json",
+      "readiness": "catalog/readiness/v117-2026-12-13-r238-rasr-linux-cpu-lock-all245-gates.json",
+      "access": "catalog/access/2026-12-10-v117-conditional-hub-gates.json"
+    },
+    "snapshot_paths": {
+      "catalog": "catalog/effective-portfolio-2026-12-15-v117-r239-source-reconciliation.json",
+      "queue": "queues/proposed-v117-2026-12-15-r239-source-reconciliation.json",
+      "preparation": "catalog/preparation/2026-12-15-insurance-bundles-v117-r239-source-reconciliation.json",
+      "readiness": "catalog/readiness/v117-2026-12-15-r239-source-reconciliation-all245-gates.json",
+      "access": "catalog/access/2026-12-15-v117-r239-conditional-hub-gates.json"
+    }
+  },
+  "download_approved": false
+}

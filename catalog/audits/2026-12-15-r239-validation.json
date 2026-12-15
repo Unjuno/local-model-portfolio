@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "round": "R239-source-reconciliation",
+  "date_jst": "2026-12-15",
+  "baseline_main_sha": "487c57689afdf024d651b9441655898c6579b6ce",
+  "scope": "Offline repository metadata validation. No weights, owner HDD, model execution, performance or restoration tests.",
+  "environment": {
+    "python": "3.12.16",
+    "system": "Linux",
+    "machine": "x86_64",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "HF_DATASETS_OFFLINE": "1"
+  },
+  "static_audits": [
+    {
+      "command": "python3 scripts/check_parameter_cutoff.py",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "command": "python3 scripts/audit_selection_decisions.py",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "command": "python3 scripts/audit_portfolio_integrity.py",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "command": "python3 scripts/verify_r239_nanbeige_source.py",
+      "exit_code": 0,
+      "status": "PASS"
+    }
+  ],
+  "new_targeted_suite": {
+    "command": "python3 -m unittest discover -s tests -p 'test_r239_nanbeige_source.py' -v",
+    "tests_run": 26,
+    "failures": 0,
+    "errors": 0,
+    "status": "PASS"
+  },
+  "full_suite": {
+    "command": "python3 -m unittest discover -s tests -p 'test_*.py' -v",
+    "baseline": {
+      "tests_run": 996,
+      "failures": 11,
+      "errors": 20,
+      "skipped": 1,
+      "exit_code": 1
+    },
+    "after_update": {
+      "tests_run": 1022,
+      "failures": 11,
+      "errors": 20,
+      "skipped": 1,
+      "exit_code": 1
+    },
+    "new_failure_or_error_identities": [],
+    "resolved_failure_or_error_identities": [],
+    "same_preexisting_failure_error_set": true,
+    "preexisting_failures_and_errors": [
+      {
+        "kind": "ERROR",
+        "test": "setUpClass (test_r153_v65_112ledger_smaug.R153)"
+      },
+      {
+        "kind": "ERROR",
+        "test": "setUpClass (test_r154_v65_post112_heretic_and_license_hold.R154V65Selection)"
+      },
+      {
+        "kind": "ERROR",
+        "test": "test_historical_v64_and_prior_receipts_not_double_selected (test_r155_v64_immutable_minicpm5_and_edge0.R155ImmutablePublisherReferences.test_historical_v64_and_prior_receipts_not_double_selected)"
+      },
+      {
+        "kind": "ERROR",
+        "test": "setUpClass (test_r156_v65_toto_pico_and_approval_guard.R156Static)"
+      },
+      {
+        "kind": "ERROR",
+        "test": "setUpClass (test_r157_v65_license_scoped_originals.R157RightsAndDedup)"
+      },
+      {
+        "kind": "ERROR",
+        "test": "setUpClass (test_r157_v66_ledger116_sources_and_approval.R157V66)"
+      },
+      {
+        "kind": "ERROR",
+        "test": "test_baseline_and_receipt_reuse_without_new_transfer (test_r158_v66_minicpm5_kolibri_source_scope.R158Source.test_baseline_and_receipt_reuse_without_new_transfer)"
+      },
+      {
+        "kind": "ERROR",
+        "test": "setUpClass (test_r158_v67_japanese_tts_two_independent_trained_states.R158JapaneseTTS)"
+      },
+      {
+        "kind": "ERROR",
+        "test": "setUpClass (test_r159_post116_immutable_selection_and_false_approval.R159Post116SourceAndApproval)"
+      },
+      {
+        "kind": "ERROR",
+        "test": "setUpClass (test_r159_v66_small_origins_and_plamo_revision.R159SourceAndRightsRegression)"
+      },
+      {
+        "kind": "ERROR",
+        "test": "setUpClass (test_r160_v68_compact_four_file_hash_and_approval.V68)"
+      },
+      {
+        "kind": "ERROR",
+        "test": "setUpClass (test_r160_v68_three_small_originals.R160V68ThreeCompactOriginals)"
+      },
+      {
+        "kind": "ERROR",
+        "test": "test_no_double_download_parent_and_holds (test_r161_v70_three_origins_and_no_implicit_approval.R161V70SourceAndGuards.test_no_double_download_parent_and_holds)"
+      },
+      {
+        "kind": "ERROR",
+        "test": "setUpClass (test_r162_v69_tts_adapter_publisher_sha_and_gates.R162)"
+      },
+      {
+        "kind": "ERROR",
+        "test": "setUpClass (test_r163_v71_complete_uncensored_source_and_all210_stops.R163V71FullSourceAndStop)"
+      },
+      {
+        "kind": "ERROR",
+        "test": "test_current_selection_and_acquisition_not_changed (test_r164_v71_missed_inkling_source_and_no_download.R164.test_current_selection_and_acquisition_not_changed)"
+      },
+      {
+        "kind": "ERROR",
+        "test": "setUpClass (test_r166_v71_three_small_sources_parent_parity_no_approval.R166SourceProof)"
+      },
+      {
+        "kind": "ERROR",
+        "test": "setUpClass (test_r167_v72_robotrack_17m_vs_noncommercial_warp.R167RoboTrackStudy)"
+      },
+      {
+        "kind": "ERROR",
+        "test": "test_parent_116_reported_compatible_sha_not_owner_local (test_r167_v73_inkling_unbound_posttraining_compact_source.R167V73.test_parent_116_reported_compatible_sha_not_owner_local)"
+      },
+      {
+        "kind": "ERROR",
+        "test": "setUpClass (test_r223_runtime_preflight.R223)"
+      },
+      {
+        "kind": "FAIL",
+        "test": "test_reported_seven_exact_scopes_stay_out (test_r122_deduplicated_manifest.R122Tests.test_reported_seven_exact_scopes_stay_out)"
+      },
+      {
+        "kind": "FAIL",
+        "test": "test_canonical_old_265_211_133_reported_plus_no_new_approval (test_r168_v73_four_uncensored_research_source_selection.R168UncensoredTrainedStateStudy.test_canonical_old_265_211_133_reported_plus_no_new_approval)"
+      },
+      {
+        "kind": "FAIL",
+        "test": "test_historical_117_core_rows_provenance_preserved_inside_133_and_beyond (test_r168_v73_synthetic_approval_and_ledger133_integrity.R168ApprovalAndLedger.test_historical_117_core_rows_provenance_preserved_inside_133_and_beyond)"
+      },
+      {
+        "kind": "FAIL",
+        "test": "test_receipt_counts_hashes_and_capacity_not_physical (test_r169_v74_portfolio_composition.V74Composition.test_receipt_counts_hashes_and_capacity_not_physical)"
+      },
+      {
+        "kind": "FAIL",
+        "test": "test_join_and_stop (test_r180_v83_gigaedge.GigaEdgeResearch.test_join_and_stop)"
+      },
+      {
+        "kind": "FAIL",
+        "test": "test_join (test_r189_v93_tinycast_forecast.TinyCastFormal.test_join)"
+      },
+      {
+        "kind": "FAIL",
+        "test": "test_join_and_stop (test_r198_v102_tofazzol.TofazzolFormal.test_join_and_stop)"
+      },
+      {
+        "kind": "FAIL",
+        "test": "test_current_and_decision (test_r204b_tinycast_wheel_metadata.TestR204b.test_current_and_decision)"
+      },
+      {
+        "kind": "FAIL",
+        "test": "test_receipt (test_r213_toto_reference.R213.test_receipt)"
+      },
+      {
+        "kind": "FAIL",
+        "test": "test_canonical_joins_and_gates (test_r214_horizon_preservation.Horizon.test_canonical_joins_and_gates)"
+      },
+      {
+        "kind": "FAIL",
+        "test": "test_current_repository_all_asset_states_and_protected_choices (test_research_round20.ResearchRound20Tests.test_current_repository_all_asset_states_and_protected_choices)"
+      }
+    ],
+    "full_suite_passed": false
+  },
+  "independent_review": {
+    "source_and_release_review": "completed separately from integration",
+    "source_manifest_regression_review": "completed separately from integration"
+  },
+  "git_diff_check": {
+    "status": "PASS"
+  },
+  "historical_acquisition_ledger_modified": false,
+  "selected_asset_set_changed": false,
+  "approved_queue_entries": 0,
+  "hosted_github_actions_run": false,
+  "workflow_note": "Relevant workflows are workflow_dispatch only. Local validation is not a hosted Actions run.",
+  "model_payload_downloaded": false,
+  "owner_local_hash_verified": false,
+  "offline_restore_verified": false,
+  "verifier_sha256": "0255d422da6059b4b343e998138bb6ccfbb6137ffe921820b7a4317ec75400d3",
+  "tests_sha256": "de71d0e9c31e1e370c41c8dcf1e5be307566988df1abdbb865a8fc9c660896da"
+}
