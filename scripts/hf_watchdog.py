@@ -46,20 +46,21 @@ def main():
     ap.add_argument("repo")
     ap.add_argument("revision")
     ap.add_argument("local_dir")
+    ap.add_argument("files", nargs="*", help="optional subset of filenames to download")
     args = ap.parse_args()
     dest = Path(args.local_dir)
     dest.mkdir(parents=True, exist_ok=True)
-    names = expected_files(args.repo, args.revision)
+    names = list(args.files) if args.files else expected_files(args.repo, args.revision)
     env = dict(os.environ, HF_HOME="D:\\_hfhome")
     for attempt in range(1, MAX_RESTARTS + 1):
         if complete(dest, names):
             print(f"ALL {len(names)} FILES PRESENT", flush=True)
             return 0
         print(f"=== attempt {attempt}: starting hf download ===", flush=True)
+        cmd = ["hf", "download", args.repo, *names, "--revision", args.revision,
+               "--local-dir", str(dest), "--max-workers", "1"]
         child = subprocess.Popen(
-            ["hf", "download", args.repo, "--revision", args.revision,
-             "--local-dir", str(dest), "--max-workers", "1"],
-            env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            cmd, env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         last_size, last_change = tree_bytes(dest), time.time()
         while child.poll() is None:
             time.sleep(30)

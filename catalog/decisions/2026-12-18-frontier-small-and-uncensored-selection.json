@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "kind": "OWNER_DIRECTED_FRONTIER_SMALL_AND_UNCENSORED_SELECTION",
+  "date_jst": "2026-12-18",
+  "owner_directive": "Use the drive to the limit (no safety-side margin beyond a small working reserve). Prioritize sub-30B frontier-class open models (4B rivaling GPT-5 class, 20B frontier class) and regulation-prone uncensored/NSFW/LoRA originals.",
+  "research_method": "Hugging Face Hub public API (websearch integration unavailable): keyword searches uncensored/heretic/abliterated/NSFW/LoRA/DFlash/world model plus direct frontier candidates; verified per-repo revision, gated flag, license tag and file sizes.",
+  "selected": [
+    {"repo_id": "RedHatAI/Inkling-2-Mini-speculator.dflash2", "license": "Apache-2.0", "bytes_reference": 778000000, "reason": "Independent trained speculative drafter; previously selected, resume to completion"},
+    {"repo_id": "nvidia/Alpamayo2-Edge-DFlash2", "license": "OpenMDW-1.1", "bytes_reference": 895000000, "reason": "NVIDIA trained DFlash2 companion for Alpamayo2-Edge"},
+    {"repo_id": "Qwen/Qwen3-Reranker-4B", "license": "see repo LICENSE", "bytes_reference": 8060000000, "reason": "Current selection contract requires conditional active; resume to completion"},
+    {"repo_id": "Qwen/Qwen3.5-4B", "license": "apache-2.0", "bytes_reference": 9343000000, "reason": "4B-class frontier-competitive open model (owner directive)"},
+    {"repo_id": "microsoft/Phi-4-mini-instruct", "license": "mit", "bytes_reference": 7694000000, "reason": "3.8B-class frontier-competitive open model"},
+    {"repo_id": "openai/gpt-oss-20b", "license": "apache-2.0", "bytes_reference": 13790000000, "reason": "20B frontier-class open model; canonical safetensors only (metal/original duplicate formats excluded per no-duplicate rule)"},
+    {"repo_id": "HauhauCS/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive", "license": "apache-2.0", "bytes_reference": 5158000000, "reason": "Uncensored aggressive edit of Qwen3.5-4B; single Q8_0 format plus mmproj only"},
+    {"repo_id": "ScottzillaSystems/qwen-image-edit-plus-nsfw-lora", "license": "openrail++", "bytes_reference": 590000000, "reason": "Standalone NSFW image-edit LoRA; regulation-prone, preserve now"},
+    {"repo_id": "lopi999/Wan2.2-I2V_General-NSFW-LoRA", "license": "mit", "bytes_reference": 1233000000, "reason": "NSFW I2V video LoRA (high/low noise pair)"},
+    {"repo_id": "axiomofmind/Moss-image-nsfw-uncensored-lora-GGUF", "license": "apache-2.0", "bytes_reference": 185000000, "reason": "NSFW uncensored image LoRA, compact GGUF form"}
+  ],
+  "held": [
+    {"repo_id": "HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive", "reason": "Gemma license terms require act-specific review; 61GB across 12 quantizations of one trained state"},
+    {"repo_id": "Qwen/Qwen4-35B-A3B", "reason": "113.7GB exceeds remaining free space after this selection"},
+    {"repo_id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF", "reason": "602.7GB; GGUF duplicate format of the same trained weights (no-duplicate rule)"},
+    {"repo_id": "f23gg/NSFW-LORA-Qwen-Image-2.1", "reason": "No license stated in repo"},
+    {"repo_id": "naver-ai/seoul-world-model", "reason": "CC-BY-NC-4.0 noncommercial"},
+    {"repo_id": "mossloras/moss-image-lora-archive", "reason": "~1TB archive, license unclear"},
+    {"repo_id": "leeyunjai/easydetect-hub", "reason": "72.8GB exceeds remaining budget; license other/unclear"}
+  ],
+  "capacity_policy": "Owner override: the repository 200GB figure is a planning reservation, not a download constraint. Downloads stop only when actual free space would fall below a 5GB working reserve.",
+  "download_approved": true,
+  "model_execution_authorized": false
+}
