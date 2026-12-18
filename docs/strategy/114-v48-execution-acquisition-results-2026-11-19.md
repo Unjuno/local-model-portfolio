@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 193 (verified 181, partial 0, failed 0, held 4)
-- Verified files: 3105
-- Verified source bytes: 2735990728032
+- Models: 203 (verified 191, partial 0, failed 0, held 4)
+- Verified files: 3210
+- Verified source bytes: 2783672993734
 - Minimum observed free bytes: 68341252096 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -202,6 +202,16 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Phips/PULSE` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `Qwen/Qwen3-VL-2B-Instruct` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `tencent/Hy-Memory-30B-A3B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
+| `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
+| `Qwen/Qwen3.5-4B` | `851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a` | VERIFIED | 14/14 | apache-2.0 |
+| `microsoft/Phi-4-mini-instruct` | `cfbefacb99257ffa30c83adab238a50856ac3083` | VERIFIED | 21/21 | mit |
+| `openai/gpt-oss-20b` | `6cee5e81ee83917806bbde320786a8fb61efebee` | VERIFIED | 14/14 | apache-2.0 |
+| `HauhauCS/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive` | `c09cdbcdb1fefad6d335809d445621b5f5ba0c6e` | VERIFIED | 4/4 | apache-2.0 |
+| `ScottzillaSystems/qwen-image-edit-plus-nsfw-lora` | `66e89e998dd4ea1a359c4bf0dd5e17d2f0b06ef0` | VERIFIED | 3/3 | openrail++ |
+| `lopi999/Wan2.2-I2V_General-NSFW-LoRA` | `9fe7b18187b02e4bd403f353e5aeea130b471111` | VERIFIED | 4/4 | mit |
+| `axiomofmind/Moss-image-nsfw-uncensored-lora-GGUF` | `a21e2465ff6a3ba099439fa9b8c4af708ed19761` | VERIFIED | 7/7 | apache-2.0 |
+| `nvidia/Alpamayo2-Edge-DFlash2` | `fd8174bf4ecd0cdd0db110559843aa5382d33385` | VERIFIED | 5/5 | openmdw-1.1 |
 
 Weight files were compared against publisher LFS SHA-256; ordinary Git blobs were compared by Git blob SHA-1. 'size-only' means no publisher hash existed.
 Gated models without verified owner entitlement were recorded as HOLD and no payload was acquired for them.
