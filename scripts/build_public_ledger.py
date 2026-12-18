@@ -23,6 +23,7 @@ LOCAL_FINALREPAIR = Path("D:/AI_VAULT/state/ledger/final-repairs-ledger.json")
 LOCAL_FRONTIER = Path("D:/AI_VAULT/state/ledger/frontier-verify-ledger.json")
 LOCAL_ORNITH = Path("D:/AI_VAULT/state/ledger/ornith-ledger.json")
 LOCAL_MINISTRAL = Path("D:/AI_VAULT/state/ledger/ministral-ledger.json")
+LOCAL_VOXTRAL = Path("D:/AI_VAULT/state/ledger/voxtral-ledger.json")
 LOCAL_OWNER_EXCL = Path("D:/AI_VAULT/state/ledger/owner-excluded-ledger.json")
 OUT = Path("catalog/execution/2026-11-19-acquisition-ledger.json")
 MD = Path("docs/strategy/114-v48-execution-acquisition-results-2026-11-19.md")
@@ -42,7 +43,8 @@ def main():
     all_entries = []
     for p in (LOCAL, LOCAL_WAVE2, LOCAL_CONT, LOCAL_LARGE, LOCAL_OCT,
               LOCAL_INTEGRATE, LOCAL_EXCLUDED, LOCAL_FINALREPAIR,
-              LOCAL_OWNER_EXCL, LOCAL_FRONTIER, LOCAL_ORNITH, LOCAL_MINISTRAL):
+              LOCAL_OWNER_EXCL, LOCAL_FRONTIER, LOCAL_ORNITH,
+              LOCAL_MINISTRAL, LOCAL_VOXTRAL):
         if p.exists():
             d = json.loads(p.read_text(encoding="utf-8"))
             all_entries.extend(d.get("entries", []))

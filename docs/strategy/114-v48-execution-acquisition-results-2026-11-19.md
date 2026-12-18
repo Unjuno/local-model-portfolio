@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 205 (verified 193, partial 0, failed 0, held 4)
-- Verified files: 3219
-- Verified source bytes: 2818031111867
+- Models: 206 (verified 194, partial 0, failed 0, held 4)
+- Verified files: 3220
+- Verified source bytes: 2826890558715
 - Minimum observed free bytes: 68341252096 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -214,6 +214,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `nvidia/Alpamayo2-Edge-DFlash2` | `fd8174bf4ecd0cdd0db110559843aa5382d33385` | VERIFIED | 5/5 | openmdw-1.1 |
 | `mradermacher/Ornith-1.5-9B-uncensored-GGUF` | `6fd9d4f96fc8efe5032032a2635898f744903d01` | VERIFIED | 3/3 | apache-2.0 |
 | `mistralai/Ministral-3-14B-Reasoning-2512` | `5d85865c0abc856c74b7e34088d66660f3d6db40` | VERIFIED | 6/6 | apache-2.0 |
+| `mistralai/Voxtral-Mini-4B-Realtime-2602` | `8160ae27f7475eb76809dc4ac296817a05fc60e8` | VERIFIED | 1/1 | apache-2.0 |
 
 Weight files were compared against publisher LFS SHA-256; ordinary Git blobs were compared by Git blob SHA-1. 'size-only' means no publisher hash existed.
 Gated models without verified owner entitlement were recorded as HOLD and no payload was acquired for them.
