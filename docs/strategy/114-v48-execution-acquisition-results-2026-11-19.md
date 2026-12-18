@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 193 (verified 185, partial 0, failed 0, held 4)
-- Verified files: 3205
-- Verified source bytes: 2800417828810
+- Models: 193 (verified 181, partial 0, failed 0, held 4)
+- Verified files: 3105
+- Verified source bytes: 2735990728032
 - Minimum observed free bytes: 68341252096 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -47,7 +47,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice` | `85e237c12c027371202489a0ec509ded67b5e4b5` | VERIFIED | 12/12 | apache-2.0 |
 | `speridlabs/idol` | `2731c2291fc65a797c5cb627a5e5526fc1490902` | VERIFIED | 6/6 | apache-2.0 |
 | `facebook/vjepa2-vitg-fpc64-384` | `12ca91694b230e0d4b5b0078af6f4ae1d51e933d` | VERIFIED | 4/4 | apache-2.0 |
-| `Qwen/Qwen3-VL-2B-Instruct` | `89644892e4d85e24eaac8bacfd4f463576704203` | VERIFIED | 11/11 | apache-2.0 |
 | `boltz-community/boltz-2` | `6fdef46d763fee7fbb83ca5501ccceff43b85607` | VERIFIED | 3/3 | mit |
 | `Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign` | `5ecdb67327fd37bb2e042aab12ff7391903235d3` | VERIFIED | 12/12 | apache-2.0 |
 | `Qwen/Qwen3-TTS-12Hz-1.7B-Base` | `fd4b254389122332181a7c3db7f27e918eec64e3` | VERIFIED | 12/12 | apache-2.0 |
@@ -74,7 +73,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Qwen/Qwen3.8-27B` | `37561816e66b5b9153b1b64c10968c18c1e6f4a0` | VERIFIED | 30/30 | apache-2.0 |
 | `meta-models/Muse-Glimmer-30B` | `1297fd7dfeac4598948a5d15886968435c81c2b7` | VERIFIED | 11/11 | apache-2.0 |
 | `ibm-granite/granite-switch-4.1-30b` | `eb206725d03c0f1c409ce3aa512afe325fdf8731` | VERIFIED | 25/25 | apache-2.0 |
-| `tencent/Hy-Memory-30B-A3B` | `64a460a94d5498b7316fb02395c72d01c47a7347` | VERIFIED | 58/58 | apache-2.0 |
 | `google/gemma-4-31B` | `5bbc2fb1c1b2c611d06e3d9f23c170ba21659d89` | VERIFIED | 9/9 | apache-2.0 |
 | `allenai/Olmo-3-1125-32B` | `c2b61dae89a1ad10e4ad5653d0e46b590902607b` | VERIFIED | 23/23 | apache-2.0 |
 | `EPFLiGHT/OLMo-2-32B-MeditronFO` | `04c6953977c3a9f913e3d08a6c23edaae6bd6459` | VERIFIED | 23/23 | apache-2.0 |
@@ -82,7 +80,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `openai/gpt-oss-120b` | `b5c939de8f754692c1647ca79fbf85e8c1e70f8a` | VERIFIED | 34/34 | apache-2.0 |
 | `Qwen/Qwen3.5-35B-A3B-Base` | `0f0813072d2358973511097385626f21fcb6d422` | VERIFIED | 24/24 | apache-2.0 |
 | `OctoMed/OctoMed-32B` | `7b480e62a0f59139aa504e67d62974b83e360200` | VERIFIED | 10/10 | apache-2.0 |
-| `OpenUncensored/Inkling-2-Mini-Uncensored-LoRA` | `b328f8112173024d0f097aba1ea09e5f475ca7f9` | VERIFIED | 5/5 | apache-2.0 |
 | `satellitedown/Inkling-2-Mini-abliterated-ingine` | `6e823ba0031071d549e4973ec8caf86873cf60db` | VERIFIED | 20/20 | apache-2.0 |
 | `kobimusic/dettato-grouper` | `5a94cea2329f53228d7bcf1fd6a9f8d9778cc75b` | VERIFIED | 5/5 | apache-2.0 |
 | `PhalaCloud/Qwen3.8-27B-Uncensored-LoRA` | `588752bc181b999247f0e7df578bbc55d2b920e9` | VERIFIED | 7/7 | apache-2.0 |
@@ -155,7 +152,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `JusperLee/DBS-TIGER-DnR` | `22da7d4cd3ea63f9365181008bff1c0d2ab6fb2b` | VERIFIED | 4/4 | apache-2.0 |
 | `Firoj112/pawp-tts-300k` | `e7f3c94053ea88e9c17df1264475f4a41d90529e` | VERIFIED | 23/23 | cc-by-4.0 |
 | `iapp/OpenThai2.2-OCR-Text-20261127` | `81237a7e44cee9588ca31bea0f0abdf0653adcb1` | VERIFIED | 17/17 | apache-2.0 |
-| `Phips/PULSE` | `88198f08a21166c9b934cdca4760eaf1a250cb9d` | VERIFIED | 26/26 | mit |
 | `ai-sage/GigaEdge-Enhance` | `f1553bd1859bcef52d0037a0ebe4d17da293548e` | VERIFIED | 13/13 | mit |
 | `inworld/sava` | `1beae7c1dd0df6b0f92030644fc905eb087dc6a0` | VERIFIED | 13/13 | apache-2.0 |
 | `allenai/RoboTracker` | `3bda363815dca4395b855ba0e7737517300f937f` | VERIFIED | 3/3 | apache-2.0 |
@@ -202,6 +198,10 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `FrontiersMind/NandiBERT-150M` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `Qwen/Qwen3-Reranker-0.6B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `nvidia/Nemotron-3.5-Parse` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `OpenUncensored/Inkling-2-Mini-Uncensored-LoRA` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `Phips/PULSE` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `Qwen/Qwen3-VL-2B-Instruct` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `tencent/Hy-Memory-30B-A3B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 
 Weight files were compared against publisher LFS SHA-256; ordinary Git blobs were compared by Git blob SHA-1. 'size-only' means no publisher hash existed.
 Gated models without verified owner entitlement were recorded as HOLD and no payload was acquired for them.
