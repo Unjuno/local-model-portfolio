@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "kind": "OWNER_DIRECTED_MISTRAL_FRONTIER_SELECTION",
+  "date_jst": "2026-12-18",
+  "owner_directive": "Mistral just released an exceptionally strong latest model; other frontier-class models also exist. Research, add what is needed, swap out what is not. Use capacity to the limit (5GB working reserve only).",
+  "research_method": "Hugging Face Hub API: mistralai org sorted by downloads and lastModified; per-repo revision/gated/license/file-size verification via blobs=true.",
+  "selected": [
+    {"repo_id": "mistralai/Ministral-3-14B-Reasoning-2512", "license": "apache-2.0", "gated": false, "revision_sha": "5d85865c0abc856c74b7e34088d66660f3d6db40", "downloads_reference": 303292, "canonical_format": "sharded safetensors (6 shards, 27.9GB); consolidated.safetensors excluded as duplicate format of the same trained weights", "format_rationale": "Resumable shards survive the flaky external HDD; single-file consolidated repeatedly stalled."}
+  ],
+  "deferred_capacity": [
+    {"repo_id": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF", "reason": "Queued after Ministral reasoning; re-evaluate when free space allows (10.7GB single Q8_0)"},
+    {"repo_id": "mistralai/Voxtral-Mini-4B-Realtime-2602", "reason": "8.9GB single-file realtime audio model; next after Ministral reasoning if space remains"},
+    {"repo_id": "mistralai/Mistral-Multimodal-Embed-1B", "reason": "2.5GB embedding model; next if space remains"}
+  ],
+  "excluded": [
+    {"repo_id": "mistralai/NemoChonk-Flash-422B-A24B-Preview", "reason": "422B preview, far beyond capacity/parameter policy"},
+    {"repo_id": "mistralai/NemoChonk-Nano-95B-A7B-Preview", "reason": "95B preview"},
+    {"repo_id": "mistralai/Mistral-Large-3-675B-Instruct-2512-NVFP4", "reason": "675B, far beyond capacity"}
+  ],
+  "download_approved": true,
+  "model_execution_authorized": false
+}
