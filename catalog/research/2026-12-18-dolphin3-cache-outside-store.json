@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "kind": "RECONCILIATION_FINDING_READ_ONLY",
+  "date_jst": "2026-12-18",
+  "repo_id": "dphn/Dolphin3.0-Llama3.1-8B",
+  "revision_sha": "f065677950dfc7e708d518d64cf1f5041ee007a0",
+  "observed_location": "local Hugging Face cache on the D drive (NOT the archival store)",
+  "observed_bytes": 16080000000,
+  "files_present": 13,
+  "lfs_weight_files_verified_sha256": 5,
+  "verified_files": [
+    "model-00001-of-00004.safetensors",
+    "model-00002-of-00004.safetensors",
+    "model-00003-of-00004.safetensors",
+    "model-00004-of-00004.safetensors",
+    "tokenizer.json"
+  ],
+  "verification_note": "All files carrying a publisher LFS SHA-256 match. Remaining small files are ordinary Git blobs (metadata, tokenizer configs).",
+  "acquisition_receipt": "state/acquisitions/dphn-dolphin3-llama3.1-8b-2026-11-03.json exists but has no destination or verified count.",
+  "finding": "Valid Dolphin3 learned weights exist on the owner drive only as a runtime cache, not in the archive store, and are absent from the execution ledger.",
+  "recommended_action": "Owner move of the verified snapshot into the archive store (same volume, no extra space), then register a ledger receipt. Not done automatically because relocating existing data requires owner instruction.",
+  "space_effect": "none; relocation within the same volume",
+  "download_approved": false,
+  "model_execution_authorized": false
+}
