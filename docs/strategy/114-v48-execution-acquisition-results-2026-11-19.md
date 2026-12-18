@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 203 (verified 191, partial 0, failed 0, held 4)
-- Verified files: 3210
-- Verified source bytes: 2783672993734
+- Models: 204 (verified 192, partial 0, failed 0, held 4)
+- Verified files: 3213
+- Verified source bytes: 2790140970659
 - Minimum observed free bytes: 68341252096 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -212,6 +212,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `lopi999/Wan2.2-I2V_General-NSFW-LoRA` | `9fe7b18187b02e4bd403f353e5aeea130b471111` | VERIFIED | 4/4 | mit |
 | `axiomofmind/Moss-image-nsfw-uncensored-lora-GGUF` | `a21e2465ff6a3ba099439fa9b8c4af708ed19761` | VERIFIED | 7/7 | apache-2.0 |
 | `nvidia/Alpamayo2-Edge-DFlash2` | `fd8174bf4ecd0cdd0db110559843aa5382d33385` | VERIFIED | 5/5 | openmdw-1.1 |
+| `mradermacher/Ornith-1.5-9B-uncensored-GGUF` | `6fd9d4f96fc8efe5032032a2635898f744903d01` | VERIFIED | 3/3 | apache-2.0 |
 
 Weight files were compared against publisher LFS SHA-256; ordinary Git blobs were compared by Git blob SHA-1. 'size-only' means no publisher hash existed.
 Gated models without verified owner entitlement were recorded as HOLD and no payload was acquired for them.
