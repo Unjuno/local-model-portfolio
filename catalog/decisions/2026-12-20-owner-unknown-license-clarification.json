@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "kind": "OWNER_POLICY_CLARIFICATION_UNKNOWN_LICENSE",
+  "date_jst": "2026-12-20",
+  "owner_statement": "Even where a license is unknown: verify safety, and if the asset is important, download it.",
+  "interpretation": {
+    "selection": "License metadata unknown does not by itself exclude an item (already policies/selection-decision-v17.json hard_boundaries.no_auto_reject_from_license_metadata_unknown).",
+    "acquisition": "For important assets with unknown/unspecified license the owner authorizes acquisition after a safety check, in addition to the normal fixed-revision and hash verification.",
+    "safety_check": "Static only: never import, execute or unpickle downloaded content; treat all repository code as data; record file types and any executable content in the receipt.",
+    "still_held": [
+      "Gated models without owner entitlement (publisher access control is not bypassed)",
+      "Capacity: the 200GB figure is a planning reservation; transfers keep a 5GB working reserve",
+      "Explicit owner exclusions and required_excluded contract entries"
+    ]
+  },
+  "acquired_under_clarification": [
+    "LiquidAI/LFM3-1.7B",
+    "ausboss/Qwen-Image-2.1-Consistency-LoRA",
+    "LiquidAI/LFM2.5-VL-3B-DSpark"
+  ],
+  "model_execution_authorized": false,
+  "does_not_change_required_excluded": true
+}

@@ -2,10 +2,10 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 217 (verified 192, partial 0, failed 0, held 12)
-- Verified files: 3203
-- Verified source bytes: 2844749603056
-- Minimum observed free bytes: 10888749056 (200 GB floor maintained: False)
+- Models: 220 (verified 195, partial 0, failed 0, held 12)
+- Verified files: 3243
+- Verified source bytes: 2849113256560
+- Minimum observed free bytes: 6524936192 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
 | --- | --- | --- | --- | --- |
@@ -183,6 +183,9 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Nanbeige/Nanbeige4.3-3B` | `2840e39d4ab71e0b7fc34c9ee2b3acfcae134a12` | VERIFIED | 18/18 | apache-2.0 |
 | `adventists-ai/Sophon-Realtime-v2-29B` | `4bef90167c658d7bcf6f038ea04c998ce3d5b755` | VERIFIED | 123/123 | apache-2.0 |
 | `nvidia/c-fast-foundationstereo` | `c71bfc0e017e140d41453d7da632cd5dd6208171` | VERIFIED | 6/6 | other |
+| `ausboss/Qwen-Image-2.1-Consistency-LoRA` | `58897a02f4f60f88376eab5676738dd45e5ed1a2` | VERIFIED | 11/11 | other |
+| `LiquidAI/LFM2.5-VL-3B-DSpark` | `af77e9306a26e8625fde74d2a3051ab6d21bd955` | VERIFIED | 5/5 | other |
+| `LiquidAI/LFM3-1.7B` | `f72dfe953f534820b0cbbbff63b003fd2d43ced5` | VERIFIED | 24/24 | other |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
