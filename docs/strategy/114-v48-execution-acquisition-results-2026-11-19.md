@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 238 (verified 208, partial 0, failed 0, held 11)
-- Verified files: 3410
-- Verified source bytes: 2830814345506
+- Models: 239 (verified 209, partial 0, failed 0, held 11)
+- Verified files: 3413
+- Verified source bytes: 2841554115858
 - Minimum observed free bytes: 3860025344 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -197,6 +197,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `LiquidAI/audio-fc` | `960a9181620488a1770e61376643aef218ee9f41` | VERIFIED | 7/7 | cc-by-4.0 |
 | `nvidia/compute-eval` | `aa0a36ec78820e7d1574b7ec8a21551f39ee5753` | VERIFIED | 43/43 | other |
 | `laion/Alexandria-Inkling-2-Mini-Knowledge-Units-LoRA-r128` | `f690d1b53828681e18ad633bf3ba6c6826a527cb` | VERIFIED | 23/23 | cc-by-4.0 |
+| `DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF` | `44338b9e1de418f4b7452a8289159d6ae48774cb` | VERIFIED | 3/3 | apache-2.0 |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
