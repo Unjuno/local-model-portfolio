@@ -2,7 +2,7 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 236 (verified 207, partial 0, failed 0, held 12)
+- Models: 235 (verified 207, partial 0, failed 0, held 11)
 - Verified files: 3390
 - Verified source bytes: 2813173511888
 - Minimum observed free bytes: 3860025344 (200 GB floor maintained: False)
@@ -236,7 +236,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `mistralai/Ministral-3-14B-Reasoning-2512` | `5d85865c0abc856c74b7e34088d66660f3d6db40` | VERIFIED | 6/6 | apache-2.0 |
 | `mistralai/Voxtral-Mini-4B-Realtime-2602` | `8160ae27f7475eb76809dc4ac296817a05fc60e8` | VERIFIED | 1/1 | apache-2.0 |
 | `DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF` | `None` | HOLD_CAPACITY_200GB_FLOOR | 0/0 | None |
-| `Qwen/Qwen4-35B-A3B` | `None` | HOLD_CAPACITY | 0/0 | None |
 | `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `None` | HOLD_CAPACITY | 0/0 | None |
 | `CohereLabs/aya-vision-32b` | `None` | HOLD_GATED_AND_RIGHTS | 0/0 | None |
 | `FunAudioLLM/Qwen-Audio-3.1-Jev` | `None` | HOLD_RIGHTS | 0/0 | None |
