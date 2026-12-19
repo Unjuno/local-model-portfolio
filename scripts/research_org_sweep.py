@@ -22,7 +22,12 @@ ORGS = ["mistralai", "meta-models", "Qwen", "LiquidAI", "nvidia", "tencent",
         "openbmb", "inclusionAI", "HuggingFace", "EPFLiGHT", "microsoft", "apple",
         "google", "deepseek-ai", "moonshotai", "zai-org", "MiniMaxAI", "stepfun-ai",
         "KRAFTON", "upstage", "LGAI-EXAONE", "sbintuitions", "llm-jp", "cyberagent",
-        "rinna", "pfnet", "SakanaAI", "baidu", "rednote-hilab", "Salesforce"]
+        "rinna", "pfnet", "SakanaAI", "baidu", "rednote-hilab", "Salesforce",
+        "ibm-granite", "allenai", "facebook", "openai", "stabilityai", "runwayml",
+        "briaai", "black-forest-labs", "ideogram-ai", "Lightricks", "alibaba",
+        "ByteDance", "ByteDance-Seed", "MiniMax", "xiaomi", "sensenova", "zhipu",
+        "stockmark", "karakuri", "Fujitsu", "NTT", "hitachi", "sony", "Lightblue",
+        "tenginjapan", "PreferredAI"]
 DUP = re.compile(r"(-GGUF|-FP8|-FP4|-NVFP4|-INT4|-MLX|-GPTQ|-AWQ|-W4A16|-W4AFP8|-A8W8|-bnb|-exl\d|-i1-GGUF|-imatrix|_gguf|\.gguf)$", re.I)
 
 
