@@ -33,10 +33,9 @@ def main():
             if item.name == ".cache":
                 continue
             target = dest / item.name
-            if item.is_dir():
-                shutil.copytree(item, target, dirs_exist_ok=True)
-            else:
-                shutil.copy2(item, target)
+            if target.exists():
+                continue
+            shutil.move(str(item), str(target))
         print(f"=== {repo} copied to store ===", flush=True)
         shutil.rmtree(stage, ignore_errors=True)
     print("PLAN QUEUE COMPLETE", flush=True)
