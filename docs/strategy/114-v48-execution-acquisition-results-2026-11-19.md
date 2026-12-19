@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 236 (verified 208, partial 0, failed 0, held 11)
-- Verified files: 3406
-- Verified source bytes: 2843191674192
+- Models: 237 (verified 209, partial 0, failed 0, held 11)
+- Verified files: 3412
+- Verified source bytes: 2848736039455
 - Minimum observed free bytes: 3860025344 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -245,6 +245,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `mistralai/Mistral-Multimodal-Embed-1B` | `bfdaf7bd6fd65a1c3c5cbb3cecf884ce153751ff` | VERIFIED | 1/1 | apache-2.0 |
 | `Qwen/Qwen4-35B-A3B` | `c93e56b88723044caa5fb44d752795e41f7a0cc8` | VERIFIED | 55/55 | apache-2.0 |
 | `openbmb/MiniCPM5-15B-A2.5B` | `060a32668a2363f99451509bac436c103e7c5268` | VERIFIED | 16/16 | apache-2.0 |
+| `meta-models/Muse-Glimmer-1.5-30B-assistant` | `f8417c127ef82fd30337acd210ea2a89c9f9f65c` | VERIFIED | 6/6 | apache-2.0 |
 
 Weight files were compared against publisher LFS SHA-256; ordinary Git blobs were compared by Git blob SHA-1. 'size-only' means no publisher hash existed.
 Gated models without verified owner entitlement were recorded as HOLD and no payload was acquired for them.
