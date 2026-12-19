@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-19T07:35:59.843469+00:00",
+  "generated_at": "2026-12-19T15:00:51.022028+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,14 +14,14 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 220,
-    "models_verified": 195,
+    "models_total": 222,
+    "models_verified": 197,
     "models_partial": 0,
     "models_failed": 0,
     "models_held": 12,
-    "files_verified_total": 3243,
-    "bytes_verified_total": 2849113256560,
-    "minimum_free_bytes_observed": 6524936192,
+    "files_verified_total": 3263,
+    "bytes_verified_total": 2849914573557,
+    "minimum_free_bytes_observed": 5723013120,
     "minimum_free_floor_bytes": 200000000000,
     "free_floor_maintained": false
   },
@@ -8462,6 +8462,66 @@
       "started_at": "2026-12-19T07:31:45.477676+00:00",
       "finished_at": "2026-12-19T07:35:43.961002+00:00",
       "free_bytes_after": 6524936192
+    },
+    {
+      "repo_id": "google/gnm-v4",
+      "revision_sha": "e79c193317f634d9d608118cd15035fe7ed69a03",
+      "source_manifest": "local-discovered/sweep-google__gnm-v4.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 6,
+      "files_verified": 6,
+      "source_bytes": 87471712,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 4,
+        "sha256-vs-publisher": 2
+      },
+      "file_status_counts": {
+        "VERIFIED": 6
+      },
+      "weight_files_sha256": [
+        {
+          "path": "v4_0/gnm_head.npz",
+          "sha256": "89bfb586614cf9baf7afbbe552877d6e96ea9d1877117fb8d01ebca0b0a2fc44"
+        },
+        {
+          "path": "v4_0/gnm_openxr_head.npz",
+          "sha256": "92b12b276fa9612c529ff58ff68847691ba31ec3551f498f8f7e32a5dc544229"
+        }
+      ],
+      "started_at": "2026-12-19T14:58:35.779924+00:00",
+      "finished_at": "2026-12-19T14:58:52.855003+00:00",
+      "free_bytes_after": 6437408768
+    },
+    {
+      "repo_id": "LiquidAI/LFM2.5-Embedding-350M",
+      "revision_sha": "650bb3b73b340c6752956e2335c66c981557cc17",
+      "source_manifest": "local-discovered/sweep-LiquidAI__LFM2.5-Embedding-350M.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "other",
+      "hold_reason": null,
+      "files_total": 14,
+      "files_verified": 14,
+      "source_bytes": 713845285,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 13,
+        "sha256-vs-publisher": 1
+      },
+      "file_status_counts": {
+        "VERIFIED": 14
+      },
+      "weight_files_sha256": [
+        {
+          "path": "model.safetensors",
+          "sha256": "e2909cdd28e938b224bc043c6138dfbb88817bfd1443e98087156b0f077e2007"
+        }
+      ],
+      "started_at": "2026-12-19T14:58:53.107863+00:00",
+      "finished_at": "2026-12-19T15:00:31.022812+00:00",
+      "free_bytes_after": 5723013120
     },
     {
       "repo_id": "mistralai/Mistral-Small-4-119B-2603",
