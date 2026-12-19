@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MODEL_FAMILY_RESEARCH_AND_SELECTION",
+  "date_jst": "2026-12-20",
+  "owner_directive": "Muse and Muse Gemma 1.5 have been released. Research thoroughly; update the repository if needed (repository updates only, no downloads required).",
+  "publisher": "meta-models",
+  "research_method": "Hugging Face Hub API: author=meta-models sorted by lastModified; per-repo revision, gated flag, license and file sizes via blobs=true; keyword searches Muse / Muse Gemma / Muse-Gemma.",
+  "identity_note": "The owner's 'Muse Gemma 1.5' corresponds to the publisher's Muse-Glimmer-1.5 series released 2026-12-18. Separate community Gemma-4-E4B finetunes named 'muse-gemma4e4b-*' also exist but are third-party derivatives, not publisher originals.",
+  "selected_originals": [
+    {
+      "repo_id": "meta-models/Muse-Glimmer-1.5-30B",
+      "revision_sha": "4bc2b4050e",
+      "license": "apache-2.0",
+      "gated": false,
+      "files": 24,
+      "publisher_bytes": 59582000000,
+      "reason": "Successor trained state of the already-selected Muse-Glimmer-30B; distinct learned weights worth preserving."
+    },
+    {
+      "repo_id": "meta-models/Muse-Glimmer-1.5-30B-assistant",
+      "revision_sha": "f8417c127e",
+      "license": "apache-2.0",
+      "gated": false,
+      "files": 6,
+      "publisher_bytes": 5544000000,
+      "reason": "Separately trained assistant/draft state; the earlier Muse-Glimmer-30B-assistant was likewise treated as a distinct outcome."
+    }
+  ],
+  "excluded_duplicate_formats": [
+    {"repo_id": "meta-models/Muse-Glimmer-1.5-30B-GGUF", "reason": "Same trained weights, GGUF serialization"},
+    {"repo_id": "meta-models/Muse-Glimmer-1.5-30B-INT4", "reason": "Same trained weights, INT4 quantization"},
+    {"repo_id": "meta-models/Muse-Glimmer-1.5-30B-NVFP4", "reason": "Same trained weights, NVFP4 quantization"},
+    {"repo_id": "meta-models/Muse-Glimmer-1.5-30B-NVFP4-assistant", "reason": "Quantized form of the assistant"},
+    {"repo_id": "meta-models/Muse-Glimmer-1.5-30B-INT4-assistant", "reason": "Quantized form of the assistant"},
+    {"repo_id": "meta-models/Muse-Glimmer-1.5-30B-ExecuTorch", "reason": "Runtime export of the same weights"}
+  ],
+  "excluded_by_policy": [
+    {"repo_id": "meta-models/Muse-Spark-Open-816B-A42B", "reason": "816B total, far above the 150B baseline and capacity"},
+    {"repo_id": "meta-models/Muse-Spark-Open-816B-A42B-NVFP4", "reason": "816B family; also a quantized duplicate format"}
+  ],
+  "research_only_community_derivatives": [
+    {"repo_id": "0bserverx/Muse-Glimmer-30B-Heretic-Uncensored-GGUF", "decision": "research", "reason": "Community uncensored edit of Muse-Glimmer-30B (GGUF)"},
+    {"repo_id": "cvgro/Muse-Glimmer-30B-Uncensored-Heretic-GGUF", "decision": "research", "reason": "Community uncensored edit"},
+    {"repo_id": "mradermacher/muse-gemma4e4b-heretic-GGUF", "decision": "research", "reason": "Community Gemma-4-E4B heretic finetune; Gemma license acts require review"},
+    {"repo_id": "MCult01/muse-gemma4e4b-heretic", "decision": "research", "reason": "Community Gemma-4-E4B finetune"},
+    {"repo_id": "Dirty-Muse-Writer-v01-Uncensored-Erotica-NSFW", "decision": "research", "reason": "NSFW community finetune (mradermacher GGUF)"}
+  ],
+  "canonical_integration": false,
+  "download_approved": false,
+  "model_execution_authorized": false,
+  "reason_no_download": "Owner asked for repository updates only; free space is also about 11GB."
+}
