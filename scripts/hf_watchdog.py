@@ -15,7 +15,8 @@ import time
 import urllib.request
 from pathlib import Path
 
-STALL_SECONDS = 600
+STALL_SECONDS = 420
+WORKERS = os.environ.get("HF_MAX_WORKERS", "1")
 MAX_RESTARTS = 60
 
 
@@ -58,7 +59,7 @@ def main():
             return 0
         print(f"=== attempt {attempt}: starting hf download ===", flush=True)
         cmd = ["hf", "download", args.repo, *names, "--revision", args.revision,
-               "--local-dir", str(dest), "--max-workers", "1"]
+               "--local-dir", str(dest), "--max-workers", WORKERS]
         child = subprocess.Popen(
             cmd, env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         last_size, last_change = tree_bytes(dest), time.time()
