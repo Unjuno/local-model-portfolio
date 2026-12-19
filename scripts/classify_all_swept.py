@@ -28,8 +28,26 @@ def api(repo):
             "revision": m.get("sha")}
 
 
+OWNER_EXCLUDED_PREFIXES = ("autogluon/chronos", "mistralai/Timestral", "Datadog/Toto",
+                           "abel-lab/Simons", "raws-labs/tinycast")
+
+
+def owner_excluded_ids():
+    ids = set()
+    for p in Path("D:/AI_VAULT/state/ledger").glob("*.json"):
+        try:
+            d = json.loads(p.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        for e in d.get("entries", []):
+            if str(e.get("status", "")).startswith("EXCLUDED_BY_OWNER"):
+                ids.add(e.get("repo_id"))
+    return ids
+
+
 def main():
     d = json.loads(REC.read_text(encoding="utf-8"))
+    owner_excl = owner_excluded_ids()
     raw = {x["id"] for x in d.get("raw_found", [])}
     meta = d.setdefault("candidate_metadata", {})
     done = {x.get("repo_id") for x in d.get("final_classification", [])}
@@ -49,7 +67,9 @@ def main():
             continue
         gb = (e.get("bytes") or 0) / 1e9
         lic = str(e.get("license") or "").lower()
-        if e.get("gated"):
+        if repo in owner_excl or repo.startswith(OWNER_EXCLUDED_PREFIXES):
+            cls = "owner_excluded"
+        elif e.get("gated"):
             cls = "gated_access_hold"
         elif DUP.search(repo):
             cls = "duplicate_format"
