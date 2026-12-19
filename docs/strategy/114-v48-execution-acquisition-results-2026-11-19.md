@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 237 (verified 209, partial 0, failed 0, held 11)
-- Verified files: 3412
-- Verified source bytes: 2848736039455
+- Models: 237 (verified 207, partial 0, failed 0, held 11)
+- Verified files: 3387
+- Verified source bytes: 2830600300946
 - Minimum observed free bytes: 3860025344 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -48,7 +48,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `facebook/vjepa2-vitg-fpc64-384` | `12ca91694b230e0d4b5b0078af6f4ae1d51e933d` | VERIFIED | 4/4 | apache-2.0 |
 | `boltz-community/boltz-2` | `6fdef46d763fee7fbb83ca5501ccceff43b85607` | VERIFIED | 3/3 | mit |
 | `Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign` | `5ecdb67327fd37bb2e042aab12ff7391903235d3` | VERIFIED | 12/12 | apache-2.0 |
-| `Qwen/Qwen3-TTS-12Hz-1.7B-Base` | `fd4b254389122332181a7c3db7f27e918eec64e3` | VERIFIED | 12/12 | apache-2.0 |
 | `Qwen/Qwen3-ASR-1.7B` | `7278e1e70fe206f11671096ffdd38061171dd6e5` | VERIFIED | 11/11 | apache-2.0 |
 | `maya-research/maya2-native` | `87a83efdd6551e038246b6b37836a6264713eec3` | VERIFIED | 13/13 | apache-2.0 |
 | `ibm-granite/granite-speech-5.0-2b` | `ec49ca6b1a5e7e9176127e09cb303ab78cbacdf7` | VERIFIED | 14/14 | apache-2.0 |
@@ -137,7 +136,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `laion/emotional-roleplay-finetuning-dataset` | `68acdac74d30c12140fe3ebb9a5db30c7247cf1c` | VERIFIED | 11/11 | cc-by-4.0 |
 | `nvidia/OpenCodeInstruct` | `8f3ba5bafe4d6e8db46082cf7ae6741bc370604d` | VERIFIED | 52/52 | cc-by-4.0 |
 | `nvidia/OpenMathInstruct-2` | `469216e3f46f4dacf476b382e192485ea51a143e` | VERIFIED | 59/59 | cc-by-4.0 |
-| `OVHaiLLM/Olala-v1.0-mini-7A1B-base` | `7b631f39cd160dfe396c68a8564fef178e215c86` | VERIFIED | 13/13 | apache-2.0 |
 | `OVHaiLLM/Olala-v1.0-mini-7A1B` | `94836be2ae9bfd5c7c7e7f68f481c9f14f2ee6ea` | VERIFIED | 20/20 | apache-2.0 |
 | `nvidia/Cosmos3-Nano-Sim-Bimanual` | `da4d2c09175e2a6dd5b237265318066d5134312e` | VERIFIED | 91/91 | other |
 | `nvidia/Cosmos3-Nano-Sim-Auto` | `bea7452062866fdd8eebe4c38f305d02baed3699` | VERIFIED | 45/45 | other |
@@ -222,6 +220,8 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `meta-models/Muse-Glimmer-30B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `mistralai/Ministral-3-14B-Instruct-2512` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `openbmb/MiniCPM5-2B-Base` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `OVHaiLLM/Olala-v1.0-mini-7A1B-base` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `Qwen/Qwen3-TTS-12Hz-1.7B-Base` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `Qwen/Qwen3.5-4B` | `851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a` | VERIFIED | 14/14 | apache-2.0 |

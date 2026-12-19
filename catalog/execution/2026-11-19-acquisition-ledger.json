@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-19T18:51:44.690840+00:00",
+  "generated_at": "2026-12-19T18:54:20.410170+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -15,12 +15,12 @@
   },
   "summary": {
     "models_total": 237,
-    "models_verified": 209,
+    "models_verified": 207,
     "models_partial": 0,
     "models_failed": 0,
     "models_held": 11,
-    "files_verified_total": 3412,
-    "bytes_verified_total": 2848736039455,
+    "files_verified_total": 3387,
+    "bytes_verified_total": 2830600300946,
     "minimum_free_bytes_observed": 3860025344,
     "minimum_free_floor_bytes": 200000000000,
     "free_floor_maintained": false
@@ -1359,38 +1359,6 @@
       "started_at": "2026-11-19T06:45:32.302186+00:00",
       "finished_at": "2026-11-19T06:52:29.526530+00:00",
       "free_bytes_after": 2775224201216
-    },
-    {
-      "repo_id": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
-      "revision_sha": "fd4b254389122332181a7c3db7f27e918eec64e3",
-      "source_manifest": "local-discovered/Qwen__Qwen3-TTS-12Hz-1.7B-Base.json",
-      "priority_group": "",
-      "status": "VERIFIED",
-      "license": "apache-2.0",
-      "hold_reason": null,
-      "files_total": 12,
-      "files_verified": 12,
-      "source_bytes": 4544228181,
-      "verification_methods": {
-        "git-blob-sha1-vs-publisher": 10,
-        "sha256-vs-publisher": 2
-      },
-      "file_status_counts": {
-        "VERIFIED": 12
-      },
-      "weight_files_sha256": [
-        {
-          "path": "model.safetensors",
-          "sha256": "38fc7fc51c5e776e840414b6fd443962e9411b9654888fd7913e4da643cb857c"
-        },
-        {
-          "path": "speech_tokenizer/model.safetensors",
-          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
-        }
-      ],
-      "started_at": "2026-11-19T06:52:29.635752+00:00",
-      "finished_at": "2026-11-19T06:59:13.812837+00:00",
-      "free_bytes_after": 2770679947264
     },
     {
       "repo_id": "Qwen/Qwen3-ASR-1.7B",
@@ -5915,39 +5883,6 @@
       "free_bytes_after": 540094148608
     },
     {
-      "repo_id": "OVHaiLLM/Olala-v1.0-mini-7A1B-base",
-      "revision_sha": "7b631f39cd160dfe396c68a8564fef178e215c86",
-      "source_manifest": "local-discovered/rem-OVHaiLLM__Olala-v1.0-mini-7A1B-base.json",
-      "priority_group": "",
-      "status": "VERIFIED",
-      "license": "apache-2.0",
-      "hold_reason": null,
-      "files_total": 13,
-      "files_verified": 13,
-      "source_bytes": 13591510328,
-      "verification_methods": {
-        "git-blob-sha1-vs-publisher": 10,
-        "sha256-vs-publisher": 3
-      },
-      "file_status_counts": {
-        "VERIFIED": 12,
-        "DEDUP_VERIFIED": 1
-      },
-      "weight_files_sha256": [
-        {
-          "path": "Public-Summary-of-Training-Content.pdf",
-          "sha256": "5df6ab28363df6b9f34000787fd32c1a0b77b6d56dc79d9d18e3be507b9b9020"
-        },
-        {
-          "path": "tokenizer.json",
-          "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506"
-        }
-      ],
-      "started_at": "2026-11-26T11:39:20.658522+00:00",
-      "finished_at": "2026-11-26T11:56:41.742658+00:00",
-      "free_bytes_after": 526502596608
-    },
-    {
       "repo_id": "OVHaiLLM/Olala-v1.0-mini-7A1B",
       "revision_sha": "94836be2ae9bfd5c7c7e7f68f481c9f14f2ee6ea",
       "source_manifest": "local-discovered/rem-OVHaiLLM__Olala-v1.0-mini-7A1B.json",
@@ -9585,6 +9520,42 @@
       "status": "EXCLUDED_BY_OWNER",
       "license": null,
       "hold_reason": "Owner 2026-12-20 capacity policy: remove old-version/lower-compatibility models. Pretrain Base of retained MiniCPM5-2B instruct",
+      "files_total": 0,
+      "files_verified": 0,
+      "source_bytes": 0,
+      "verification_methods": {},
+      "file_status_counts": {},
+      "weight_files_sha256": [],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "OVHaiLLM/Olala-v1.0-mini-7A1B-base",
+      "revision_sha": null,
+      "source_manifest": "owner capacity directive 2026-12-20",
+      "priority_group": null,
+      "status": "EXCLUDED_BY_OWNER",
+      "license": null,
+      "hold_reason": "Owner 2026-12-20 capacity policy. Base of retained Olala-v1.0-mini-7A1B instruct (owner capacity policy: remove lower-compatibility versions)",
+      "files_total": 0,
+      "files_verified": 0,
+      "source_bytes": 0,
+      "verification_methods": {},
+      "file_status_counts": {},
+      "weight_files_sha256": [],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+      "revision_sha": null,
+      "source_manifest": "owner capacity directive 2026-12-20",
+      "priority_group": null,
+      "status": "EXCLUDED_BY_OWNER",
+      "license": null,
+      "hold_reason": "Owner 2026-12-20 capacity policy. Base of retained Qwen3-TTS VoiceDesign state (owner capacity policy)",
       "files_total": 0,
       "files_verified": 0,
       "source_bytes": 0,
