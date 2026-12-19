@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 209 (verified 196, partial 0, failed 0, held 5)
-- Verified files: 3225
-- Verified source bytes: 2845100579791
+- Models: 209 (verified 191, partial 0, failed 0, held 5)
+- Verified files: 3197
+- Verified source bytes: 2844472030541
 - Minimum observed free bytes: 68341252096 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -31,7 +31,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `udgamlabs/Lilavati-Checker` | `7edaac6de4cfe7127f973d8641335c4cb2f84b08` | VERIFIED | 6/6 | apache-2.0 |
 | `udgamlabs/Lilavati` | `5aef8c4b79fa6b8aaf5d63a1e8dd05ca572fe25d` | VERIFIED | 6/6 | apache-2.0 |
 | `nvidia/Kumo-Relational` | `efdbb110daea5aae123447864a64612e8a3dc6be` | VERIFIED | 5/5 | openmdw-1.1 |
-| `autogluon/chronos-2` | `60088152a34e242427b44c3100014473a0157d53` | VERIFIED | 3/3 | apache-2.0 |
 | `Zyphra/ZONOS3-Mini` | `2921b8821772b0bd10a04456863d21abf9d2f283` | VERIFIED | 66/66 | apache-2.0 |
 | `lerobot/smolvla_base` | `5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6` | VERIFIED | 7/7 | apache-2.0 |
 | `ibm-granite/granite-speech-5.0-470m-turboctc` | `91dcb0605daf65f88dbb04fef015c423241d941d` | VERIFIED | 7/7 | apache-2.0 |
@@ -100,7 +99,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `CohereLabs/aya_dataset` | `f9ea04583f02a8f86404ff6c58bf75fe637df8a2` | VERIFIED | 6/6 | apache-2.0 |
 | `JetBrains/Mellum2.1-12B-A2.5B-Thinking-MTP` | `d55846102dd1c047e95d4841070f88290227c3b7` | VERIFIED | 17/17 | apache-2.0 |
 | `tencent/Hy-SimulMT-30B-A3B` | `56c233df75bf09e386aa6282b01730b461afc83f` | VERIFIED | 53/53 | apache-2.0 |
-| `mistralai/Timestral-28M` | `49b26409ac87b5935539a5d8ffe7f397b720db47` | VERIFIED | 6/6 | other |
 | `Cactus-Compute/mirage` | `3d03cee88c0acbe4e71b94b567ab14e6e55f40c9` | VERIFIED | 5/5 | apache-2.0 |
 | `KittenML/kitten-tts-2-pico` | `a5632deac7d92f6178db814d933eba746a97f2dc` | VERIFIED | 33/33 | apache-2.0 |
 | `apple/FastFrames-S` | `aa099efcedf1b65447106bf9004cde75821f7387` | VERIFIED | 6/6 | apple-amlr |
@@ -110,11 +108,9 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `saidutta69/LFM3-VL-2B-heretic` | `f4cf2cfb5b1289ca4ca10c6c71eb17d147c8c795` | VERIFIED | 25/25 | other |
 | `OpenMOSS-Team/MOSS-VL-Realtime` | `d1f71a588deaf2b9b9cea7c6fff66cb10847cc86` | VERIFIED | 20/20 | apache-2.0 |
 | `nvidia/Cosmos3-Nano-Sim-Transfer` | `45510d5b8cefa338b7abc01eb702cf1e9cdf6742` | VERIFIED | 44/44 | other |
-| `mistralai/Timestral-5M` | `bdd20cfc15a3fea0e4cb5ccef37f8d3ca7aa335f` | VERIFIED | 6/6 | other |
 | `tencent/WeMM-Video-2B` | `821690998399cac0f55bb7f7f805ebafa650c3a4` | VERIFIED | 27/27 | apache-2.0 |
 | `baselabs/bison-1` | `bf8350b2c59eb6c36e95d02a2af870aec18724a7` | VERIFIED | 16/16 | other |
 | `nchapman/Qwen3.5-0.8B-Heretic-LoRA` | `92e2ae29c379d7378c696511ec9c70ace8be1434` | VERIFIED | 16/16 | apache-2.0 |
-| `Datadog/Toto-2.0-4m` | `8306a9801cf98c0f5ffe4b2dcc8f496e616d84d9` | VERIFIED | 7/7 | apache-2.0 |
 | `inclusionAI/LingSante-Pulse-1.0` | `51582cc8487ab0e0f48d866bfc0124afbaf6562a` | VERIFIED | 7/7 | mit |
 | `ostris/primal_vae` | `dc3e96c879e8cf4247c9474c3109bc2847099b50` | VERIFIED | 14/14 | apache-2.0 |
 | `tencent/WeMM-Ecom-0.8B` | `b40297975d72386f1c53103371d80ae0e5a9bd58` | VERIFIED | 20/20 | apache-2.0 |
@@ -148,7 +144,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `OVHaiLLM/Olala-v1.0-mini-7A1B` | `94836be2ae9bfd5c7c7e7f68f481c9f14f2ee6ea` | VERIFIED | 20/20 | apache-2.0 |
 | `nvidia/Cosmos3-Nano-Sim-Bimanual` | `da4d2c09175e2a6dd5b237265318066d5134312e` | VERIFIED | 91/91 | other |
 | `nvidia/Cosmos3-Nano-Sim-Auto` | `bea7452062866fdd8eebe4c38f305d02baed3699` | VERIFIED | 45/45 | other |
-| `raws-labs/tinycast` | `9635a27b66a73fedd6e88120c72c7f91427d216e` | VERIFIED | 6/6 | apache-2.0 |
 | `JusperLee/DBS-TIGER-DnR` | `22da7d4cd3ea63f9365181008bff1c0d2ab6fb2b` | VERIFIED | 4/4 | apache-2.0 |
 | `Firoj112/pawp-tts-300k` | `e7f3c94053ea88e9c17df1264475f4a41d90529e` | VERIFIED | 23/23 | cc-by-4.0 |
 | `iapp/OpenThai2.2-OCR-Text-20261127` | `81237a7e44cee9588ca31bea0f0abdf0653adcb1` | VERIFIED | 17/17 | apache-2.0 |
@@ -202,6 +197,11 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Phips/PULSE` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `Qwen/Qwen3-VL-2B-Instruct` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `tencent/Hy-Memory-30B-A3B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `autogluon/chronos-2` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `mistralai/Timestral-28M` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `mistralai/Timestral-5M` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `Datadog/Toto-2.0-4m` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `raws-labs/tinycast` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `Qwen/Qwen3.5-4B` | `851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a` | VERIFIED | 14/14 | apache-2.0 |
