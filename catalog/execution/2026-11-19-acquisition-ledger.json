@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-19T19:05:15.833579+00:00",
+  "generated_at": "2026-12-19T19:13:40.576958+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,13 +14,13 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 239,
-    "models_verified": 209,
+    "models_total": 241,
+    "models_verified": 211,
     "models_partial": 0,
     "models_failed": 0,
     "models_held": 11,
-    "files_verified_total": 3413,
-    "bytes_verified_total": 2841554115858,
+    "files_verified_total": 3439,
+    "bytes_verified_total": 2847732285934,
     "minimum_free_bytes_observed": 3860025344,
     "minimum_free_floor_bytes": 200000000000,
     "free_floor_maintained": false
@@ -535,7 +535,7 @@
     {
       "repo_id": "lightonai/LightOnOCR-3-0.8B",
       "revision_sha": "36d8636925327c671bd8e479c517a004f7566bd9",
-      "source_manifest": "manifests/drafts/lightonocr-3-0.8b-2026-10-30.candidate.json",
+      "source_manifest": "local-discovered/mix-lightonai__LightOnOCR-3-0.8B.json",
       "priority_group": "",
       "status": "VERIFIED",
       "license": "apache-2.0",
@@ -564,9 +564,9 @@
           "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
         }
       ],
-      "started_at": "2026-11-18T15:56:09.455857+00:00",
-      "finished_at": "2026-11-18T16:02:32.190084+00:00",
-      "free_bytes_after": 2969617440768
+      "started_at": "2026-12-19T19:09:35.800232+00:00",
+      "finished_at": "2026-12-19T19:09:40.345621+00:00",
+      "free_bytes_after": 10283614208
     },
     {
       "repo_id": "openai/whisper-large-v3-turbo",
@@ -8923,6 +8923,75 @@
       "started_at": "2026-12-19T18:54:08.594340+00:00",
       "finished_at": "2026-12-19T19:04:53.031056+00:00",
       "free_bytes_after": 13390548992
+    },
+    {
+      "repo_id": "microsoft/Sico-GUI-0.8B",
+      "revision_sha": "47fd0a531fb595765c3aac35f39eda6fa68201db",
+      "source_manifest": "local-discovered/mix-microsoft__Sico-GUI-0.8B.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "mit",
+      "hold_reason": null,
+      "files_total": 13,
+      "files_verified": 13,
+      "source_bytes": 1728825082,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 10,
+        "sha256-vs-publisher": 3
+      },
+      "file_status_counts": {
+        "VERIFIED": 13
+      },
+      "weight_files_sha256": [
+        {
+          "path": "assets/brand.png",
+          "sha256": "c32548b154a3c727be017f8b4e3a0a1b4cb877a45c3d465438f516e06a10a728"
+        },
+        {
+          "path": "model.safetensors",
+          "sha256": "e6387662a189dab15478ea3c4185cb4bda4ae8f7cd347d3b814a4a1bfd575281"
+        },
+        {
+          "path": "tokenizer.json",
+          "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+        }
+      ],
+      "started_at": "2026-12-19T19:09:30.845738+00:00",
+      "finished_at": "2026-12-19T19:09:35.677594+00:00",
+      "free_bytes_after": 10283622400
+    },
+    {
+      "repo_id": "microsoft/Sico-GUI-2B",
+      "revision_sha": "6eb7330c22c38265627c6021bb6ce4d84358edee",
+      "source_manifest": "local-discovered/mix-microsoft__Sico-GUI-2B.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "mit",
+      "hold_reason": null,
+      "files_total": 13,
+      "files_verified": 13,
+      "source_bytes": 4449344994,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 10,
+        "sha256-vs-publisher": 3
+      },
+      "file_status_counts": {
+        "DEDUP_VERIFIED": 8,
+        "VERIFIED": 5
+      },
+      "weight_files_sha256": [
+        {
+          "path": "model.safetensors",
+          "sha256": "10de024fe2e1d6a6c6f1038cabf9165d980e739e5c1acf87c6737e30d15f32cb"
+        },
+        {
+          "path": "tokenizer.json",
+          "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+        }
+      ],
+      "started_at": "2026-12-19T19:09:40.477848+00:00",
+      "finished_at": "2026-12-19T19:12:36.396139+00:00",
+      "free_bytes_after": 7211732992
     },
     {
       "repo_id": "mistralai/Mistral-Small-4-119B-2603",
