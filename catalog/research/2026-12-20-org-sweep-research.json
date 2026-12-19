@@ -9284,5 +9284,210 @@
       "decision": "HOLD_CAPACITY",
       "hold_reason": "16.05GB total exceeds free space 5.17GB; parent Qwen4-35B-A3B is itself capacity-held (113.7GB). Register as a preservation profile candidate after parent acquisition."
     }
-  ]
+  ],
+  "family_selection_recommendations": {
+    "openbmb/MiniCPM5-15B-A2.5B": {
+      "preserve_final": [
+        "openbmb/MiniCPM5-15B-A2.5B"
+      ],
+      "preserve_pretrain": [
+        "openbmb/MiniCPM5-15B-A2.5B-Base"
+      ],
+      "optional_stage": [
+        "openbmb/MiniCPM5-15B-A2.5B-SFT"
+      ],
+      "skip_redundant_stage": [
+        "Midtrain"
+      ],
+      "exclude_formats": [
+        "GGUF",
+        "GPTQ",
+        "MLX",
+        "Q3_gud-LCO-GGUF",
+        "Q4_K_M-LCO-GGUF"
+      ]
+    },
+    "KRAFTON/Raon-1-mini": {
+      "preserve_final": [
+        "KRAFTON/Raon-1-mini"
+      ],
+      "preserve_dependency": [
+        "KRAFTON/Raon-1-mini-dflash2"
+      ],
+      "exclude_formats": [
+        "gguf",
+        "mlx",
+        "nvfp4"
+      ],
+      "note": "preview variants are earlier states of the same release line"
+    },
+    "meta-models/Muse-Glimmer-1.5-30B": {
+      "preserve_final": [
+        "meta-models/Muse-Glimmer-1.5-30B"
+      ],
+      "preserve_dependency": [
+        "meta-models/Muse-Glimmer-1.5-30B-assistant"
+      ],
+      "exclude_formats": [
+        "GGUF",
+        "INT4",
+        "NVFP4",
+        "ExecuTorch",
+        "INT4-assistant",
+        "NVFP4-assistant"
+      ]
+    },
+    "ai-forever/Viridian-1-8B": {
+      "preserve_final": [
+        "ai-forever/Viridian-1-8B-Preview-SFT"
+      ],
+      "preserve_pretrain": [
+        "ai-forever/Viridian-1-8B-Pretrain-Preview"
+      ],
+      "optional_context_max": [
+        "ai-forever/Viridian-1-8B-Midtrain-256K-Flash-Preview"
+      ],
+      "skip_redundant_stage": [
+        "Midtrain-4K",
+        "Midtrain-64K",
+        "Midtrain-256K",
+        "Preview-SFT-FP8"
+      ],
+      "note": "Flash is an optimized runtime profile of the 256K stage"
+    },
+    "tencent/WeMM-Embedding-Omni": {
+      "preserve_scale_floor": [
+        "tencent/WeMM-Embedding-Omni-3B"
+      ],
+      "preserve_scale_ceiling": [
+        "tencent/WeMM-Embedding-Omni-9B"
+      ],
+      "optional_mid": [
+        "tencent/WeMM-Embedding-Omni-5B"
+      ],
+      "exclude_formats": [
+        "5B-FP8",
+        "9B-FP8"
+      ]
+    },
+    "microsoft/moge-2": {
+      "preserve_edge": [
+        "microsoft/moge-2-vits-normal"
+      ],
+      "preserve_max": [
+        "microsoft/moge-2-vitl-normal"
+      ],
+      "skip_redundant": [
+        "moge-2-vitb-normal",
+        "moge-2-vitl"
+      ],
+      "rights": "hold pending CC-BY-NC-SA act review"
+    },
+    "ibm-granite/granite-docling-v2": {
+      "preserve": [
+        "ibm-granite/granite-docling-v2-2b",
+        "ibm-granite/granite-docling-v2-500m"
+      ],
+      "exclude_formats": [
+        "2b-mlx",
+        "500m-mlx"
+      ]
+    },
+    "kyutai/mirage-Qwen3.5": {
+      "preserve_scale_floor": [
+        "kyutai/mirage-Qwen3.5-0.8B"
+      ],
+      "preserve_scale_ceiling": [
+        "kyutai/mirage-Qwen3.5-9B"
+      ],
+      "optional_mid": [
+        "kyutai/mirage-Qwen3.5-4B"
+      ],
+      "skip_redundant": [
+        "9B-demo"
+      ],
+      "rights": "Qwen parent license act review"
+    },
+    "internlm/Sage-Decision-1.5": {
+      "preserve_scale_floor": [
+        "internlm/Sage-Decision-1.5-0.8B"
+      ],
+      "preserve_mid": [
+        "internlm/Sage-Decision-1.5-9B"
+      ],
+      "optional": [
+        "internlm/Sage-Decision-1.5-27B"
+      ],
+      "skip_redundant": [
+        "2B",
+        "4B"
+      ],
+      "note": "scale points; license review required"
+    },
+    "stabilityai/stable-diffusion-3.5": {
+      "preserve_original": [
+        "stabilityai/stable-diffusion-3.5-medium",
+        "stabilityai/stable-diffusion-3.5-large",
+        "stabilityai/stable-diffusion-3.5-large-turbo"
+      ],
+      "exclude_runtime_profiles": [
+        "*-amdnpu",
+        "*_m1.0_npu"
+      ],
+      "access": "gated; owner entitlement required"
+    },
+    "pfnet/plamo-3": {
+      "preserve_original_already_selected": [
+        "pfnet/plamo-3-translate-31b"
+      ],
+      "consider_distinct_financial": [
+        "pfnet/plamo-3-8b-fin-omni-exp1"
+      ],
+      "skip_redundant": [
+        "pfnet/plamo-3-0.8b-fin-omni-exp1",
+        "all FP8/NVFP4/W4A16/W4AFP8/GGUF/MLX duplicates"
+      ],
+      "note": "plamo community license act review"
+    },
+    "ideogram-ai/Ideogram-4.6": {
+      "preserve_original": [
+        "ideogram-ai/Ideogram-4.6-dev"
+      ],
+      "preserve_prompt_model": [
+        "ideogram-ai/Ideogram-4.6-dev-prompt-enhancer"
+      ],
+      "exclude_formats": [
+        "Comfy",
+        "fp8",
+        "nf4"
+      ],
+      "access": "gated"
+    },
+    "Lightricks/LTX-2.3": {
+      "preserve_all_distinct_lora_functions": [
+        "Clean-Plate",
+        "Colorization",
+        "Day-To-Night",
+        "Deblur",
+        "Decompression",
+        "Ingredients",
+        "Pixel-Spatial-Upscaler",
+        "Water-Simulation",
+        "Foley-V2A"
+      ],
+      "note": "each LoRA is a distinct learned function but all are gated; catalog as separate gated holds"
+    },
+    "llm-jp/llm-jp-4.1": {
+      "preserve_final": [
+        "llm-jp/llm-jp-4.1-8b-thinking-sft",
+        "llm-jp/llm-jp-4.1-33b-thinking-eagle3"
+      ],
+      "optional": [
+        "llm-jp-llm-jp-4.1-8b-thinking-interleaved-sft",
+        "llm-jp-llm-jp-4.1-32b-a3b-thinking-eagle3",
+        "llm-jp-llm-jp-4.1-8b-thinking-eagle3"
+      ],
+      "note": "eagle3 are trained drafts depending on their targets"
+    }
+  }
 }
