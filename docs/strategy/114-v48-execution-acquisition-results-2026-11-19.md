@@ -2,10 +2,10 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 222 (verified 197, partial 0, failed 0, held 12)
-- Verified files: 3263
-- Verified source bytes: 2849914573557
-- Minimum observed free bytes: 5723013120 (200 GB floor maintained: False)
+- Models: 223 (verified 198, partial 0, failed 0, held 12)
+- Verified files: 3269
+- Verified source bytes: 2850001282028
+- Minimum observed free bytes: 5636276224 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
 | --- | --- | --- | --- | --- |
@@ -188,6 +188,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `LiquidAI/LFM3-1.7B` | `f72dfe953f534820b0cbbbff63b003fd2d43ced5` | VERIFIED | 24/24 | other |
 | `google/gnm-v4` | `e79c193317f634d9d608118cd15035fe7ed69a03` | VERIFIED | 6/6 | apache-2.0 |
 | `LiquidAI/LFM2.5-Embedding-350M` | `650bb3b73b340c6752956e2335c66c981557cc17` | VERIFIED | 14/14 | other |
+| `google/gnm-v3` | `76f76c8ecdb506e1ac5970d0d88338d2b8f61555` | VERIFIED | 6/6 | apache-2.0 |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
