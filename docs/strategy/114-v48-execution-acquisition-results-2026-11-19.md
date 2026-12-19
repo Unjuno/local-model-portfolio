@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 235 (verified 210, partial 0, failed 0, held 12)
-- Verified files: 3384
-- Verified source bytes: 2851777097150
+- Models: 235 (verified 206, partial 0, failed 0, held 12)
+- Verified files: 3335
+- Verified source bytes: 2699497777718
 - Minimum observed free bytes: 3860025344 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -70,14 +70,12 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `HuggingFaceBio/Carbon-X` | `17de89165e25c49e7de4f845d0e5d464469de359` | VERIFIED | 10/10 | apache-2.0 |
 | `microsoft/Fara1.5-27B` | `299c8406a6c6256d45ec200d1ac12b34c5599d9b` | VERIFIED | 21/21 | mit |
 | `Qwen/Qwen3.8-27B` | `37561816e66b5b9153b1b64c10968c18c1e6f4a0` | VERIFIED | 30/30 | apache-2.0 |
-| `meta-models/Muse-Glimmer-30B` | `1297fd7dfeac4598948a5d15886968435c81c2b7` | VERIFIED | 11/11 | apache-2.0 |
 | `ibm-granite/granite-switch-4.1-30b` | `eb206725d03c0f1c409ce3aa512afe325fdf8731` | VERIFIED | 25/25 | apache-2.0 |
 | `google/gemma-4-31B` | `5bbc2fb1c1b2c611d06e3d9f23c170ba21659d89` | VERIFIED | 9/9 | apache-2.0 |
 | `allenai/Olmo-3-1125-32B` | `c2b61dae89a1ad10e4ad5653d0e46b590902607b` | VERIFIED | 23/23 | apache-2.0 |
 | `EPFLiGHT/OLMo-2-32B-MeditronFO` | `04c6953977c3a9f913e3d08a6c23edaae6bd6459` | VERIFIED | 23/23 | apache-2.0 |
 | `Nanbeige/Nanbeige4.3-33B` | `df919e1e2cf077a22204c78b6c826bf3db18bc08` | VERIFIED | 22/22 | apache-2.0 |
 | `openai/gpt-oss-120b` | `b5c939de8f754692c1647ca79fbf85e8c1e70f8a` | VERIFIED | 34/34 | apache-2.0 |
-| `Qwen/Qwen3.5-35B-A3B-Base` | `0f0813072d2358973511097385626f21fcb6d422` | VERIFIED | 24/24 | apache-2.0 |
 | `OctoMed/OctoMed-32B` | `7b480e62a0f59139aa504e67d62974b83e360200` | VERIFIED | 10/10 | apache-2.0 |
 | `satellitedown/Inkling-2-Mini-abliterated-ingine` | `6e823ba0031071d549e4973ec8caf86873cf60db` | VERIFIED | 20/20 | apache-2.0 |
 | `kobimusic/dettato-grouper` | `5a94cea2329f53228d7bcf1fd6a9f8d9778cc75b` | VERIFIED | 5/5 | apache-2.0 |
@@ -119,7 +117,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `OpenIntelligenceNet/Aion-1.0-Instruct-2.3B-Abliterated` | `266067bc254dbf72d76154016023d1687cc0e3d5` | VERIFIED | 11/11 | mit |
 | `openbmb/MiniCPM5-2B` | `42433e90dad95123ab87729fd7011e7110629556` | VERIFIED | 11/11 | apache-2.0 |
 | `MC7ever/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16-heretic` | `9a9220a20924249e07d782fc0cd912345858728e` | VERIFIED | 16/16 | other |
-| `openbmb/MiniCPM5-2B-Base` | `e09861095569642c3cf632d80e3200ee1d30b547` | VERIFIED | 10/10 | apache-2.0 |
 | `Aleph-Alpha/Kolibri-1.1` | `bfc33150d363f55a86cd4f0f7f79711deb9e0361` | VERIFIED | 42/42 | apache-2.0 |
 | `electroglyph/Inkling-2-Mini-uncensored-LoRA` | `4d81722b2e939460d5b544e5319b80e9b960236b` | VERIFIED | 1/1 | apache-2.0 |
 | `nokeepai/Inkling-2-Mini-Unbound` | `ef74b44edd2851b8e8d221a7313f36c419590430` | VERIFIED | 16/16 | apache-2.0 |
@@ -221,6 +218,10 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `mistralai/Timestral-5M` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `Datadog/Toto-2.0-4m` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `raws-labs/tinycast` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `Qwen/Qwen3.5-35B-A3B-Base` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `meta-models/Muse-Glimmer-30B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `mistralai/Ministral-3-14B-Instruct-2512` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `openbmb/MiniCPM5-2B-Base` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `Qwen/Qwen3.5-4B` | `851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a` | VERIFIED | 14/14 | apache-2.0 |
@@ -242,7 +243,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny` | `None` | HOLD_RIGHTS | 0/0 | None |
 | `facebook/dinov3-vit7b16-pretrain-lvd1689m` | `None` | HOLD_GATED | 0/0 | None |
 | `facebook/universal-brain-base` | `None` | HOLD_RIGHTS | 0/0 | None |
-| `mistralai/Ministral-3-14B-Instruct-2512` | `d5c22c88d8d86ab6a1eb7a0a804720a111810dee` | VERIFIED | 4/4 | apache-2.0 |
 | `mistralai/Mistral-Multimodal-Embed-1B` | `bfdaf7bd6fd65a1c3c5cbb3cecf884ce153751ff` | VERIFIED | 1/1 | apache-2.0 |
 
 Weight files were compared against publisher LFS SHA-256; ordinary Git blobs were compared by Git blob SHA-1. 'size-only' means no publisher hash existed.
