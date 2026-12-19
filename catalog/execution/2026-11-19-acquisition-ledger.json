@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-19T19:16:25.954678+00:00",
+  "generated_at": "2026-12-19T19:29:42.691408+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,13 +14,13 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 241,
-    "models_verified": 210,
+    "models_total": 244,
+    "models_verified": 213,
     "models_partial": 0,
     "models_failed": 0,
     "models_held": 11,
-    "files_verified_total": 3425,
-    "bytes_verified_total": 2833943021260,
+    "files_verified_total": 3491,
+    "bytes_verified_total": 2846724218884,
     "minimum_free_bytes_observed": 3860025344,
     "minimum_free_floor_bytes": 200000000000,
     "free_floor_maintained": false
@@ -8992,6 +8992,127 @@
       "started_at": "2026-12-19T19:09:40.477848+00:00",
       "finished_at": "2026-12-19T19:12:36.396139+00:00",
       "free_bytes_after": 7211732992
+    },
+    {
+      "repo_id": "internlm/Sage-Decision-1.5-0.8B",
+      "revision_sha": "b4a3e6d39d7f358b1f589fad653d6f7b3d0f07a5",
+      "source_manifest": "local-discovered/cap-internlm__Sage-Decision-1.5-0.8B.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 18,
+      "files_verified": 18,
+      "source_bytes": 1736224718,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 14,
+        "sha256-vs-publisher": 4
+      },
+      "file_status_counts": {
+        "VERIFIED": 18
+      },
+      "weight_files_sha256": [
+        {
+          "path": "model-language-0001-save_rank0.safetensors",
+          "sha256": "3028ea7e8073dcee511b4b8a269768217721089bca7f613dd43c6c7ce0f5436a"
+        },
+        {
+          "path": "model-projector-0001-save_rank0.safetensors",
+          "sha256": "52e764804f04eaa35576d21e9b815567314402b86371d54a5bfb27b43e710d8f"
+        },
+        {
+          "path": "model-vision-0001-save_rank0.safetensors",
+          "sha256": "bf8e03e3be40018e51037b46bb8ebe0471e2aceb394ad988632cce2c87d2e177"
+        },
+        {
+          "path": "tokenizer.json",
+          "sha256": "43d60aa08045cab4d8165c8d104ea2badefa956be2750be0dcb0daa86dc9786e"
+        }
+      ],
+      "started_at": "2026-12-19T19:19:24.231868+00:00",
+      "finished_at": "2026-12-19T19:19:28.994427+00:00",
+      "free_bytes_after": 18265583616
+    },
+    {
+      "repo_id": "internlm/Sage-Decision-1.5-2B",
+      "revision_sha": "e1001e75fb37c9c25afcc7e8430fa0705836eae1",
+      "source_manifest": "local-discovered/cap-internlm__Sage-Decision-1.5-2B.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 18,
+      "files_verified": 18,
+      "source_bytes": 4456766399,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 14,
+        "sha256-vs-publisher": 4
+      },
+      "file_status_counts": {
+        "DEDUP_VERIFIED": 8,
+        "VERIFIED": 10
+      },
+      "weight_files_sha256": [
+        {
+          "path": "model-language-0001-save_rank0.safetensors",
+          "sha256": "3b174e2cefa3760f6a432008bfe75b0dcbbcf9804b660c9414b7d6d4e377a860"
+        },
+        {
+          "path": "model-projector-0001-save_rank0.safetensors",
+          "sha256": "038708fc0504708c44ae52c4f0f6b99b070b426c68d000999656fe31c5933873"
+        },
+        {
+          "path": "model-vision-0001-save_rank0.safetensors",
+          "sha256": "ca0e18ef7b32cab7d52f27f4b52a9907bce9eb8e7b0d46c26bbddecb1d10b812"
+        },
+        {
+          "path": "tokenizer.json",
+          "sha256": "43d60aa08045cab4d8165c8d104ea2badefa956be2750be0dcb0daa86dc9786e"
+        }
+      ],
+      "started_at": "2026-12-19T19:19:29.124297+00:00",
+      "finished_at": "2026-12-19T19:22:57.273931+00:00",
+      "free_bytes_after": 14780055552
+    },
+    {
+      "repo_id": "tencent/WeMM-Embedding-Omni-3B",
+      "revision_sha": "11c48a29e8ad836d953e78585f9caa3b63259265",
+      "source_manifest": "local-discovered/cap-tencent__WeMM-Embedding-Omni-3B.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 30,
+      "files_verified": 30,
+      "source_bytes": 6588206507,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 26,
+        "sha256-vs-publisher": 4
+      },
+      "file_status_counts": {
+        "VERIFIED": 30
+      },
+      "weight_files_sha256": [
+        {
+          "path": "assets/omni-performance-overview.png",
+          "sha256": "f55634b9ffe605a07e01cd91a5de3d104c7d3dc57edd03f0d97f59399b6ff4de"
+        },
+        {
+          "path": "model-00001-of-00002.safetensors",
+          "sha256": "4c682762650e878d4288112b0185b2078e0394ab4d876c6623861e2db157da92"
+        },
+        {
+          "path": "model-00002-of-00002.safetensors",
+          "sha256": "419a10803fa8f11ff7b4ed02d3106c9d09435e14766d58ac2c69581170fefebb"
+        },
+        {
+          "path": "tokenizer.json",
+          "sha256": "9f42668a40f4f3e71cbd14654cc87c86d10a22181188399bbc75bc878799fabe"
+        }
+      ],
+      "started_at": "2026-12-19T19:22:57.328776+00:00",
+      "finished_at": "2026-12-19T19:29:25.122469+00:00",
+      "free_bytes_after": 8191791104
     },
     {
       "repo_id": "mistralai/Mistral-Small-4-119B-2603",

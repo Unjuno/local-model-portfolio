@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 241 (verified 210, partial 0, failed 0, held 11)
-- Verified files: 3425
-- Verified source bytes: 2833943021260
+- Models: 244 (verified 213, partial 0, failed 0, held 11)
+- Verified files: 3491
+- Verified source bytes: 2846724218884
 - Minimum observed free bytes: 3860025344 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -200,6 +200,9 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF` | `44338b9e1de418f4b7452a8289159d6ae48774cb` | VERIFIED | 3/3 | apache-2.0 |
 | `microsoft/Sico-GUI-0.8B` | `47fd0a531fb595765c3aac35f39eda6fa68201db` | VERIFIED | 13/13 | mit |
 | `microsoft/Sico-GUI-2B` | `6eb7330c22c38265627c6021bb6ce4d84358edee` | VERIFIED | 13/13 | mit |
+| `internlm/Sage-Decision-1.5-0.8B` | `b4a3e6d39d7f358b1f589fad653d6f7b3d0f07a5` | VERIFIED | 18/18 | apache-2.0 |
+| `internlm/Sage-Decision-1.5-2B` | `e1001e75fb37c9c25afcc7e8430fa0705836eae1` | VERIFIED | 18/18 | apache-2.0 |
+| `tencent/WeMM-Embedding-Omni-3B` | `11c48a29e8ad836d953e78585f9caa3b63259265` | VERIFIED | 30/30 | apache-2.0 |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
