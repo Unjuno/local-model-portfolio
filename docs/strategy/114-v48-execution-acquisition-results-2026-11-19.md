@@ -2,10 +2,10 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 229 (verified 204, partial 0, failed 0, held 12)
-- Verified files: 3304
-- Verified source bytes: 2850605426788
-- Minimum observed free bytes: 5031981056 (200 GB floor maintained: False)
+- Models: 235 (verified 210, partial 0, failed 0, held 12)
+- Verified files: 3384
+- Verified source bytes: 2851777097150
+- Minimum observed free bytes: 3860025344 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
 | --- | --- | --- | --- | --- |
@@ -195,6 +195,12 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `ai-forever/Viridian-1-8B-Preview` | `c845e1d827f08ecc3beb7ec0969eadaf2953ffa3` | VERIFIED | 4/4 | apache-2.0 |
 | `inclusionAI/gpt-oss-20b-singprobe` | `8e18e31798c81063abddc887975e0ba53575e094` | VERIFIED | 6/6 | apache-2.0 |
 | `briaai/trustmark-weights` | `d0e17ac941021f82919257b00f8465921069bef2` | VERIFIED | 7/7 | (none stated; owner-approved safety review) |
+| `google/frames-benchmark` | `01448f9500f3a1d19d442c74b5c0f18b63bc7abc` | VERIFIED | 3/3 | apache-2.0 |
+| `mistralai/vstar-classification` | `ceb05a96f1f7815688ffe7d18d4dfe6d2408f6ce` | VERIFIED | 5/5 | apache-2.0 |
+| `google/MultiVerse` | `afce79b1d9e1cf951b94bf33b33fbd64cdd76410` | VERIFIED | 8/8 | cc-by-4.0 |
+| `nvidia/Nemotron-Personas-Malaysia` | `79a50e90c576493ad8fd406636a85b6696ef1979` | VERIFIED | 14/14 | cc-by-4.0 |
+| `LiquidAI/audio-fc` | `960a9181620488a1770e61376643aef218ee9f41` | VERIFIED | 7/7 | cc-by-4.0 |
+| `nvidia/compute-eval` | `aa0a36ec78820e7d1574b7ec8a21551f39ee5753` | VERIFIED | 43/43 | other |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
