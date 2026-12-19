@@ -285,5 +285,22 @@
     },
     "free_bytes_observed": 7321755648,
     "changes_since_prior_check": 0
+  },
+  "content_dedup_audit": {
+    "checked_at": "2026-12-19T04:37:15.700182+00:00",
+    "method": "size grouping, then first+last 1MB quick fingerprint, then full SHA-256 confirmation",
+    "confirmed_duplicate_groups": 63,
+    "hardlinks_applied": 83,
+    "reclaimed_bytes": 20130000000,
+    "failures": 0,
+    "logical_paths_preserved": true,
+    "examples": [
+      "shared Cosmos3 VAE across Sim-Auto/Bimanual/Transfer",
+      "shared speech tokenizer across Qwen TTS states",
+      "parent-derived shards between Qwen3.8-27B and Smaug-Uncensored",
+      "identical parquet shards inside OpenMathInstruct-2"
+    ],
+    "policy_basis": "R40 cross-manifest identity: share exact-SHA files, never delete a distinct trained outcome",
+    "free_bytes_after": 27449450496
   }
 }
