@@ -2,10 +2,10 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 209 (verified 191, partial 0, failed 0, held 5)
-- Verified files: 3197
-- Verified source bytes: 2844472030541
-- Minimum observed free bytes: 68341252096 (200 GB floor maintained: False)
+- Models: 217 (verified 192, partial 0, failed 0, held 12)
+- Verified files: 3203
+- Verified source bytes: 2844749603056
+- Minimum observed free bytes: 10888749056 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
 | --- | --- | --- | --- | --- |
@@ -182,6 +182,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `incoai/Inkling-2-Mini-DFlash2` | `4f9088ea66c21f2b99ed657d1941c306b03e84d2` | VERIFIED | 6/6 | apache-2.0 |
 | `Nanbeige/Nanbeige4.3-3B` | `2840e39d4ab71e0b7fc34c9ee2b3acfcae134a12` | VERIFIED | 18/18 | apache-2.0 |
 | `adventists-ai/Sophon-Realtime-v2-29B` | `4bef90167c658d7bcf6f038ea04c998ce3d5b755` | VERIFIED | 123/123 | apache-2.0 |
+| `nvidia/c-fast-foundationstereo` | `c71bfc0e017e140d41453d7da632cd5dd6208171` | VERIFIED | 6/6 | other |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
@@ -216,6 +217,13 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `mistralai/Ministral-3-14B-Reasoning-2512` | `5d85865c0abc856c74b7e34088d66660f3d6db40` | VERIFIED | 6/6 | apache-2.0 |
 | `mistralai/Voxtral-Mini-4B-Realtime-2602` | `8160ae27f7475eb76809dc4ac296817a05fc60e8` | VERIFIED | 1/1 | apache-2.0 |
 | `DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF` | `None` | HOLD_CAPACITY_200GB_FLOOR | 0/0 | None |
+| `Qwen/Qwen4-35B-A3B` | `None` | HOLD_CAPACITY | 0/0 | None |
+| `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `None` | HOLD_CAPACITY | 0/0 | None |
+| `CohereLabs/aya-vision-32b` | `None` | HOLD_GATED_AND_RIGHTS | 0/0 | None |
+| `FunAudioLLM/Qwen-Audio-3.1-Jev` | `None` | HOLD_RIGHTS | 0/0 | None |
+| `FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny` | `None` | HOLD_RIGHTS | 0/0 | None |
+| `facebook/dinov3-vit7b16-pretrain-lvd1689m` | `None` | HOLD_GATED | 0/0 | None |
+| `facebook/universal-brain-base` | `None` | HOLD_RIGHTS | 0/0 | None |
 | `mistralai/Ministral-3-14B-Instruct-2512` | `d5c22c88d8d86ab6a1eb7a0a804720a111810dee` | VERIFIED | 4/4 | apache-2.0 |
 | `mistralai/Mistral-Multimodal-Embed-1B` | `bfdaf7bd6fd65a1c3c5cbb3cecf884ce153751ff` | VERIFIED | 1/1 | apache-2.0 |
 
