@@ -2,10 +2,10 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 226 (verified 201, partial 0, failed 0, held 12)
-- Verified files: 3287
-- Verified source bytes: 2850461742793
-- Minimum observed free bytes: 5175738368 (200 GB floor maintained: False)
+- Models: 229 (verified 204, partial 0, failed 0, held 12)
+- Verified files: 3304
+- Verified source bytes: 2850605426788
+- Minimum observed free bytes: 5031981056 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
 | --- | --- | --- | --- | --- |
@@ -192,6 +192,9 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `google/gnm-expression-mapper-v4` | `90363294a9c1d3cefc2e983c6ab9e75ae34d178f` | VERIFIED | 5/5 | apache-2.0 |
 | `llm-jp/layoutlmv3-japanese-preview` | `d06f9e1f752d7495a90688eafeea52e0b912dd51` | VERIFIED | 9/9 | apache-2.0 |
 | `AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF` | `9d66dcca71d622c7955f765514cbccb9f3b4858f` | VERIFIED | 4/4 | apache-2.0 |
+| `ai-forever/Viridian-1-8B-Preview` | `c845e1d827f08ecc3beb7ec0969eadaf2953ffa3` | VERIFIED | 4/4 | apache-2.0 |
+| `inclusionAI/gpt-oss-20b-singprobe` | `8e18e31798c81063abddc887975e0ba53575e094` | VERIFIED | 6/6 | apache-2.0 |
+| `briaai/trustmark-weights` | `d0e17ac941021f82919257b00f8465921069bef2` | VERIFIED | 7/7 | (none stated; owner-approved safety review) |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
