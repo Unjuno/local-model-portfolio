@@ -15,10 +15,17 @@ OUT = ROOT / "catalog/research/2026-12-20-revision-drift-audit.json"
 
 
 def head_sha(repo):
-    req = urllib.request.Request(f"https://huggingface.co/api/models/{repo}",
-                                 headers={"User-Agent": "audit/1.0"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r).get("sha")
+    """Current head for a model or dataset repo (datasets use a separate API)."""
+    last = None
+    for seg in ("models", "datasets"):
+        try:
+            req = urllib.request.Request(f"https://huggingface.co/api/{seg}/{repo}",
+                                         headers={"User-Agent": "audit/1.0"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r).get("sha")
+        except Exception as e:
+            last = e
+    raise last
 
 
 def main():
