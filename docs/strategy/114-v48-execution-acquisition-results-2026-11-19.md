@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 209 (verified 194, partial 0, failed 0, held 7)
-- Verified files: 3220
-- Verified source bytes: 2826890558715
+- Models: 211 (verified 196, partial 0, failed 0, held 7)
+- Verified files: 3225
+- Verified source bytes: 2845100579791
 - Minimum observed free bytes: 68341252096 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -218,6 +218,8 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF` | `None` | HOLD_CAPACITY_200GB_FLOOR | 0/0 | None |
 | `mistralai/Mistral-Multimodal-Embed-1B` | `None` | HOLD_CAPACITY_200GB_FLOOR | 0/0 | None |
 | `mistralai/Ministral-3-14B-Instruct-2512` | `None` | HOLD_CAPACITY_200GB_FLOOR | 0/0 | None |
+| `mistralai/Ministral-3-14B-Instruct-2512` | `d5c22c88d8d86ab6a1eb7a0a804720a111810dee` | VERIFIED | 4/4 | apache-2.0 |
+| `mistralai/Mistral-Multimodal-Embed-1B` | `bfdaf7bd6fd65a1c3c5cbb3cecf884ce153751ff` | VERIFIED | 1/1 | apache-2.0 |
 
 Weight files were compared against publisher LFS SHA-256; ordinary Git blobs were compared by Git blob SHA-1. 'size-only' means no publisher hash existed.
 Gated models without verified owner entitlement were recorded as HOLD and no payload was acquired for them.
