@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 255 (verified 218, partial 0, failed 0, held 11)
-- Verified files: 3562
-- Verified source bytes: 2849533297274
+- Models: 255 (verified 217, partial 0, failed 0, held 11)
+- Verified files: 3561
+- Verified source bytes: 2840673850426
 - Minimum observed free bytes: 3860025344 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -242,6 +242,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `LiquidAI/LFM2.5-Embedding-350M` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `Qwen/Qwen3-Embedding-0.6B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `microsoft/Phi-4-mini-instruct` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `mistralai/Voxtral-Mini-4B-Realtime-2602` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `HauhauCS/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive` | `c09cdbcdb1fefad6d335809d445621b5f5ba0c6e` | VERIFIED | 4/4 | apache-2.0 |
@@ -251,7 +252,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `nvidia/Alpamayo2-Edge-DFlash2` | `fd8174bf4ecd0cdd0db110559843aa5382d33385` | VERIFIED | 5/5 | openmdw-1.1 |
 | `mradermacher/Ornith-1.5-9B-uncensored-GGUF` | `6fd9d4f96fc8efe5032032a2635898f744903d01` | VERIFIED | 3/3 | apache-2.0 |
 | `mistralai/Ministral-3-14B-Reasoning-2512` | `5d85865c0abc856c74b7e34088d66660f3d6db40` | VERIFIED | 6/6 | apache-2.0 |
-| `mistralai/Voxtral-Mini-4B-Realtime-2602` | `8160ae27f7475eb76809dc4ac296817a05fc60e8` | VERIFIED | 1/1 | apache-2.0 |
 | `DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF` | `None` | HOLD_CAPACITY_200GB_FLOOR | 0/0 | None |
 | `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `None` | HOLD_CAPACITY | 0/0 | None |
 | `CohereLabs/aya-vision-32b` | `None` | HOLD_GATED_AND_RIGHTS | 0/0 | None |
