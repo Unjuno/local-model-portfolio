@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 275 (verified 220, partial 1, failed 0, held 12)
-- Verified files: 3642
-- Verified source bytes: 2847978311042
+- Models: 276 (verified 221, partial 1, failed 0, held 12)
+- Verified files: 3672
+- Verified source bytes: 2848003655553
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -215,6 +215,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Intel/face-matching` | `6bd10ff862541dd63000c882c564636e083f9735` | VERIFIED | 9/9 | mit |
 | `Intel/vehicle-entry-exit-logging` | `945a63ba6bb77333ffd4c02cfadb0da2ea0b27be` | VERIFIED | 9/9 | mit |
 | `harness-hub/Inkling-2-Mini-pi-adapted` | `4e7750385d9ca0354f6dcdfb0cd58e1ffb30e68c` | VERIFIED | 18/18 | apache-2.0 |
+| `KingNish/Chotu-TTS-v0.3` | `f3b54cf7c861d5bc3e5c64942873edb71480dba8` | VERIFIED | 30/30 | apache-2.0 |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
