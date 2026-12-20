@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 246 (verified 214, partial 0, failed 0, held 11)
-- Verified files: 3492
-- Verified source bytes: 2837858883318
+- Models: 249 (verified 217, partial 0, failed 0, held 11)
+- Verified files: 3522
+- Verified source bytes: 2849575853961
 - Minimum observed free bytes: 3860025344 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -202,6 +202,9 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `internlm/Sage-Decision-1.5-0.8B` | `b4a3e6d39d7f358b1f589fad653d6f7b3d0f07a5` | VERIFIED | 18/18 | apache-2.0 |
 | `internlm/Sage-Decision-1.5-2B` | `e1001e75fb37c9c25afcc7e8430fa0705836eae1` | VERIFIED | 18/18 | apache-2.0 |
 | `tencent/WeMM-Embedding-Omni-3B` | `11c48a29e8ad836d953e78585f9caa3b63259265` | VERIFIED | 30/30 | apache-2.0 |
+| `apple/dStreamer` | `5d187da17d36e6ccee5dc1de03d011308fd0f3cf` | VERIFIED | 10/10 | other |
+| `google/gmr-v4` | `d035e2875e132e7b82924862c5e05974b041364c` | VERIFIED | 5/5 | apache-2.0 |
+| `microsoft/Sico-GUI-4B` | `957a5a826427f933853282d9ae7a0bfe83120ada` | VERIFIED | 15/15 | mit |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
