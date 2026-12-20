@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-20T02:06:40.144095+00:00",
+  "generated_at": "2026-12-20T02:09:29.543537+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -15,12 +15,12 @@
   },
   "summary": {
     "models_total": 252,
-    "models_verified": 219,
+    "models_verified": 216,
     "models_partial": 0,
     "models_failed": 0,
     "models_held": 11,
-    "files_verified_total": 3543,
-    "bytes_verified_total": 2849469749671,
+    "files_verified_total": 3517,
+    "bytes_verified_total": 2845065126407,
     "minimum_free_bytes_observed": 3860025344,
     "minimum_free_floor_bytes": 200000000000,
     "free_floor_maintained": false
@@ -835,38 +835,6 @@
       "started_at": "2026-11-19T06:04:54.515688+00:00",
       "finished_at": "2026-11-19T06:05:53.629932+00:00",
       "free_bytes_after": 2815662886912
-    },
-    {
-      "repo_id": "Qwen/Qwen3-Embedding-0.6B",
-      "revision_sha": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
-      "source_manifest": "local-discovered/Qwen__Qwen3-Embedding-0.6B.json",
-      "priority_group": "",
-      "status": "VERIFIED",
-      "license": "apache-2.0",
-      "hold_reason": null,
-      "files_total": 11,
-      "files_verified": 11,
-      "source_bytes": 1207487471,
-      "verification_methods": {
-        "git-blob-sha1-vs-publisher": 9,
-        "sha256-vs-publisher": 2
-      },
-      "file_status_counts": {
-        "VERIFIED": 11
-      },
-      "weight_files_sha256": [
-        {
-          "path": "model.safetensors",
-          "sha256": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd"
-        },
-        {
-          "path": "tokenizer.json",
-          "sha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a"
-        }
-      ],
-      "started_at": "2026-11-19T06:07:14.980329+00:00",
-      "finished_at": "2026-11-19T06:08:34.788086+00:00",
-      "free_bytes_after": 2813247864832
     },
     {
       "repo_id": "Edge0/Audio8-TTS-Realistic-Air",
@@ -8131,34 +8099,6 @@
       "free_bytes_after": 6437408768
     },
     {
-      "repo_id": "LiquidAI/LFM2.5-Embedding-350M",
-      "revision_sha": "650bb3b73b340c6752956e2335c66c981557cc17",
-      "source_manifest": "local-discovered/sweep-LiquidAI__LFM2.5-Embedding-350M.json",
-      "priority_group": "",
-      "status": "VERIFIED",
-      "license": "other",
-      "hold_reason": null,
-      "files_total": 14,
-      "files_verified": 14,
-      "source_bytes": 713845285,
-      "verification_methods": {
-        "git-blob-sha1-vs-publisher": 13,
-        "sha256-vs-publisher": 1
-      },
-      "file_status_counts": {
-        "VERIFIED": 14
-      },
-      "weight_files_sha256": [
-        {
-          "path": "model.safetensors",
-          "sha256": "e2909cdd28e938b224bc043c6138dfbb88817bfd1443e98087156b0f077e2007"
-        }
-      ],
-      "started_at": "2026-12-19T14:58:53.107863+00:00",
-      "finished_at": "2026-12-19T15:00:31.022812+00:00",
-      "free_bytes_after": 5723013120
-    },
-    {
       "repo_id": "google/gnm-v3",
       "revision_sha": "76f76c8ecdb506e1ac5970d0d88338d2b8f61555",
       "source_manifest": "local-discovered/sweep-google__gnm-v3.json",
@@ -9904,6 +9844,60 @@
       "free_bytes_after": null
     },
     {
+      "repo_id": "mistralai/Mistral-Multimodal-Embed-1B",
+      "revision_sha": null,
+      "source_manifest": "owner capacity directive 2026-12-20",
+      "priority_group": null,
+      "status": "EXCLUDED_BY_OWNER",
+      "license": null,
+      "hold_reason": "Owner 2026-12-20 capacity policy. Non-active embedding; not a draft dependency nor an uncensored/special edit (owner capacity policy)",
+      "files_total": 0,
+      "files_verified": 0,
+      "source_bytes": 0,
+      "verification_methods": {},
+      "file_status_counts": {},
+      "weight_files_sha256": [],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "LiquidAI/LFM2.5-Embedding-350M",
+      "revision_sha": null,
+      "source_manifest": "owner capacity directive 2026-12-20",
+      "priority_group": null,
+      "status": "EXCLUDED_BY_OWNER",
+      "license": null,
+      "hold_reason": "Owner 2026-12-20 capacity policy. Non-active embedding; owner capacity policy",
+      "files_total": 0,
+      "files_verified": 0,
+      "source_bytes": 0,
+      "verification_methods": {},
+      "file_status_counts": {},
+      "weight_files_sha256": [],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "Qwen/Qwen3-Embedding-0.6B",
+      "revision_sha": null,
+      "source_manifest": "owner capacity directive 2026-12-20",
+      "priority_group": null,
+      "status": "EXCLUDED_BY_OWNER",
+      "license": null,
+      "hold_reason": "Owner 2026-12-20 capacity policy. Non-active embedding; owner capacity policy",
+      "files_total": 0,
+      "files_verified": 0,
+      "source_bytes": 0,
+      "verification_methods": {},
+      "file_status_counts": {},
+      "weight_files_sha256": [],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
       "repo_id": "RedHatAI/Inkling-2-Mini-speculator.dflash2",
       "revision_sha": "f3eba5ec029eece91bf24092d4ce28a939bdd8e1",
       "source_manifest": "direct-hash-verify-vs-publisher",
@@ -10403,33 +10397,6 @@
       "verification_methods": {},
       "file_status_counts": {},
       "weight_files_sha256": [],
-      "started_at": null,
-      "finished_at": null,
-      "free_bytes_after": null
-    },
-    {
-      "repo_id": "mistralai/Mistral-Multimodal-Embed-1B",
-      "revision_sha": "bfdaf7bd6fd65a1c3c5cbb3cecf884ce153751ff",
-      "source_manifest": "direct-hash-verify-vs-publisher",
-      "priority_group": "FRONTIER_MISTRAL",
-      "status": "VERIFIED",
-      "license": "apache-2.0",
-      "hold_reason": null,
-      "files_total": 1,
-      "files_verified": 1,
-      "source_bytes": 2483290508,
-      "verification_methods": {
-        "sha256-vs-publisher": 1
-      },
-      "file_status_counts": {
-        "VERIFIED": 1
-      },
-      "weight_files_sha256": [
-        {
-          "path": "model.safetensors",
-          "sha256": "e1ce98fbbe92b6110f5ce54a6e3dcc80d045f0b85409c63fae2358eb36e00641"
-        }
-      ],
       "started_at": null,
       "finished_at": null,
       "free_bytes_after": null

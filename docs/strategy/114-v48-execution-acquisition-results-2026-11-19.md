@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 252 (verified 219, partial 0, failed 0, held 11)
-- Verified files: 3543
-- Verified source bytes: 2849469749671
+- Models: 252 (verified 216, partial 0, failed 0, held 11)
+- Verified files: 3517
+- Verified source bytes: 2845065126407
 - Minimum observed free bytes: 3860025344 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -34,7 +34,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Zyphra/ZONOS3-Mini` | `2921b8821772b0bd10a04456863d21abf9d2f283` | VERIFIED | 66/66 | apache-2.0 |
 | `lerobot/smolvla_base` | `5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6` | VERIFIED | 7/7 | apache-2.0 |
 | `ibm-granite/granite-speech-5.0-470m-turboctc` | `91dcb0605daf65f88dbb04fef015c423241d941d` | VERIFIED | 7/7 | apache-2.0 |
-| `Qwen/Qwen3-Embedding-0.6B` | `97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3` | VERIFIED | 11/11 | apache-2.0 |
 | `Edge0/Audio8-TTS-Realistic-Air` | `6bf7a980759d8022a66922ee975dab99229a2dd9` | VERIFIED | 14/14 | apache-2.0 |
 | `google/siglip2-base-patch16-224` | `75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2` | VERIFIED | 7/7 | apache-2.0 |
 | `answerdotai/ModernBERT-large` | `45bb4654a4d5aaff24dd11d4781fa46d39bf8c13` | VERIFIED | 6/6 | apache-2.0 |
@@ -181,7 +180,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `LiquidAI/LFM2.5-VL-3B-DSpark` | `af77e9306a26e8625fde74d2a3051ab6d21bd955` | VERIFIED | 5/5 | other |
 | `LiquidAI/LFM3-1.7B` | `f72dfe953f534820b0cbbbff63b003fd2d43ced5` | VERIFIED | 24/24 | other |
 | `google/gnm-v4` | `e79c193317f634d9d608118cd15035fe7ed69a03` | VERIFIED | 6/6 | apache-2.0 |
-| `LiquidAI/LFM2.5-Embedding-350M` | `650bb3b73b340c6752956e2335c66c981557cc17` | VERIFIED | 14/14 | other |
 | `google/gnm-v3` | `76f76c8ecdb506e1ac5970d0d88338d2b8f61555` | VERIFIED | 6/6 | apache-2.0 |
 | `google/gnm-expression-mapper-v4` | `90363294a9c1d3cefc2e983c6ab9e75ae34d178f` | VERIFIED | 5/5 | apache-2.0 |
 | `llm-jp/layoutlmv3-japanese-preview` | `d06f9e1f752d7495a90688eafeea52e0b912dd51` | VERIFIED | 9/9 | apache-2.0 |
@@ -237,6 +235,9 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `openai/gpt-oss-20b` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `Aleph-Alpha/Kolibri-1.1` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `Qwen/Qwen3.5-4B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `mistralai/Mistral-Multimodal-Embed-1B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `LiquidAI/LFM2.5-Embedding-350M` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `Qwen/Qwen3-Embedding-0.6B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `microsoft/Phi-4-mini-instruct` | `cfbefacb99257ffa30c83adab238a50856ac3083` | VERIFIED | 21/21 | mit |
@@ -255,7 +256,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny` | `None` | HOLD_RIGHTS | 0/0 | None |
 | `facebook/dinov3-vit7b16-pretrain-lvd1689m` | `None` | HOLD_GATED | 0/0 | None |
 | `facebook/universal-brain-base` | `None` | HOLD_RIGHTS | 0/0 | None |
-| `mistralai/Mistral-Multimodal-Embed-1B` | `bfdaf7bd6fd65a1c3c5cbb3cecf884ce153751ff` | VERIFIED | 1/1 | apache-2.0 |
 | `Qwen/Qwen4-35B-A3B` | `c93e56b88723044caa5fb44d752795e41f7a0cc8` | VERIFIED | 55/55 | apache-2.0 |
 | `openbmb/MiniCPM5-15B-A2.5B` | `060a32668a2363f99451509bac436c103e7c5268` | VERIFIED | 16/16 | apache-2.0 |
 | `meta-models/Muse-Glimmer-1.5-30B-assistant` | `f8417c127ef82fd30337acd210ea2a89c9f9f65c` | VERIFIED | 6/6 | apache-2.0 |
