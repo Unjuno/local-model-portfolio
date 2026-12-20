@@ -392,5 +392,15 @@
     "drift_set_identical_to_prior_review": true,
     "error_repo": "hanyuyuan/STSF-TPLS-weights (unavailable upstream; stored verified copy preserved)",
     "new_models_acquired_since_prior_audit_all_unchanged": true
+  },
+  "windows_unrepresentable_files": {
+    "checked_at": "2026-12-20T03:38:41.357921+00:00",
+    "repo_id": "allenai/SamudrACE2-CM4",
+    "reason": "File paths contain directory names with colons (timestamps such as 0001-01-06T00:00:00) which NTFS/Windows cannot represent.",
+    "verified_files": 12,
+    "total_files": 18,
+    "unrepresentable_files": 6,
+    "main_checkpoint_verified": "samudrACE2_CM4_ckpt.tar (SHA-256 matched)",
+    "policy": "Logical paths are preserved in the publisher record; the unrepresentable files are intentionally omitted on Windows, as the repository does for NTFS-invalid historical filenames."
   }
 }

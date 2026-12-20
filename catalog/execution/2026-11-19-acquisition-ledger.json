@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-20T03:30:16.214450+00:00",
+  "generated_at": "2026-12-20T03:38:41.680691+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,13 +14,13 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 261,
-    "models_verified": 223,
-    "models_partial": 0,
+    "models_total": 263,
+    "models_verified": 224,
+    "models_partial": 1,
     "models_failed": 0,
     "models_held": 11,
-    "files_verified_total": 3658,
-    "bytes_verified_total": 2843099358259,
+    "files_verified_total": 3675,
+    "bytes_verified_total": 2847719164494,
     "minimum_free_bytes_observed": 3860025344,
     "minimum_free_floor_bytes": 200000000000,
     "free_floor_maintained": false
@@ -9445,6 +9445,84 @@
       "started_at": "2026-12-20T03:11:30.243548+00:00",
       "finished_at": "2026-12-20T03:29:57.671946+00:00",
       "free_bytes_after": 11816669184
+    },
+    {
+      "repo_id": "allenai/SamudrACE2-CM4",
+      "revision_sha": "d8fa6d19ed4507fc3716213054904b212d271bed",
+      "source_manifest": "local-discovered/nodl-allenai__SamudrACE2-CM4.json",
+      "priority_group": "",
+      "status": "PARTIAL",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 18,
+      "files_verified": 12,
+      "source_bytes": 2144253488,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 6,
+        "sha256-vs-publisher": 6
+      },
+      "file_status_counts": {
+        "VERIFIED": 12,
+        "FAIL_OSError": 6
+      },
+      "weight_files_sha256": [
+        {
+          "path": "forcing_data/atmosphere_1pctCO2_0001.nc",
+          "sha256": "52673969a6e17ba2b095d4b74afa65c589aba5e2b11451ad14cdcfd2041808f3"
+        },
+        {
+          "path": "forcing_data/atmosphere_piControl_0244.nc",
+          "sha256": "4b8f8142877bfa768c7cc0e191a8acde7b02d4c3839c4531656168b399140d6d"
+        },
+        {
+          "path": "forcing_data/carbon_dioxide_1pctCO2_0001-0139.nc",
+          "sha256": "700c7c3051b98bd17b6e590605d6c41f1915c699219a9e223ea139f9b9d9e282"
+        },
+        {
+          "path": "forcing_data/ocean_1pctCO2_0001.nc",
+          "sha256": "97673180242d63df84c07400cdc5e0f29f8be751d331495ee27e8d81e585b7a1"
+        },
+        {
+          "path": "forcing_data/ocean_piControl_0244.nc",
+          "sha256": "0a8aa5ac4688ab35051b7749c862897e91a6569420b6feb85bae64412c845ab6"
+        },
+        {
+          "path": "samudrACE2_CM4_ckpt.tar",
+          "sha256": "b642d79cf41d7459fd2d8e4a1726c0a29dc5bf985525e61ae8c380713de3c820"
+        }
+      ],
+      "started_at": "2026-12-20T03:36:14.457823+00:00",
+      "finished_at": "2026-12-20T03:36:19.914374+00:00",
+      "free_bytes_after": 9430798336
+    },
+    {
+      "repo_id": "tencent/Qwen3-8B-DSpine-b16",
+      "revision_sha": "bdf1fb7373e72ef19139f66b4b259b9cac49bee6",
+      "source_manifest": "local-discovered/nodl-tencent__Qwen3-8B-DSpine-b16.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 5,
+      "files_verified": 5,
+      "source_bytes": 2475552747,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 4,
+        "sha256-vs-publisher": 1
+      },
+      "file_status_counts": {
+        "DEDUP_VERIFIED": 4,
+        "VERIFIED": 1
+      },
+      "weight_files_sha256": [
+        {
+          "path": "model.safetensors",
+          "sha256": "76414e36946fc8bf4b7875c1b0152b3a360830c9c4286872348cdd912623fd0f"
+        }
+      ],
+      "started_at": "2026-12-20T03:36:20.080472+00:00",
+      "finished_at": "2026-12-20T03:38:21.587641+00:00",
+      "free_bytes_after": 7288705024
     },
     {
       "repo_id": "mistralai/Mistral-Small-4-119B-2603",
