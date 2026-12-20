@@ -133,9 +133,12 @@ def main():
         "models_partial": sum(1 for e in entries if e["status"] == "PARTIAL"),
         "models_failed": sum(1 for e in entries if e["status"] == "FAILED"),
         "models_held": sum(1 for e in entries if str(e["status"]).startswith("HOLD")),
-        "files_verified_total": sum(e["files_verified"] or 0 for e in entries),
+        "files_verified_total": sum(e["files_verified"] or 0 for e in entries
+                                    if e["status"] == "VERIFIED"),
         "bytes_verified_total": sum(e["source_bytes"] or 0 for e in entries
-                                    if e["status"] in ("VERIFIED", "PARTIAL")),
+                                    if e["status"] == "VERIFIED"),
+        "partial_files_not_counted": sum(e["files_verified"] or 0 for e in entries
+                                         if e["status"] == "PARTIAL"),
         "minimum_free_bytes_observed": min(
             (e["free_bytes_after"] for e in entries if e.get("free_bytes_after") is not None),
             default=None),

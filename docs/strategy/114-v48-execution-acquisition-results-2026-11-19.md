@@ -3,8 +3,8 @@
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
 - Models: 274 (verified 219, partial 1, failed 0, held 12)
-- Verified files: 3636
-- Verified source bytes: 2850005658511
+- Verified files: 3624
+- Verified source bytes: 2847861405023
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
