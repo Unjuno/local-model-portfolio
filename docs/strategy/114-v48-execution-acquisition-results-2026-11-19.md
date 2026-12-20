@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 268 (verified 213, partial 1, failed 0, held 12)
-- Verified files: 3584
-- Verified source bytes: 2849941183076
+- Models: 274 (verified 219, partial 1, failed 0, held 12)
+- Verified files: 3636
+- Verified source bytes: 2850005658511
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -208,6 +208,12 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `EleutherAI/selfpred-qwen3-14b-rate-predictor` | `6eebf4ebc36852ab8ad0111dcbfb6161a80436fc` | VERIFIED | 4/4 | apache-2.0 |
 | `EleutherAI/em-rerun-qwen2.5-3b-career-seed0` | `b81a17c4cd95a4894d08da08c415eeeee28fd5fb` | HOLD_LICENSE_REVIEW_REQUIRED | 0/0 | None |
 | `Alibaba-NLP/gte-multilingual-reranker-base` | `9ba3cad4568fc0c9299265c963d1eb11df23840d` | VERIFIED | 8/8 | apache-2.0 |
+| `Intel/object-counting` | `37678731c57e46168ec920e569df0d80476bd9ea` | VERIFIED | 9/9 | mit |
+| `Intel/person-reidentification` | `c5d0ccca80e317082e5e3a4b6b1888f4da2b0c76` | VERIFIED | 9/9 | mit |
+| `Intel/scene-change-detection` | `c0b9598a86b57d85e4208820119bd29eeda42efc` | VERIFIED | 7/7 | mit |
+| `Intel/appearance-based-search` | `56b227875c4ea1de514fe1b6028621c5e9b09b27` | VERIFIED | 9/9 | mit |
+| `Intel/face-matching` | `6bd10ff862541dd63000c882c564636e083f9735` | VERIFIED | 9/9 | mit |
+| `Intel/vehicle-entry-exit-logging` | `945a63ba6bb77333ffd4c02cfadb0da2ea0b27be` | VERIFIED | 9/9 | mit |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
