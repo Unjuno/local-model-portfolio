@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-20T02:47:54.795012+00:00",
+  "generated_at": "2026-12-20T02:59:40.869897+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,13 +14,13 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 257,
-    "models_verified": 220,
+    "models_total": 259,
+    "models_verified": 222,
     "models_partial": 0,
     "models_failed": 0,
     "models_held": 11,
-    "files_verified_total": 3589,
-    "bytes_verified_total": 2848290423079,
+    "files_verified_total": 3619,
+    "bytes_verified_total": 2850696596478,
     "minimum_free_bytes_observed": 3860025344,
     "minimum_free_floor_bytes": 200000000000,
     "free_floor_maintained": false
@@ -839,20 +839,20 @@
     {
       "repo_id": "Qwen/Qwen3-Embedding-0.6B",
       "revision_sha": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
-      "source_manifest": "local-discovered/Qwen__Qwen3-Embedding-0.6B.json",
+      "source_manifest": "local-discovered/restore-embed06.json",
       "priority_group": "",
       "status": "VERIFIED",
       "license": "apache-2.0",
       "hold_reason": null,
-      "files_total": 11,
-      "files_verified": 11,
-      "source_bytes": 1207487471,
+      "files_total": 12,
+      "files_verified": 12,
+      "source_bytes": 1207489041,
       "verification_methods": {
-        "git-blob-sha1-vs-publisher": 9,
+        "git-blob-sha1-vs-publisher": 10,
         "sha256-vs-publisher": 2
       },
       "file_status_counts": {
-        "VERIFIED": 11
+        "VERIFIED": 12
       },
       "weight_files_sha256": [
         {
@@ -864,9 +864,9 @@
           "sha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a"
         }
       ],
-      "started_at": "2026-11-19T06:07:14.980329+00:00",
-      "finished_at": "2026-11-19T06:08:34.788086+00:00",
-      "free_bytes_after": 2813247864832
+      "started_at": "2026-12-20T02:47:55.733879+00:00",
+      "finished_at": "2026-12-20T02:49:14.804340+00:00",
+      "free_bytes_after": 6626213888
     },
     {
       "repo_id": "Edge0/Audio8-TTS-Realistic-Air",
@@ -9296,6 +9296,74 @@
       "started_at": "2026-12-20T02:35:58.457301+00:00",
       "finished_at": "2026-12-20T02:39:25.691836+00:00",
       "free_bytes_after": 7833735168
+    },
+    {
+      "repo_id": "facebook/universal-brain-base",
+      "revision_sha": "821039809dcd3560e2524cf76dc14017cc3c4e32",
+      "source_manifest": "local-discovered/nc-facebook__universal-brain-base.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "cc-by-nc-4.0",
+      "hold_reason": null,
+      "files_total": 4,
+      "files_verified": 4,
+      "source_bytes": 521635601,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 3,
+        "sha256-vs-publisher": 1
+      },
+      "file_status_counts": {
+        "VERIFIED": 4
+      },
+      "weight_files_sha256": [
+        {
+          "path": "model.safetensors",
+          "sha256": "43ff00ec3aa96ea2756def8be94512de01d24df99c53ed02903253e7ef3aad83"
+        }
+      ],
+      "started_at": "2026-12-20T02:56:33.181916+00:00",
+      "finished_at": "2026-12-20T02:57:13.641837+00:00",
+      "free_bytes_after": 6104543232
+    },
+    {
+      "repo_id": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+      "revision_sha": "646c75843ee9419c4a73fbc31a0c5c92cbe0f60a",
+      "source_manifest": "local-discovered/nc-FunAudioLLM__Qwen-Audio-3.1-Jev-Tiny.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "cc-by-nc-sa-4.0",
+      "hold_reason": null,
+      "files_total": 25,
+      "files_verified": 25,
+      "source_bytes": 1884536228,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 21,
+        "sha256-vs-publisher": 4
+      },
+      "file_status_counts": {
+        "VERIFIED": 25
+      },
+      "weight_files_sha256": [
+        {
+          "path": "5-200461-A-11.wav",
+          "sha256": "f66d4da342b3ae9096593084915f57d2763bd5e90ff28fbb7c60a446d6c76a6f"
+        },
+        {
+          "path": "mel_filters.npz",
+          "sha256": "7450ae70723a5ef9d341e3cee628c7cb0177f36ce42c44b7ed2bf3325f0f6d4c"
+        },
+        {
+          "path": "part-00001.safetensors",
+          "sha256": "72fbe9eac8c61e70bbb814a6cce835de8ce0e4f0a2b98d03f414bd2166f17560"
+        },
+        {
+          "path": "tokenizer.json",
+          "sha256": "d9f50ddc4e4b0dc458598306ceb6964dd005183bfefdb8ebdae58564267b84a0"
+        }
+      ],
+      "started_at": "2026-12-20T02:57:13.804144+00:00",
+      "finished_at": "2026-12-20T02:59:26.479656+00:00",
+      "free_bytes_after": 4219428864
     },
     {
       "repo_id": "mistralai/Mistral-Small-4-119B-2603",

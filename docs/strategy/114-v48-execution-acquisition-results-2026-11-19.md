@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 257 (verified 220, partial 0, failed 0, held 11)
-- Verified files: 3589
-- Verified source bytes: 2848290423079
+- Models: 259 (verified 222, partial 0, failed 0, held 11)
+- Verified files: 3619
+- Verified source bytes: 2850696596478
 - Minimum observed free bytes: 3860025344 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -34,7 +34,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Zyphra/ZONOS3-Mini` | `2921b8821772b0bd10a04456863d21abf9d2f283` | VERIFIED | 66/66 | apache-2.0 |
 | `lerobot/smolvla_base` | `5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6` | VERIFIED | 7/7 | apache-2.0 |
 | `ibm-granite/granite-speech-5.0-470m-turboctc` | `91dcb0605daf65f88dbb04fef015c423241d941d` | VERIFIED | 7/7 | apache-2.0 |
-| `Qwen/Qwen3-Embedding-0.6B` | `97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3` | VERIFIED | 11/11 | apache-2.0 |
+| `Qwen/Qwen3-Embedding-0.6B` | `97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3` | VERIFIED | 12/12 | apache-2.0 |
 | `Edge0/Audio8-TTS-Realistic-Air` | `6bf7a980759d8022a66922ee975dab99229a2dd9` | VERIFIED | 14/14 | apache-2.0 |
 | `google/siglip2-base-patch16-224` | `75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2` | VERIFIED | 7/7 | apache-2.0 |
 | `answerdotai/ModernBERT-large` | `45bb4654a4d5aaff24dd11d4781fa46d39bf8c13` | VERIFIED | 6/6 | apache-2.0 |
@@ -212,6 +212,8 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `ibm-granite/granite-speech-4.1-2b-nar` | `2a43cb08122f9ec35ecfa12f67dc7d8a242dae6d` | VERIFIED | 21/21 | apache-2.0 |
 | `laion/clap2-large-audioxl-s1B` | `38a427312cb449e7e07ded2f79c3ccbec3d5c727` | VERIFIED | 11/11 | apache-2.0 |
 | `inclusionAI/Qwen3.8-27B-UBTree` | `be5c5eceb31d627d4d91933adf5e3e10e575fc6a` | VERIFIED | 6/6 | mit |
+| `facebook/universal-brain-base` | `821039809dcd3560e2524cf76dc14017cc3c4e32` | VERIFIED | 4/4 | cc-by-nc-4.0 |
+| `FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny` | `646c75843ee9419c4a73fbc31a0c5c92cbe0f60a` | VERIFIED | 25/25 | cc-by-nc-sa-4.0 |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
