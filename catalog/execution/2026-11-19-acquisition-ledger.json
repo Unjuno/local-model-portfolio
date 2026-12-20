@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-20T01:55:27.591378+00:00",
+  "generated_at": "2026-12-20T02:06:40.144095+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,13 +14,13 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 250,
-    "models_verified": 217,
+    "models_total": 252,
+    "models_verified": 219,
     "models_partial": 0,
     "models_failed": 0,
     "models_held": 11,
-    "files_verified_total": 3523,
-    "bytes_verified_total": 2845494941866,
+    "files_verified_total": 3543,
+    "bytes_verified_total": 2849469749671,
     "minimum_free_bytes_observed": 3860025344,
     "minimum_free_floor_bytes": 200000000000,
     "free_floor_maintained": false
@@ -9089,6 +9089,67 @@
       "started_at": "2026-12-20T01:52:34.334171+00:00",
       "finished_at": "2026-12-20T01:55:02.247051+00:00",
       "free_bytes_after": 9394372608
+    },
+    {
+      "repo_id": "google/glr-v4",
+      "revision_sha": "e7139c988ea7c1c6f0fc481fc0a5d7198f0f217a",
+      "source_manifest": "local-discovered/fit-google__glr-v4.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 8,
+      "files_verified": 8,
+      "source_bytes": 1621235449,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 6,
+        "sha256-vs-publisher": 2
+      },
+      "file_status_counts": {
+        "VERIFIED": 8
+      },
+      "weight_files_sha256": [
+        {
+          "path": "v4_0/tflite/glr_head_large/model.tflite",
+          "sha256": "78a9d416fa61f290d0c1a22be8a60626e0b6ce4befab048b8f8ba0e5039459cc"
+        },
+        {
+          "path": "v4_0/tflite/glr_head_small/model.tflite",
+          "sha256": "3bc19356b095dd4973e9781c771eb0838787f7dc5c3e1544b56c7670d01cb174"
+        }
+      ],
+      "started_at": "2026-12-20T02:03:57.136458+00:00",
+      "finished_at": "2026-12-20T02:04:01.555366+00:00",
+      "free_bytes_after": 7233015808
+    },
+    {
+      "repo_id": "LiquidAI/d1-omni-600M",
+      "revision_sha": "02b55d7076f15129e59ab3f94783f32c4b088674",
+      "source_manifest": "local-discovered/fit-LiquidAI__d1-omni-600M.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "other",
+      "hold_reason": null,
+      "files_total": 12,
+      "files_verified": 12,
+      "source_bytes": 2353572356,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 11,
+        "sha256-vs-publisher": 1
+      },
+      "file_status_counts": {
+        "DEDUP_VERIFIED": 6,
+        "VERIFIED": 6
+      },
+      "weight_files_sha256": [
+        {
+          "path": "model.safetensors",
+          "sha256": "0713bb05270c2685ad106522f4092bceeeb3a93cf79b401f399a712296c911e1"
+        }
+      ],
+      "started_at": "2026-12-20T02:04:01.710566+00:00",
+      "finished_at": "2026-12-20T02:06:25.585821+00:00",
+      "free_bytes_after": 5419487232
     },
     {
       "repo_id": "mistralai/Mistral-Small-4-119B-2603",
