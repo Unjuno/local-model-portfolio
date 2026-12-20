@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-20T03:03:53.750169+00:00",
+  "generated_at": "2026-12-20T03:30:16.214450+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,13 +14,13 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 259,
-    "models_verified": 221,
+    "models_total": 261,
+    "models_verified": 223,
     "models_partial": 0,
     "models_failed": 0,
     "models_held": 11,
-    "files_verified_total": 3613,
-    "bytes_verified_total": 2822806455270,
+    "files_verified_total": 3658,
+    "bytes_verified_total": 2843099358259,
     "minimum_free_bytes_observed": 3860025344,
     "minimum_free_floor_bytes": 200000000000,
     "free_floor_maintained": false
@@ -9364,6 +9364,87 @@
       "started_at": "2026-12-20T02:57:13.804144+00:00",
       "finished_at": "2026-12-20T02:59:26.479656+00:00",
       "free_bytes_after": 4219428864
+    },
+    {
+      "repo_id": "ibm-granite/granite-docling-v2-2b",
+      "revision_sha": "1188de9c73d1944d15bbd03ea8691fffe9d1ac09",
+      "source_manifest": "local-discovered/late-ibm-granite__granite-docling-v2-2b.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 15,
+      "files_verified": 15,
+      "source_bytes": 5383219714,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 8,
+        "sha256-vs-publisher": 7
+      },
+      "file_status_counts": {
+        "DEDUP_VERIFIED": 10,
+        "VERIFIED": 5
+      },
+      "weight_files_sha256": [
+        {
+          "path": "model.safetensors",
+          "sha256": "c2b92b0eb8d8d94b839f186d4fc6a622dca4e512ca893b5b191439db56cb86a3"
+        },
+        {
+          "path": "tokenizer.json",
+          "sha256": "15021f1dcf6a15acdd41da0894165be39af26e75ca96b0bcd9db9a444fa62461"
+        }
+      ],
+      "started_at": "2026-12-20T03:06:55.293030+00:00",
+      "finished_at": "2026-12-20T03:11:29.810549+00:00",
+      "free_bytes_after": 26726416384
+    },
+    {
+      "repo_id": "tencent/Hunyuan3D-2.1",
+      "revision_sha": "0b94677654c57bb9a6b6845cd7b704ccf551d327",
+      "source_manifest": "local-discovered/late-tencent__Hunyuan3D-2.1.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "other",
+      "hold_reason": null,
+      "files_total": 30,
+      "files_verified": 30,
+      "source_bytes": 14909683275,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 24,
+        "sha256-vs-publisher": 6
+      },
+      "file_status_counts": {
+        "VERIFIED": 30
+      },
+      "weight_files_sha256": [
+        {
+          "path": "hunyuan3d-dit-v2-1/model.fp16.ckpt",
+          "sha256": "6b519fc7242f78e9b5f47ea4d55668fe3d944a2d27332f4ca68d29a6ff603f5e"
+        },
+        {
+          "path": "hunyuan3d-paintpbr-v2-1/image_encoder/model.safetensors",
+          "sha256": "ae616c24393dd1854372b0639e5541666f7521cbe219669255e865cb7f89466a"
+        },
+        {
+          "path": "hunyuan3d-paintpbr-v2-1/text_encoder/pytorch_model.bin",
+          "sha256": "c3e254d7b61353497ea0be2c4013df4ea8f739ee88cffa0ba58cd085459ed565"
+        },
+        {
+          "path": "hunyuan3d-paintpbr-v2-1/unet/diffusion_pytorch_model.bin",
+          "sha256": "675a1b5cd0098b2002637c443946529c03c5cd54427f40245263350feb3dd5b8"
+        },
+        {
+          "path": "hunyuan3d-paintpbr-v2-1/vae/diffusion_pytorch_model.bin",
+          "sha256": "1b4889b6b1d4ce7ae320a02dedaeff1780ad77d415ea0d744b476155c6377ddc"
+        },
+        {
+          "path": "hunyuan3d-vae-v2-1/model.fp16.ckpt",
+          "sha256": "5cbe97f25e6e7abd4bccc80ab07524ec0c86d24118486a9ba49bb5dfb070288a"
+        }
+      ],
+      "started_at": "2026-12-20T03:11:30.243548+00:00",
+      "finished_at": "2026-12-20T03:29:57.671946+00:00",
+      "free_bytes_after": 11816669184
     },
     {
       "repo_id": "mistralai/Mistral-Small-4-119B-2603",

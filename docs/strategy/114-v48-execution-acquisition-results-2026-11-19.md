@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 259 (verified 221, partial 0, failed 0, held 11)
-- Verified files: 3613
-- Verified source bytes: 2822806455270
+- Models: 261 (verified 223, partial 0, failed 0, held 11)
+- Verified files: 3658
+- Verified source bytes: 2843099358259
 - Minimum observed free bytes: 3860025344 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -214,6 +214,8 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `inclusionAI/Qwen3.8-27B-UBTree` | `be5c5eceb31d627d4d91933adf5e3e10e575fc6a` | VERIFIED | 6/6 | mit |
 | `facebook/universal-brain-base` | `821039809dcd3560e2524cf76dc14017cc3c4e32` | VERIFIED | 4/4 | cc-by-nc-4.0 |
 | `FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny` | `646c75843ee9419c4a73fbc31a0c5c92cbe0f60a` | VERIFIED | 25/25 | cc-by-nc-sa-4.0 |
+| `ibm-granite/granite-docling-v2-2b` | `1188de9c73d1944d15bbd03ea8691fffe9d1ac09` | VERIFIED | 15/15 | apache-2.0 |
+| `tencent/Hunyuan3D-2.1` | `0b94677654c57bb9a6b6845cd7b704ccf551d327` | VERIFIED | 30/30 | other |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
