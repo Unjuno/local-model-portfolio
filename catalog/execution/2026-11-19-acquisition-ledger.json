@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-20T02:16:48.295953+00:00",
+  "generated_at": "2026-12-20T02:19:23.944879+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -15,12 +15,12 @@
   },
   "summary": {
     "models_total": 253,
-    "models_verified": 217,
+    "models_verified": 216,
     "models_partial": 0,
     "models_failed": 0,
     "models_held": 11,
-    "files_verified_total": 3531,
-    "bytes_verified_total": 2848538109241,
+    "files_verified_total": 3510,
+    "bytes_verified_total": 2840844055111,
     "minimum_free_bytes_observed": 3860025344,
     "minimum_free_floor_bytes": 200000000000,
     "free_floor_maintained": false
@@ -9935,6 +9935,24 @@
       "free_bytes_after": null
     },
     {
+      "repo_id": "microsoft/Phi-4-mini-instruct",
+      "revision_sha": null,
+      "source_manifest": "owner capacity directive 2026-12-20",
+      "priority_group": null,
+      "status": "EXCLUDED_BY_OWNER",
+      "license": null,
+      "hold_reason": "Owner 2026-12-20 capacity policy: non-active asset, not a draft dependency nor an uncensored/special edit; newer small-model representatives already preserved",
+      "files_total": 0,
+      "files_verified": 0,
+      "source_bytes": 0,
+      "verification_methods": {},
+      "file_status_counts": {},
+      "weight_files_sha256": [],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
       "repo_id": "RedHatAI/Inkling-2-Mini-speculator.dflash2",
       "revision_sha": "f3eba5ec029eece91bf24092d4ce28a939bdd8e1",
       "source_manifest": "direct-hash-verify-vs-publisher",
@@ -10016,42 +10034,6 @@
         {
           "path": "tokenizer.json",
           "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
-        }
-      ],
-      "started_at": null,
-      "finished_at": null,
-      "free_bytes_after": null
-    },
-    {
-      "repo_id": "microsoft/Phi-4-mini-instruct",
-      "revision_sha": "cfbefacb99257ffa30c83adab238a50856ac3083",
-      "source_manifest": "direct-hash-verify-vs-publisher",
-      "priority_group": "FRONTIER",
-      "status": "VERIFIED",
-      "license": "mit",
-      "hold_reason": null,
-      "files_total": 21,
-      "files_verified": 21,
-      "source_bytes": 7694054130,
-      "verification_methods": {
-        "git-blob-sha1-vs-publisher": 18,
-        "sha256-vs-publisher": 3
-      },
-      "file_status_counts": {
-        "VERIFIED": 21
-      },
-      "weight_files_sha256": [
-        {
-          "path": "model-00001-of-00002.safetensors",
-          "sha256": "bc703090b63eda16f639fa4de7ac54635c23105ab1da2f6ec4d3403151d38ee6"
-        },
-        {
-          "path": "model-00002-of-00002.safetensors",
-          "sha256": "7ff79b9d2d31076bac2663393451f6530f4fc8ca49b09002116c92c373dba983"
-        },
-        {
-          "path": "tokenizer.json",
-          "sha256": "382cc235b56c725945e149cc25f191da667c836655efd0857b004320e90e91ea"
         }
       ],
       "started_at": null,

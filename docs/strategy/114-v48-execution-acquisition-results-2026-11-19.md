@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 253 (verified 217, partial 0, failed 0, held 11)
-- Verified files: 3531
-- Verified source bytes: 2848538109241
+- Models: 253 (verified 216, partial 0, failed 0, held 11)
+- Verified files: 3510
+- Verified source bytes: 2840844055111
 - Minimum observed free bytes: 3860025344 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -239,9 +239,9 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `mistralai/Mistral-Multimodal-Embed-1B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `LiquidAI/LFM2.5-Embedding-350M` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `Qwen/Qwen3-Embedding-0.6B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `microsoft/Phi-4-mini-instruct` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
-| `microsoft/Phi-4-mini-instruct` | `cfbefacb99257ffa30c83adab238a50856ac3083` | VERIFIED | 21/21 | mit |
 | `HauhauCS/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive` | `c09cdbcdb1fefad6d335809d445621b5f5ba0c6e` | VERIFIED | 4/4 | apache-2.0 |
 | `ScottzillaSystems/qwen-image-edit-plus-nsfw-lora` | `66e89e998dd4ea1a359c4bf0dd5e17d2f0b06ef0` | VERIFIED | 3/3 | openrail++ |
 | `lopi999/Wan2.2-I2V_General-NSFW-LoRA` | `9fe7b18187b02e4bd403f353e5aeea130b471111` | VERIFIED | 4/4 | mit |
