@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 252 (verified 216, partial 0, failed 0, held 11)
-- Verified files: 3517
-- Verified source bytes: 2845065126407
+- Models: 253 (verified 217, partial 0, failed 0, held 11)
+- Verified files: 3531
+- Verified source bytes: 2848538109241
 - Minimum observed free bytes: 3860025344 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -206,6 +206,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `allenai/RobotDLSS` | `079e82400942d7207fb1cd0890f73931993074d1` | VERIFIED | 15/15 | other |
 | `google/glr-v4` | `e7139c988ea7c1c6f0fc481fc0a5d7198f0f217a` | VERIFIED | 8/8 | apache-2.0 |
 | `LiquidAI/d1-omni-600M` | `02b55d7076f15129e59ab3f94783f32c4b088674` | VERIFIED | 12/12 | other |
+| `stockmark/Stockmark-OCR` | `194a4e22a6b495cdf47ebcaa21fe88f6039a5c58` | VERIFIED | 14/14 | apache-2.0 |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
