@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 263 (verified 209, partial 1, failed 0, held 11)
-- Verified files: 3519
-- Verified source bytes: 2844820950770
+- Models: 264 (verified 210, partial 1, failed 0, held 11)
+- Verified files: 3566
+- Verified source bytes: 2849173417528
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -203,6 +203,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `tencent/Hunyuan3D-2.1` | `0b94677654c57bb9a6b6845cd7b704ccf551d327` | VERIFIED | 30/30 | other |
 | `allenai/SamudrACE2-CM4` | `d8fa6d19ed4507fc3716213054904b212d271bed` | PARTIAL | 12/18 | apache-2.0 |
 | `tencent/Qwen3-8B-DSpine-b16` | `bdf1fb7373e72ef19139f66b4b259b9cac49bee6` | VERIFIED | 5/5 | apache-2.0 |
+| `LiquidAI/d1-Omni-2B` | `a0b7ef8eb06a45718a171cf08ac774a5d34432b8` | VERIFIED | 47/47 | other |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
