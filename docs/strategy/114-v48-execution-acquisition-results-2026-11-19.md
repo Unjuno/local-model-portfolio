@@ -2,10 +2,10 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 263 (verified 224, partial 1, failed 0, held 11)
-- Verified files: 3675
-- Verified source bytes: 2847719164494
-- Minimum observed free bytes: 3860025344 (200 GB floor maintained: False)
+- Models: 263 (verified 209, partial 1, failed 0, held 11)
+- Verified files: 3519
+- Verified source bytes: 2844820950770
+- Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
 | --- | --- | --- | --- | --- |
@@ -180,28 +180,13 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `ausboss/Qwen-Image-2.1-Consistency-LoRA` | `58897a02f4f60f88376eab5676738dd45e5ed1a2` | VERIFIED | 11/11 | other |
 | `LiquidAI/LFM2.5-VL-3B-DSpark` | `af77e9306a26e8625fde74d2a3051ab6d21bd955` | VERIFIED | 5/5 | other |
 | `LiquidAI/LFM3-1.7B` | `f72dfe953f534820b0cbbbff63b003fd2d43ced5` | VERIFIED | 24/24 | other |
-| `google/gnm-v4` | `e79c193317f634d9d608118cd15035fe7ed69a03` | VERIFIED | 6/6 | apache-2.0 |
-| `google/gnm-v3` | `76f76c8ecdb506e1ac5970d0d88338d2b8f61555` | VERIFIED | 6/6 | apache-2.0 |
-| `google/gnm-expression-mapper-v4` | `90363294a9c1d3cefc2e983c6ab9e75ae34d178f` | VERIFIED | 5/5 | apache-2.0 |
-| `llm-jp/layoutlmv3-japanese-preview` | `d06f9e1f752d7495a90688eafeea52e0b912dd51` | VERIFIED | 9/9 | apache-2.0 |
 | `AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF` | `9d66dcca71d622c7955f765514cbccb9f3b4858f` | VERIFIED | 4/4 | apache-2.0 |
-| `ai-forever/Viridian-1-8B-Preview` | `c845e1d827f08ecc3beb7ec0969eadaf2953ffa3` | VERIFIED | 4/4 | apache-2.0 |
-| `inclusionAI/gpt-oss-20b-singprobe` | `8e18e31798c81063abddc887975e0ba53575e094` | VERIFIED | 6/6 | apache-2.0 |
-| `briaai/trustmark-weights` | `d0e17ac941021f82919257b00f8465921069bef2` | VERIFIED | 7/7 | (none stated; owner-approved safety review) |
-| `google/frames-benchmark` | `01448f9500f3a1d19d442c74b5c0f18b63bc7abc` | VERIFIED | 3/3 | apache-2.0 |
-| `mistralai/vstar-classification` | `ceb05a96f1f7815688ffe7d18d4dfe6d2408f6ce` | VERIFIED | 5/5 | apache-2.0 |
-| `google/MultiVerse` | `afce79b1d9e1cf951b94bf33b33fbd64cdd76410` | VERIFIED | 8/8 | cc-by-4.0 |
-| `nvidia/Nemotron-Personas-Malaysia` | `79a50e90c576493ad8fd406636a85b6696ef1979` | VERIFIED | 14/14 | cc-by-4.0 |
-| `LiquidAI/audio-fc` | `960a9181620488a1770e61376643aef218ee9f41` | VERIFIED | 7/7 | cc-by-4.0 |
-| `nvidia/compute-eval` | `aa0a36ec78820e7d1574b7ec8a21551f39ee5753` | VERIFIED | 43/43 | other |
-| `laion/Alexandria-Inkling-2-Mini-Knowledge-Units-LoRA-r128` | `f690d1b53828681e18ad633bf3ba6c6826a527cb` | VERIFIED | 23/23 | cc-by-4.0 |
 | `DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF` | `44338b9e1de418f4b7452a8289159d6ae48774cb` | VERIFIED | 3/3 | apache-2.0 |
 | `microsoft/Sico-GUI-0.8B` | `47fd0a531fb595765c3aac35f39eda6fa68201db` | VERIFIED | 13/13 | mit |
 | `microsoft/Sico-GUI-2B` | `6eb7330c22c38265627c6021bb6ce4d84358edee` | VERIFIED | 13/13 | mit |
 | `internlm/Sage-Decision-1.5-0.8B` | `b4a3e6d39d7f358b1f589fad653d6f7b3d0f07a5` | VERIFIED | 18/18 | apache-2.0 |
 | `internlm/Sage-Decision-1.5-2B` | `e1001e75fb37c9c25afcc7e8430fa0705836eae1` | VERIFIED | 18/18 | apache-2.0 |
 | `tencent/WeMM-Embedding-Omni-3B` | `11c48a29e8ad836d953e78585f9caa3b63259265` | VERIFIED | 30/30 | apache-2.0 |
-| `apple/dStreamer` | `5d187da17d36e6ccee5dc1de03d011308fd0f3cf` | VERIFIED | 10/10 | other |
 | `google/gmr-v4` | `d035e2875e132e7b82924862c5e05974b041364c` | VERIFIED | 5/5 | apache-2.0 |
 | `microsoft/Sico-GUI-4B` | `957a5a826427f933853282d9ae7a0bfe83120ada` | VERIFIED | 15/15 | mit |
 | `allenai/RobotDLSS` | `079e82400942d7207fb1cd0890f73931993074d1` | VERIFIED | 15/15 | other |
@@ -252,6 +237,21 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `microsoft/Phi-4-mini-instruct` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `mistralai/Voxtral-Mini-4B-Realtime-2602` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `mistralai/Ministral-3-14B-Reasoning-2512` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `apple/dStreamer` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `nvidia/compute-eval` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `llm-jp/layoutlmv3-japanese-preview` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `LiquidAI/audio-fc` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `nvidia/Nemotron-Personas-Malaysia` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `laion/Alexandria-Inkling-2-Mini-Knowledge-Units-LoRA-r128` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `briaai/trustmark-weights` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `google/gnm-v4` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `google/gnm-v3` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `google/MultiVerse` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `inclusionAI/gpt-oss-20b-singprobe` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `mistralai/vstar-classification` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `google/gnm-expression-mapper-v4` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `ai-forever/Viridian-1-8B-Preview` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `google/frames-benchmark` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `HauhauCS/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive` | `c09cdbcdb1fefad6d335809d445621b5f5ba0c6e` | VERIFIED | 4/4 | apache-2.0 |
