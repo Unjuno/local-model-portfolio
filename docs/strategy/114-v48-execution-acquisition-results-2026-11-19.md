@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 255 (verified 217, partial 0, failed 0, held 11)
-- Verified files: 3561
-- Verified source bytes: 2840673850426
+- Models: 257 (verified 219, partial 0, failed 0, held 11)
+- Verified files: 3578
+- Verified source bytes: 2847082935608
 - Minimum observed free bytes: 3860025344 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -209,6 +209,8 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `stockmark/Stockmark-OCR` | `194a4e22a6b495cdf47ebcaa21fe88f6039a5c58` | VERIFIED | 14/14 | apache-2.0 |
 | `LiquidAI/LFM3-Audio-2B` | `58b8831d765fdb2e68e67595b0ff638616c7f8ce` | VERIFIED | 31/31 | other |
 | `ibm-granite/granite-speech-4.1-2b-nar` | `2a43cb08122f9ec35ecfa12f67dc7d8a242dae6d` | VERIFIED | 21/21 | apache-2.0 |
+| `laion/clap2-large-audioxl-s1B` | `38a427312cb449e7e07ded2f79c3ccbec3d5c727` | VERIFIED | 11/11 | apache-2.0 |
+| `inclusionAI/Qwen3.8-27B-UBTree` | `be5c5eceb31d627d4d91933adf5e3e10e575fc6a` | VERIFIED | 6/6 | mit |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
