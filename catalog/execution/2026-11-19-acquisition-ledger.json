@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-20T03:52:58.982853+00:00",
+  "generated_at": "2026-12-20T04:09:20.936290+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,13 +14,13 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 264,
-    "models_verified": 210,
+    "models_total": 268,
+    "models_verified": 213,
     "models_partial": 1,
     "models_failed": 0,
-    "models_held": 11,
-    "files_verified_total": 3566,
-    "bytes_verified_total": 2849173417528,
+    "models_held": 12,
+    "files_verified_total": 3584,
+    "bytes_verified_total": 2849941183076,
     "minimum_free_bytes_observed": 4219428864,
     "minimum_free_floor_bytes": 200000000000,
     "free_floor_maintained": false
@@ -8930,6 +8930,112 @@
       "started_at": "2026-12-20T03:48:15.838717+00:00",
       "finished_at": "2026-12-20T03:52:37.674047+00:00",
       "free_bytes_after": 5834665984
+    },
+    {
+      "repo_id": "upstage/solar-mini-4-5-tokenizer",
+      "revision_sha": "cf22fe839160eb37f2108a38483331bffc85fcab",
+      "source_manifest": "local-discovered/micro2-upstage__solar-mini-4-5-tokenizer.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "other",
+      "hold_reason": null,
+      "files_total": 6,
+      "files_verified": 6,
+      "source_bytes": 9965336,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 5,
+        "sha256-vs-publisher": 1
+      },
+      "file_status_counts": {
+        "VERIFIED": 6
+      },
+      "weight_files_sha256": [
+        {
+          "path": "tokenizer.json",
+          "sha256": "646c44f7185c1e3716d028b7792406852a99606eacdd678e3c247e516000e2fa"
+        }
+      ],
+      "started_at": "2026-12-20T04:05:10.594270+00:00",
+      "finished_at": "2026-12-20T04:05:11.345922+00:00",
+      "free_bytes_after": 5696098304
+    },
+    {
+      "repo_id": "EleutherAI/selfpred-qwen3-14b-rate-predictor",
+      "revision_sha": "6eebf4ebc36852ab8ad0111dcbfb6161a80436fc",
+      "source_manifest": "local-discovered/micro2-EleutherAI__selfpred-qwen3-14b-rate-predictor.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 4,
+      "files_verified": 4,
+      "source_bytes": 128533182,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 3,
+        "sha256-vs-publisher": 1
+      },
+      "file_status_counts": {
+        "VERIFIED": 4
+      },
+      "weight_files_sha256": [
+        {
+          "path": "adapter_model.safetensors",
+          "sha256": "e62606b8b5afd27b57fad647df70f322c1549a65694c26b1911db7bb88b61e77"
+        }
+      ],
+      "started_at": "2026-12-20T04:05:11.418020+00:00",
+      "finished_at": "2026-12-20T04:05:12.279444+00:00",
+      "free_bytes_after": 5696094208
+    },
+    {
+      "repo_id": "EleutherAI/em-rerun-qwen2.5-3b-career-seed0",
+      "revision_sha": "b81a17c4cd95a4894d08da08c415eeeee28fd5fb",
+      "source_manifest": "local-discovered/micro2-EleutherAI__em-rerun-qwen2.5-3b-career-seed0.json",
+      "priority_group": "",
+      "status": "HOLD_LICENSE_REVIEW_REQUIRED",
+      "license": null,
+      "hold_reason": null,
+      "files_total": 0,
+      "files_verified": 0,
+      "source_bytes": 0,
+      "verification_methods": {},
+      "file_status_counts": {},
+      "weight_files_sha256": [],
+      "started_at": "2026-12-20T04:04:30.060510+00:00",
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "Alibaba-NLP/gte-multilingual-reranker-base",
+      "revision_sha": "9ba3cad4568fc0c9299265c963d1eb11df23840d",
+      "source_manifest": "local-discovered/gte-reranker.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 8,
+      "files_verified": 8,
+      "source_bytes": 629267030,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 6,
+        "sha256-vs-publisher": 2
+      },
+      "file_status_counts": {
+        "VERIFIED": 8
+      },
+      "weight_files_sha256": [
+        {
+          "path": "model.safetensors",
+          "sha256": "10ebaa49322dd7e01a13a91c49810939e3f91f231aceaa47fdf0cab3083954f6"
+        },
+        {
+          "path": "tokenizer.json",
+          "sha256": "d6f76fe13d42f80dcee0cb86a1aeb5f14f8909bb8a8782f7a4a4ad76697ef164"
+        }
+      ],
+      "started_at": "2026-12-20T04:08:15.678680+00:00",
+      "finished_at": "2026-12-20T04:09:06.938207+00:00",
+      "free_bytes_after": 5066784768
     },
     {
       "repo_id": "mistralai/Mistral-Small-4-119B-2603",
