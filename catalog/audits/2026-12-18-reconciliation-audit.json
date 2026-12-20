@@ -472,5 +472,17 @@
       },
       "conclusion": "No remaining failure indicates corruption or a current pointer inconsistency; they assert historical values or depend on the environment."
     }
-  }
+  },
+  "dedup_runs": [
+    {
+      "checked_at": "2026-12-20T14:21:13.800061+00:00",
+      "method": "nlink-skip + size + first/last 1MB fingerprint + full SHA-256",
+      "new_groups": 4,
+      "hardlinks_applied": 6,
+      "reclaimed_bytes": 274000000,
+      "failures": 0,
+      "free_bytes_after": 5270000000,
+      "note": "Already-hardlinked content was skipped to bound runtime."
+    }
+  ]
 }
