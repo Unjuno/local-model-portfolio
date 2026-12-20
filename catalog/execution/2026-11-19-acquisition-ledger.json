@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-20T02:19:23.944879+00:00",
+  "generated_at": "2026-12-20T02:30:28.246053+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,13 +14,13 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 253,
-    "models_verified": 216,
+    "models_total": 255,
+    "models_verified": 218,
     "models_partial": 0,
     "models_failed": 0,
     "models_held": 11,
-    "files_verified_total": 3510,
-    "bytes_verified_total": 2840844055111,
+    "files_verified_total": 3562,
+    "bytes_verified_total": 2849533297274,
     "minimum_free_bytes_observed": 3860025344,
     "minimum_free_floor_bytes": 200000000000,
     "free_floor_maintained": false
@@ -9127,6 +9127,79 @@
       "started_at": "2026-12-20T02:15:23.027685+00:00",
       "finished_at": "2026-12-20T02:16:23.768654+00:00",
       "free_bytes_after": 6363783168
+    },
+    {
+      "repo_id": "LiquidAI/LFM3-Audio-2B",
+      "revision_sha": "58b8831d765fdb2e68e67595b0ff638616c7f8ce",
+      "source_manifest": "local-discovered/audio-LiquidAI__LFM3-Audio-2B.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "other",
+      "hold_reason": null,
+      "files_total": 31,
+      "files_verified": 31,
+      "source_bytes": 4170140976,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 28,
+        "sha256-vs-publisher": 3
+      },
+      "file_status_counts": {
+        "DEDUP_VERIFIED": 21,
+        "VERIFIED": 10
+      },
+      "weight_files_sha256": [
+        {
+          "path": "model.safetensors",
+          "sha256": "9abe5e402f163296e0988f94ad67f65dab61c723e260fea9374109b3775e28f7"
+        },
+        {
+          "path": "tokenizer.json",
+          "sha256": "41927bd314d17d7d7fadb44e10cd0919f7b71528d7741596d8cbd15c6945ec44"
+        }
+      ],
+      "started_at": "2026-12-20T02:22:24.173808+00:00",
+      "finished_at": "2026-12-20T02:25:04.021290+00:00",
+      "free_bytes_after": 9887637504
+    },
+    {
+      "repo_id": "ibm-granite/granite-speech-4.1-2b-nar",
+      "revision_sha": "2a43cb08122f9ec35ecfa12f67dc7d8a242dae6d",
+      "source_manifest": "local-discovered/audio-ibm-granite__granite-speech-4.1-2b-nar.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 21,
+      "files_verified": 21,
+      "source_bytes": 4519101187,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 17,
+        "sha256-vs-publisher": 4
+      },
+      "file_status_counts": {
+        "VERIFIED": 21
+      },
+      "weight_files_sha256": [
+        {
+          "path": "10226_10111_000000.wav",
+          "sha256": "6ee3e432f4ce88415747f0549628bfef0df742365813d38b18bf28067a40cd51"
+        },
+        {
+          "path": "diagram.png",
+          "sha256": "29c2c37ab0352a291638a2ddb194b09d1255695b286acbc70c138b45e03c4445"
+        },
+        {
+          "path": "model.safetensors",
+          "sha256": "a187681b05e9598028b6177bba4588a27a76b97ab6840870877d69e1770a5094"
+        },
+        {
+          "path": "rtf_wer.png",
+          "sha256": "b82815f3bb2d0096278af69462261bc07e369ea27118ce103d12863d932432fa"
+        }
+      ],
+      "started_at": "2026-12-20T02:25:04.344215+00:00",
+      "finished_at": "2026-12-20T02:30:14.207257+00:00",
+      "free_bytes_after": 5368487936
     },
     {
       "repo_id": "mistralai/Mistral-Small-4-119B-2603",
