@@ -445,6 +445,32 @@
       "Windows symlink and path constraints for a few filesystem tests.",
       "Some tests still expect older CURRENT revisions (e.g. v83) than the current v117."
     ],
-    "conclusion": "Failures are test-staleness and environment issues, not evidence of corruption in stored weights; the archive's own hash verifications and three-way reconciliation are clean."
+    "conclusion": "Failures are test-staleness and environment issues, not evidence of corruption in stored weights; the archive's own hash verifications and three-way reconciliation are clean.",
+    "after_ledger_fix": {
+      "checked_at": "2026-12-20T07:31:38.877531+00:00",
+      "tests": 1013,
+      "failures": 13,
+      "errors": 58,
+      "skipped": 7,
+      "fixed_since_previous": "test_r170_portfolio_integrity (real ledger-summary/CURRENT mismatch)",
+      "remaining_failure_classes": {
+        "historical_snapshot_expectations": [
+          "test_r213_toto_reference (181)",
+          "test_r168 (133)",
+          "test_r169 (133)",
+          "test_r198 (133)",
+          "test_research_round20 (older excluded set)"
+        ],
+        "environment": [
+          "Windows symlink tests",
+          "D: archive-root requirement with C: temp dirs"
+        ],
+        "repo_internal_staleness": [
+          "test_r180 (expects v83 CURRENT)",
+          "test_r204b (older manifest pointer)"
+        ]
+      },
+      "conclusion": "No remaining failure indicates corruption or a current pointer inconsistency; they assert historical values or depend on the environment."
+    }
   }
 }
