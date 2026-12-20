@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 257 (verified 219, partial 0, failed 0, held 11)
-- Verified files: 3578
-- Verified source bytes: 2847082935608
+- Models: 257 (verified 220, partial 0, failed 0, held 11)
+- Verified files: 3589
+- Verified source bytes: 2848290423079
 - Minimum observed free bytes: 3860025344 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -34,6 +34,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Zyphra/ZONOS3-Mini` | `2921b8821772b0bd10a04456863d21abf9d2f283` | VERIFIED | 66/66 | apache-2.0 |
 | `lerobot/smolvla_base` | `5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6` | VERIFIED | 7/7 | apache-2.0 |
 | `ibm-granite/granite-speech-5.0-470m-turboctc` | `91dcb0605daf65f88dbb04fef015c423241d941d` | VERIFIED | 7/7 | apache-2.0 |
+| `Qwen/Qwen3-Embedding-0.6B` | `97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3` | VERIFIED | 11/11 | apache-2.0 |
 | `Edge0/Audio8-TTS-Realistic-Air` | `6bf7a980759d8022a66922ee975dab99229a2dd9` | VERIFIED | 14/14 | apache-2.0 |
 | `google/siglip2-base-patch16-224` | `75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2` | VERIFIED | 7/7 | apache-2.0 |
 | `answerdotai/ModernBERT-large` | `45bb4654a4d5aaff24dd11d4781fa46d39bf8c13` | VERIFIED | 6/6 | apache-2.0 |
@@ -242,7 +243,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Qwen/Qwen3.5-4B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `mistralai/Mistral-Multimodal-Embed-1B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `LiquidAI/LFM2.5-Embedding-350M` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
-| `Qwen/Qwen3-Embedding-0.6B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `microsoft/Phi-4-mini-instruct` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `mistralai/Voxtral-Mini-4B-Realtime-2602` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
