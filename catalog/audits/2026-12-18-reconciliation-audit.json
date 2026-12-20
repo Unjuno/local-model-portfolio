@@ -422,5 +422,29 @@
     "method": "for every VERIFIED ledger entry with a pinned revision: confirm the store revision directory exists and its file count is at least the ledger files_total",
     "repos_checked": 213,
     "issues": 0
+  },
+  "repo_test_suite_run": {
+    "checked_at": "2026-12-20T06:25:03.807916+00:00",
+    "command": "python -m unittest discover -s tests",
+    "head_result": {
+      "tests": 1013,
+      "failures": 16,
+      "errors": 58,
+      "skipped": 7,
+      "temp_on_D": true
+    },
+    "clean_base_311d78c_result": {
+      "tests": 945,
+      "failures": 6,
+      "errors": 27,
+      "skipped": 5
+    },
+    "dominant_causes": [
+      "Tests hard-code historical ledger snapshots (e.g. 133 verified models) and fail as the verified archive legitimately grows to 219.",
+      "prepare_owner_scope_approval requires an explicitly identified D: archive root while test temp dirs default to C: (40 ValueError at HEAD; reduced by pointing TEMP to D:).",
+      "Windows symlink and path constraints for a few filesystem tests.",
+      "Some tests still expect older CURRENT revisions (e.g. v83) than the current v117."
+    ],
+    "conclusion": "Failures are test-staleness and environment issues, not evidence of corruption in stored weights; the archive's own hash verifications and three-way reconciliation are clean."
   }
 }
