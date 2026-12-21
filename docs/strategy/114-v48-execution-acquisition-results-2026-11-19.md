@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 284 (verified 230, partial 1, failed 0, held 11)
-- Verified files: 4042
-- Verified source bytes: 3211494562231
+- Models: 289 (verified 235, partial 1, failed 0, held 11)
+- Verified files: 4110
+- Verified source bytes: 3217247892944
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -220,6 +220,11 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `d3xvn/pawn` | `dc9d070d5c2213fb4daa71599c7f1376760b4154` | VERIFIED | 29/29 | mit |
 | `alesha-pro/Muse-Glimmer-1.5-30B-refusal-direction` | `d2a2f6e4244269d284c3bd76bc737a5c5eb0c709` | VERIFIED | 3/3 | apache-2.0 |
 | `pollen-robotics/microduck-policies` | `df9dd1a8dc0d266234776c71637a34a3da255644` | VERIFIED | 14/14 | apache-2.0 |
+| `nvidia/scenefields` | `8506c67e02088292276a7e039928cf458b19d40d` | VERIFIED | 3/3 | other |
+| `stanfordnlp/stanza-ur` | `bf0f853115e6e6b7df99e39c2ba2f0aa967a2304` | VERIFIED | 12/12 | apache-2.0 |
+| `stanfordnlp/stanza-uz` | `0f0d8a424552f85dc49e1c8bf4ea73be18a56662` | VERIFIED | 8/8 | apache-2.0 |
+| `stanfordnlp/stanza-uk` | `3942eca43a8e9cf3874af609f554a7090d5c5fc0` | VERIFIED | 24/24 | apache-2.0 |
+| `stanfordnlp/stanza-vi` | `50b203d61307aedafac03c151f809d137130c9ac` | VERIFIED | 21/21 | apache-2.0 |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |

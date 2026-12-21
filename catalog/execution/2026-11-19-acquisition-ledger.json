@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-21T03:15:49.428477+00:00",
+  "generated_at": "2026-12-21T04:52:28.114907+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,13 +14,13 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 284,
-    "models_verified": 230,
+    "models_total": 289,
+    "models_verified": 235,
     "models_partial": 1,
     "models_failed": 0,
     "models_held": 11,
-    "files_verified_total": 4042,
-    "bytes_verified_total": 3211494562231,
+    "files_verified_total": 4110,
+    "bytes_verified_total": 3217247892944,
     "partial_files_not_counted": 12,
     "minimum_free_bytes_observed": 4219428864,
     "minimum_free_floor_bytes": 200000000000,
@@ -9589,6 +9589,331 @@
       "started_at": "2026-12-20T15:20:27.873239+00:00",
       "finished_at": "2026-12-20T15:20:54.869090+00:00",
       "free_bytes_after": 5010780160
+    },
+    {
+      "repo_id": "nvidia/scenefields",
+      "revision_sha": "8506c67e02088292276a7e039928cf458b19d40d",
+      "source_manifest": "local-discovered/nlp-nvidia__scenefields.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "other",
+      "hold_reason": null,
+      "files_total": 3,
+      "files_verified": 3,
+      "source_bytes": 48963618,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 2,
+        "sha256-vs-publisher": 1
+      },
+      "file_status_counts": {
+        "VERIFIED": 3
+      },
+      "weight_files_sha256": [
+        {
+          "path": "scenefields-model.pt",
+          "sha256": "da4025214364404d23fbaff08abd1d8fd188a2bf14a2b5b483495b70927828ab"
+        }
+      ],
+      "started_at": "2026-12-21T04:20:44.932604+00:00",
+      "finished_at": "2026-12-21T04:20:45.673379+00:00",
+      "free_bytes_after": 399372922880
+    },
+    {
+      "repo_id": "stanfordnlp/stanza-ur",
+      "revision_sha": "bf0f853115e6e6b7df99e39c2ba2f0aa967a2304",
+      "source_manifest": "local-discovered/nlp-stanfordnlp__stanza-ur.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 12,
+      "files_verified": 12,
+      "source_bytes": 494694579,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 2,
+        "sha256-vs-publisher": 10
+      },
+      "file_status_counts": {
+        "DEDUP_VERIFIED": 9,
+        "VERIFIED": 3
+      },
+      "weight_files_sha256": [
+        {
+          "path": "models/pos/udtb_nocharlm.pt",
+          "sha256": "edb4d34a3a1279db3d05abe5ad604c74703109e7da63de9db2b7e24f269f2a41"
+        },
+        {
+          "path": "models/pretrain/conll17.pt",
+          "sha256": "af396b0139ca344e21b3fc7fac9bb24e12ab6c5d0797932e0c31c47db6bf657e"
+        },
+        {
+          "path": "models/tokenize/udtb_nocharlm.pt",
+          "sha256": "bf5cf0adc3f4bcca346e22e76d2416fd43a15f604213d706049fdf6e2cce38af"
+        }
+      ],
+      "started_at": "2026-12-21T04:20:45.838349+00:00",
+      "finished_at": "2026-12-21T04:21:16.241595+00:00",
+      "free_bytes_after": 399189499904
+    },
+    {
+      "repo_id": "stanfordnlp/stanza-uz",
+      "revision_sha": "0f0d8a424552f85dc49e1c8bf4ea73be18a56662",
+      "source_manifest": "local-discovered/nlp-stanfordnlp__stanza-uz.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 8,
+      "files_verified": 8,
+      "source_bytes": 501772242,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 2,
+        "sha256-vs-publisher": 6
+      },
+      "file_status_counts": {
+        "VERIFIED": 8
+      },
+      "weight_files_sha256": [
+        {
+          "path": "models/default.zip",
+          "sha256": "d0a58b63f654a639e903f07e23ca1c7ecff7b30e1416220fbe5e377c34a332d2"
+        },
+        {
+          "path": "models/depparse/uzudt_nocharlm.pt",
+          "sha256": "0bef007f6b3fe78f2c3fee849a16e3993454ad79fe86e7849ac31a9abf7d9ccc"
+        },
+        {
+          "path": "models/lemma/uzudt_nocharlm.pt",
+          "sha256": "8a169c7766d92915c0ac913c4f087a5686cbf95e029555484a14bd8a9989d209"
+        },
+        {
+          "path": "models/pos/uzudt_nocharlm.pt",
+          "sha256": "ad690c9b02e37d6743774be4583f7fbc9106ba895f54aea9a80e1789f9f7e801"
+        },
+        {
+          "path": "models/pretrain/fasttext157.pt",
+          "sha256": "02efe34a44367b776fe34f8ae3980fa7eab0355ea37e1a7999e80ebbdbaab6b8"
+        },
+        {
+          "path": "models/tokenize/uzudt_nocharlm.pt",
+          "sha256": "8e2fece3dae1c6d3583314ea46094dc901b62d33a8dd4956899e3e385e918a33"
+        }
+      ],
+      "started_at": "2026-12-21T04:21:16.328734+00:00",
+      "finished_at": "2026-12-21T04:23:59.524286+00:00",
+      "free_bytes_after": 397158248448
+    },
+    {
+      "repo_id": "stanfordnlp/stanza-uk",
+      "revision_sha": "3942eca43a8e9cf3874af609f554a7090d5c5fc0",
+      "source_manifest": "local-discovered/nlp-stanfordnlp__stanza-uk.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 24,
+      "files_verified": 24,
+      "source_bytes": 1203743122,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 2,
+        "sha256-vs-publisher": 22
+      },
+      "file_status_counts": {
+        "VERIFIED": 24
+      },
+      "weight_files_sha256": [
+        {
+          "path": "models/backward_charlm/conll17.pt",
+          "sha256": "8a9cbc5b438a6d5c09fabbbba6deb3da5efc68562b6bf52170a0b0973e4111bf"
+        },
+        {
+          "path": "models/default.zip",
+          "sha256": "bfc49041c2f00c11afb81efc4616b748839b1188d4e73b74d223841c9bb6c9e6"
+        },
+        {
+          "path": "models/depparse/iu_charlm.pt",
+          "sha256": "72ed103507173c612e7a3e0885706d079672e12ae64b3862b48a30ce59b7a8ac"
+        },
+        {
+          "path": "models/depparse/iu_nocharlm.pt",
+          "sha256": "f9de535fc42d93525544d4259f0dd364f3a60df8fe0de5e17848e230994219fb"
+        },
+        {
+          "path": "models/depparse/parlamint_charlm.pt",
+          "sha256": "c88b064ae0be430cea0640e48bf0e1a084b1ccc9112af457b60f88d0b23092bd"
+        },
+        {
+          "path": "models/depparse/parlamint_nocharlm.pt",
+          "sha256": "45073d859cecb29cc32681cd29bf85748fd59055f6abc91657c080b1bf8db33b"
+        },
+        {
+          "path": "models/forward_charlm/conll17.pt",
+          "sha256": "2d75310f113a8ef8196b6bc16a60744f8c8ab35fdd1f41231e2a2b78b68541e3"
+        },
+        {
+          "path": "models/lemma/iu_charlm.pt",
+          "sha256": "5dcce46dc9c90744f5b3b8188781f32afcad5172abf502c3b3c44eb06a50aa36"
+        },
+        {
+          "path": "models/lemma/iu_nocharlm.pt",
+          "sha256": "60e4d5aa918a2b3342c9a273965f39b9914780c42a7e7a1714d5b0c50e983012"
+        },
+        {
+          "path": "models/lemma/parlamint_charlm.pt",
+          "sha256": "26c7c28a51524229ea0ae856cc6ee27d7287b498b37b8febcb67bae056f2bd29"
+        },
+        {
+          "path": "models/lemma/parlamint_nocharlm.pt",
+          "sha256": "065ea256f03e1fa9a2ff98e1dfe831cc5d67cccd6bc1464670e74db050d258a0"
+        },
+        {
+          "path": "models/mwt/iu.pt",
+          "sha256": "b0676749fe7220323353a3a322117d8dd266572244393acef2d24ad2ec6be2f7"
+        },
+        {
+          "path": "models/ner/languk.pt",
+          "sha256": "62159fe490616d8c65742212a05ed98e2b873b59d3b4d8f7696b92ccfa630ea0"
+        },
+        {
+          "path": "models/pos/iu_charlm.pt",
+          "sha256": "412bfba5c3ac618c25fa718f03e67c8c05635768bdf7221bd3b91b3686a85cbd"
+        },
+        {
+          "path": "models/pos/iu_nocharlm.pt",
+          "sha256": "5ccbb132415172d80310c4bd2cf794d01a476dd51f9e1067464c80c712d1e3c6"
+        },
+        {
+          "path": "models/pos/parlamint_charlm.pt",
+          "sha256": "138f853492b3e25617ffe2ae52e449398bf8c12f68c543e7cdbfd29e6d3bc734"
+        },
+        {
+          "path": "models/pos/parlamint_nocharlm.pt",
+          "sha256": "a63a316eafe444f4c091dc6b0cc25af1bb61a2be241ada395eb7157a2b403131"
+        },
+        {
+          "path": "models/pretrain/conll17.pt",
+          "sha256": "eaad1aba5631ad777e107f5147d51c7a483d35cb777e1042b4f4d7e69ca3d3b8"
+        },
+        {
+          "path": "models/tokenize/iu_charlm.pt",
+          "sha256": "e10bd77745d024b8b0d37546a987b2faed1e348f202c5da832eb54cd36f23859"
+        },
+        {
+          "path": "models/tokenize/iu_nocharlm.pt",
+          "sha256": "856c698f451e187a84de973b8d1f29941820b6c1181b62defa6b128de9af09d4"
+        },
+        {
+          "path": "models/tokenize/parlamint_charlm.pt",
+          "sha256": "c52f57c8e0b31a4bee87c4659e0245ab098e262517510e3f23a1b223bc72d063"
+        },
+        {
+          "path": "models/tokenize/parlamint_nocharlm.pt",
+          "sha256": "39848233d5ad3d1a33286463c9130825438a59edfeaf168c91348fdfcdc83789"
+        }
+      ],
+      "started_at": "2026-12-21T04:23:59.842706+00:00",
+      "finished_at": "2026-12-21T04:30:02.109697+00:00",
+      "free_bytes_after": 389810929664
+    },
+    {
+      "repo_id": "stanfordnlp/stanza-vi",
+      "revision_sha": "50b203d61307aedafac03c151f809d137130c9ac",
+      "source_manifest": "local-discovered/nlp-stanfordnlp__stanza-vi.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 21,
+      "files_verified": 21,
+      "source_bytes": 3504157152,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 2,
+        "sha256-vs-publisher": 19
+      },
+      "file_status_counts": {
+        "VERIFIED": 21
+      },
+      "weight_files_sha256": [
+        {
+          "path": "models/backward_charlm/conll17.pt",
+          "sha256": "e89a42d071a98a346e8b494994d3c42f272697f9869e5687f62fb8135b13788c"
+        },
+        {
+          "path": "models/constituency/vlsp22_charlm.pt",
+          "sha256": "6a8833a102932f389c7bcedb4e35c98a073b020e503b00d197f939e81d8ffbf8"
+        },
+        {
+          "path": "models/constituency/vlsp22_phobert-large.pt",
+          "sha256": "60f61fff8469eb5a244017c6583f8a1dcb88c0438006d244d99a6fd90d0e615a"
+        },
+        {
+          "path": "models/constituency/vlsp23_phobert-large_finetuned.pt",
+          "sha256": "0a41737e0bbd6d39bf0efaae6be918f3f70033af8b4b46a9f6fc5fdfffe6c2c7"
+        },
+        {
+          "path": "models/default.zip",
+          "sha256": "61e1598efab819a6cad1758f8320c18bf2c4553e9277928a32cda1eeb1404371"
+        },
+        {
+          "path": "models/depparse/vtb_charlm.pt",
+          "sha256": "6925a931ccf619b49544bb0d36c9c74338771c3a3895b76846f08e0d622d07b5"
+        },
+        {
+          "path": "models/depparse/vtb_nocharlm.pt",
+          "sha256": "1aa25fbd4728a562abfb3eb941c8905ca345757956bb7cd000861fa922d1d5a7"
+        },
+        {
+          "path": "models/depparse/vtb_phobert-large.pt",
+          "sha256": "16aff266c136ccfa47ef2475e3ba972c0f45c7e8f5f1b51ea95d5cba3f9587b0"
+        },
+        {
+          "path": "models/forward_charlm/conll17.pt",
+          "sha256": "c5b465afd71d343f4b24894f7b6ee64839ff8cf479d61ca88cffc004ab189542"
+        },
+        {
+          "path": "models/ner/vlsp.pt",
+          "sha256": "779637ada8ae3da2966a23c11a46a97ee1abf9a4718272342653f3244550268a"
+        },
+        {
+          "path": "models/ner/vlsp_bert.pt",
+          "sha256": "5f566292566e8c066827265f73b183cee4acd59ef18454cd4ffafebb95ed3591"
+        },
+        {
+          "path": "models/pos/vtb_charlm.pt",
+          "sha256": "aa869493b5a7efdef7a75078c454409f640fabddcfe8be20169b777b0059af91"
+        },
+        {
+          "path": "models/pos/vtb_nocharlm.pt",
+          "sha256": "311bf6a2a67a16c8df9d5e0c037298529fb57bad0435ecf967c64881560a78c6"
+        },
+        {
+          "path": "models/pos/vtb_phobert-large.pt",
+          "sha256": "690e4801de98289003efd8609a5a1496894e0ad87703892ea312a4d88e97935c"
+        },
+        {
+          "path": "models/pretrain/conll17.pt",
+          "sha256": "cfc362cca0a2cf71e3d87480999d8d375774735c4893e9de619633a09331a23f"
+        },
+        {
+          "path": "models/sentiment/vsfc_charlm.pt",
+          "sha256": "c557ca6c78fcdf20b03eb7c0c2e981226b5d50aec8bfda185f770169cfdb2cb0"
+        },
+        {
+          "path": "models/sentiment/vsfc_phobert-large.pt",
+          "sha256": "4f6c4b2014ff4bff22219f017d8e7f55cc76509bdcbb61b37258f0ecbbfacc3d"
+        },
+        {
+          "path": "models/tokenize/vtb_charlm.pt",
+          "sha256": "54e2a60f14b45045486c176051f050e14474c8a875c11b273c460740bb5f772f"
+        },
+        {
+          "path": "models/tokenize/vtb_nocharlm.pt",
+          "sha256": "b3d1e8e8cfef4822ce3f4f9a459640b18aab5bbd6a42fec2e7c88b322a2d9878"
+        }
+      ],
+      "started_at": "2026-12-21T04:30:02.292687+00:00",
+      "finished_at": "2026-12-21T04:52:08.218491+00:00",
+      "free_bytes_after": 363391836160
     },
     {
       "repo_id": "mistralai/Mistral-Small-4-119B-2603",
