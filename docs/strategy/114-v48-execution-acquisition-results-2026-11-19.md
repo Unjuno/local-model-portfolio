@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 289 (verified 235, partial 1, failed 0, held 11)
-- Verified files: 4110
-- Verified source bytes: 3217247892944
+- Models: 290 (verified 242, partial 1, failed 0, held 11)
+- Verified files: 4274
+- Verified source bytes: 3433142533769
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -116,6 +116,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `OpenIntelligenceNet/Aion-1.0-Instruct-2.3B-Abliterated` | `266067bc254dbf72d76154016023d1687cc0e3d5` | VERIFIED | 11/11 | mit |
 | `openbmb/MiniCPM5-2B` | `42433e90dad95123ab87729fd7011e7110629556` | VERIFIED | 11/11 | apache-2.0 |
 | `MC7ever/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16-heretic` | `9a9220a20924249e07d782fc0cd912345858728e` | VERIFIED | 16/16 | other |
+| `Aleph-Alpha/Kolibri-1.1` | `bfc33150d363f55a86cd4f0f7f79711deb9e0361` | VERIFIED | 42/42 | apache-2.0 |
 | `electroglyph/Inkling-2-Mini-uncensored-LoRA` | `4d81722b2e939460d5b544e5319b80e9b960236b` | VERIFIED | 1/1 | apache-2.0 |
 | `nokeepai/Inkling-2-Mini-Unbound` | `ef74b44edd2851b8e8d221a7313f36c419590430` | VERIFIED | 16/16 | apache-2.0 |
 | `openbmb/MiniCPM5-2B-DSpark` | `a63eb96b9bba7e999639d3fe3b6d70a0ea38eabd` | VERIFIED | 4/4 | apache-2.0 |
@@ -251,14 +252,8 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `openbmb/MiniCPM5-2B-Base` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `OVHaiLLM/Olala-v1.0-mini-7A1B-base` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `Qwen/Qwen3-TTS-12Hz-1.7B-Base` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
-| `openai/gpt-oss-20b` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
-| `Aleph-Alpha/Kolibri-1.1` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `Qwen/Qwen3.5-4B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
-| `mistralai/Mistral-Multimodal-Embed-1B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `LiquidAI/LFM2.5-Embedding-350M` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
-| `microsoft/Phi-4-mini-instruct` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
-| `mistralai/Voxtral-Mini-4B-Realtime-2602` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
-| `mistralai/Ministral-3-14B-Reasoning-2512` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `apple/dStreamer` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `nvidia/compute-eval` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `llm-jp/layoutlmv3-japanese-preview` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
@@ -276,18 +271,23 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `google/frames-benchmark` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
+| `microsoft/Phi-4-mini-instruct` | `cfbefacb99257ffa30c83adab238a50856ac3083` | VERIFIED | 21/21 | mit |
+| `openai/gpt-oss-20b` | `6cee5e81ee83917806bbde320786a8fb61efebee` | VERIFIED | 14/14 | apache-2.0 |
 | `HauhauCS/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive` | `c09cdbcdb1fefad6d335809d445621b5f5ba0c6e` | VERIFIED | 4/4 | apache-2.0 |
 | `ScottzillaSystems/qwen-image-edit-plus-nsfw-lora` | `66e89e998dd4ea1a359c4bf0dd5e17d2f0b06ef0` | VERIFIED | 3/3 | openrail++ |
 | `lopi999/Wan2.2-I2V_General-NSFW-LoRA` | `9fe7b18187b02e4bd403f353e5aeea130b471111` | VERIFIED | 4/4 | mit |
 | `axiomofmind/Moss-image-nsfw-uncensored-lora-GGUF` | `a21e2465ff6a3ba099439fa9b8c4af708ed19761` | VERIFIED | 7/7 | apache-2.0 |
 | `nvidia/Alpamayo2-Edge-DFlash2` | `fd8174bf4ecd0cdd0db110559843aa5382d33385` | VERIFIED | 5/5 | openmdw-1.1 |
 | `mradermacher/Ornith-1.5-9B-uncensored-GGUF` | `6fd9d4f96fc8efe5032032a2635898f744903d01` | VERIFIED | 3/3 | apache-2.0 |
+| `mistralai/Ministral-3-14B-Reasoning-2512` | `5d85865c0abc856c74b7e34088d66660f3d6db40` | VERIFIED | 19/19 | apache-2.0 |
+| `mistralai/Voxtral-Mini-4B-Realtime-2602` | `8160ae27f7475eb76809dc4ac296817a05fc60e8` | VERIFIED | 8/8 | apache-2.0 |
 | `DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF` | `None` | HOLD_CAPACITY_200GB_FLOOR | 0/0 | None |
 | `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `None` | HOLD_CAPACITY | 0/0 | None |
 | `CohereLabs/aya-vision-32b` | `None` | HOLD_GATED_AND_RIGHTS | 0/0 | None |
 | `FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny` | `None` | HOLD_RIGHTS | 0/0 | None |
 | `facebook/dinov3-vit7b16-pretrain-lvd1689m` | `None` | HOLD_GATED | 0/0 | None |
 | `facebook/universal-brain-base` | `None` | HOLD_RIGHTS | 0/0 | None |
+| `mistralai/Mistral-Multimodal-Embed-1B` | `bfdaf7bd6fd65a1c3c5cbb3cecf884ce153751ff` | VERIFIED | 18/18 | apache-2.0 |
 | `Qwen/Qwen4-35B-A3B` | `c93e56b88723044caa5fb44d752795e41f7a0cc8` | VERIFIED | 55/55 | apache-2.0 |
 | `openbmb/MiniCPM5-15B-A2.5B` | `060a32668a2363f99451509bac436c103e7c5268` | VERIFIED | 16/16 | apache-2.0 |
 | `meta-models/Muse-Glimmer-1.5-30B-assistant` | `f8417c127ef82fd30337acd210ea2a89c9f9f65c` | VERIFIED | 6/6 | apache-2.0 |
@@ -298,6 +298,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `EPFLiGHT/EuroLLM-22B-MeditronFO` | `1bef01360d8085db5270013b0c82cae20f819b0a` | VERIFIED | 21/21 | apache-2.0 |
 | `HuggingFaceBio/Carbon-X-SFT` | `e11bb5c8423b5ac4cb1b7054a5a8e732ab38627a` | VERIFIED | 10/10 | apache-2.0 |
 | `FunAudioLLM/Qwen-Audio-3.1-Jev` | `79d3b958595e3b545702f8d1b92fa0e959d6f613` | VERIFIED | 46/46 | cc-by-nc-sa-4.0 |
+| `Aleph-Alpha/Kolibri-1.1` | `240734afff498ddbb37064bd4f37e98cde4dd2bf` | VERIFIED | 42/42 | apache-2.0 |
 
 Weight files were compared against publisher LFS SHA-256; ordinary Git blobs were compared by Git blob SHA-1. 'size-only' means no publisher hash existed.
 Gated models without verified owner entitlement were recorded as HOLD and no payload was acquired for them.
