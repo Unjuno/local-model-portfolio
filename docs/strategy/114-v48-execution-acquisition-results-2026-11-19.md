@@ -2,7 +2,7 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 285 (verified 230, partial 1, failed 0, held 12)
+- Models: 284 (verified 230, partial 1, failed 0, held 11)
 - Verified files: 4042
 - Verified source bytes: 3211494562231
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
@@ -280,7 +280,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF` | `None` | HOLD_CAPACITY_200GB_FLOOR | 0/0 | None |
 | `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` | `None` | HOLD_CAPACITY | 0/0 | None |
 | `CohereLabs/aya-vision-32b` | `None` | HOLD_GATED_AND_RIGHTS | 0/0 | None |
-| `FunAudioLLM/Qwen-Audio-3.1-Jev` | `None` | HOLD_RIGHTS | 0/0 | None |
 | `FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny` | `None` | HOLD_RIGHTS | 0/0 | None |
 | `facebook/dinov3-vit7b16-pretrain-lvd1689m` | `None` | HOLD_GATED | 0/0 | None |
 | `facebook/universal-brain-base` | `None` | HOLD_RIGHTS | 0/0 | None |
