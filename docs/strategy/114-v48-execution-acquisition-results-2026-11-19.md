@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 291 (verified 243, partial 1, failed 0, held 11)
-- Verified files: 4306
-- Verified source bytes: 3488728593731
+- Models: 290 (verified 242, partial 1, failed 0, held 11)
+- Verified files: 4264
+- Verified source bytes: 3411172576013
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -116,7 +116,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `OpenIntelligenceNet/Aion-1.0-Instruct-2.3B-Abliterated` | `266067bc254dbf72d76154016023d1687cc0e3d5` | VERIFIED | 11/11 | mit |
 | `openbmb/MiniCPM5-2B` | `42433e90dad95123ab87729fd7011e7110629556` | VERIFIED | 11/11 | apache-2.0 |
 | `MC7ever/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16-heretic` | `9a9220a20924249e07d782fc0cd912345858728e` | VERIFIED | 16/16 | other |
-| `Aleph-Alpha/Kolibri-1.1` | `bfc33150d363f55a86cd4f0f7f79711deb9e0361` | VERIFIED | 42/42 | apache-2.0 |
 | `electroglyph/Inkling-2-Mini-uncensored-LoRA` | `4d81722b2e939460d5b544e5319b80e9b960236b` | VERIFIED | 1/1 | apache-2.0 |
 | `nokeepai/Inkling-2-Mini-Unbound` | `ef74b44edd2851b8e8d221a7313f36c419590430` | VERIFIED | 16/16 | apache-2.0 |
 | `openbmb/MiniCPM5-2B-DSpark` | `a63eb96b9bba7e999639d3fe3b6d70a0ea38eabd` | VERIFIED | 4/4 | apache-2.0 |
