@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 294 (verified 246, partial 1, failed 0, held 11)
-- Verified files: 4301
-- Verified source bytes: 3413241083718
+- Models: 298 (verified 250, partial 1, failed 0, held 11)
+- Verified files: 4384
+- Verified source bytes: 3866738994942
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -303,6 +303,10 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `FunAudioLLM/Qwen-Audio-3.1-Jev` | `79d3b958595e3b545702f8d1b92fa0e959d6f613` | VERIFIED | 46/46 | cc-by-nc-sa-4.0 |
 | `Aleph-Alpha/Kolibri-1.1` | `240734afff498ddbb37064bd4f37e98cde4dd2bf` | VERIFIED | 42/42 | apache-2.0 |
 | `huihui-ai/Huihui-Qwen3.8-27B-abliterated` | `739e3c5b89849f6c238ce1e5b70008612ae42cdd` | VERIFIED | 32/32 | apache-2.0 |
+| `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
+| `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
+| `mistralai/Mistral-Medium-3.5-128B` | `ff62230e1c990bdf05bbf6efa1c73fefe094ebf4` | VERIFIED | 25/25 | other |
+| `inclusionAI/Ling-3.2-air` | `d2c0f18ceafe47b3f7e5a894cc26ddc975f6668b` | VERIFIED | 30/30 | mit |
 
 Weight files were compared against publisher LFS SHA-256; ordinary Git blobs were compared by Git blob SHA-1. 'size-only' means no publisher hash existed.
 Gated models without verified owner entitlement were recorded as HOLD and no payload was acquired for them.
