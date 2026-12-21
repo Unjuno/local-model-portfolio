@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 290 (verified 242, partial 1, failed 0, held 11)
-- Verified files: 4274
-- Verified source bytes: 3433142533769
+- Models: 291 (verified 243, partial 1, failed 0, held 11)
+- Verified files: 4306
+- Verified source bytes: 3488728593731
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -299,6 +299,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `HuggingFaceBio/Carbon-X-SFT` | `e11bb5c8423b5ac4cb1b7054a5a8e732ab38627a` | VERIFIED | 10/10 | apache-2.0 |
 | `FunAudioLLM/Qwen-Audio-3.1-Jev` | `79d3b958595e3b545702f8d1b92fa0e959d6f613` | VERIFIED | 46/46 | cc-by-nc-sa-4.0 |
 | `Aleph-Alpha/Kolibri-1.1` | `240734afff498ddbb37064bd4f37e98cde4dd2bf` | VERIFIED | 42/42 | apache-2.0 |
+| `huihui-ai/Huihui-Qwen3.8-27B-abliterated` | `739e3c5b89849f6c238ce1e5b70008612ae42cdd` | VERIFIED | 32/32 | apache-2.0 |
 
 Weight files were compared against publisher LFS SHA-256; ordinary Git blobs were compared by Git blob SHA-1. 'size-only' means no publisher hash existed.
 Gated models without verified owner entitlement were recorded as HOLD and no payload was acquired for them.
