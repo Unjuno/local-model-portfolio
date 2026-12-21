@@ -30,6 +30,7 @@ LOCAL_OWNER_EXCL = Path("D:/AI_VAULT/state/ledger/owner-excluded-ledger.json")
 LOCAL_QWEN4 = Path("D:/AI_VAULT/state/ledger/qwen4-verify-ledger.json")
 LOCAL_MINICPM15 = Path("D:/AI_VAULT/state/ledger/minicpm15-verify-ledger.json")
 LOCAL_MUSE15A = Path("D:/AI_VAULT/state/ledger/muse15-assistant-verify-ledger.json")
+LOCAL_BULK = Path("D:/AI_VAULT/state/ledger/bulk-verify-ledger.json")
 LOCAL_MUSE15M = Path("D:/AI_VAULT/state/ledger/muse15-main-verify-ledger.json")
 LOCAL_SAGE4B = Path("D:/AI_VAULT/state/ledger/sage4b-verify-ledger.json")
 OUT = Path("catalog/execution/2026-11-19-acquisition-ledger.json")
@@ -52,7 +53,7 @@ def main():
               LOCAL_INTEGRATE, LOCAL_EXCLUDED, LOCAL_FINALREPAIR,
               LOCAL_OWNER_EXCL, LOCAL_FRONTIER, LOCAL_ORNITH,
               LOCAL_MINISTRAL, LOCAL_VOXTRAL, LOCAL_PENDING, LOCAL_MI_EMBED,
-              LOCAL_QWEN4, LOCAL_MINICPM15, LOCAL_MUSE15A, LOCAL_MUSE15M, LOCAL_SAGE4B):
+              LOCAL_QWEN4, LOCAL_MINICPM15, LOCAL_MUSE15A, LOCAL_MUSE15M, LOCAL_SAGE4B, LOCAL_BULK):
         if p.exists():
             d = json.loads(p.read_text(encoding="utf-8"))
             all_entries.extend(d.get("entries", []))

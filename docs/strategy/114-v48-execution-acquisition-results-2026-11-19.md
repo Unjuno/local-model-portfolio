@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 280 (verified 225, partial 1, failed 0, held 12)
-- Verified files: 3735
-- Verified source bytes: 2848124911278
+- Models: 284 (verified 229, partial 1, failed 0, held 12)
+- Verified files: 3996
+- Verified source bytes: 3141791464665
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -289,6 +289,10 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `meta-models/Muse-Glimmer-1.5-30B-assistant` | `f8417c127ef82fd30337acd210ea2a89c9f9f65c` | VERIFIED | 6/6 | apache-2.0 |
 | `meta-models/Muse-Glimmer-1.5-30B` | `4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa` | VERIFIED | 24/24 | apache-2.0 |
 | `internlm/Sage-Decision-1.5-4B` | `a430ce69a3fc0147ab24e6bbb17aa3e38e015485` | VERIFIED | 19/19 | apache-2.0 |
+| `nvidia/Cosmos3-H-Dreams` | `5c400457a050a83ba361e2db276e8701370bf304` | VERIFIED | 160/160 | other |
+| `internlm/Sage-Med-Preview` | `aace683e49e7dced7b247f16492094c365e98f03` | VERIFIED | 70/70 |  |
+| `EPFLiGHT/EuroLLM-22B-MeditronFO` | `1bef01360d8085db5270013b0c82cae20f819b0a` | VERIFIED | 21/21 | apache-2.0 |
+| `HuggingFaceBio/Carbon-X-SFT` | `e11bb5c8423b5ac4cb1b7054a5a8e732ab38627a` | VERIFIED | 10/10 | apache-2.0 |
 
 Weight files were compared against publisher LFS SHA-256; ordinary Git blobs were compared by Git blob SHA-1. 'size-only' means no publisher hash existed.
 Gated models without verified owner entitlement were recorded as HOLD and no payload was acquired for them.
