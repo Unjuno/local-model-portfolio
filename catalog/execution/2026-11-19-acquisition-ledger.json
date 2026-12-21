@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-21T10:24:33.130733+00:00",
+  "generated_at": "2026-12-21T15:18:07.364795+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,13 +14,13 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 290,
-    "models_verified": 242,
+    "models_total": 294,
+    "models_verified": 246,
     "models_partial": 1,
     "models_failed": 0,
     "models_held": 11,
-    "files_verified_total": 4264,
-    "bytes_verified_total": 3411172576013,
+    "files_verified_total": 4301,
+    "bytes_verified_total": 3413241083718,
     "partial_files_not_counted": 12,
     "minimum_free_bytes_observed": 4219428864,
     "minimum_free_floor_bytes": 200000000000,
@@ -9914,6 +9914,142 @@
       "started_at": "2026-12-21T04:30:02.292687+00:00",
       "finished_at": "2026-12-21T04:52:08.218491+00:00",
       "free_bytes_after": 363391836160
+    },
+    {
+      "repo_id": "funasr/fsmn-vad-onnx",
+      "revision_sha": "b5ab5f1e80fd91a8f276560b8a947dd874b6f8a5",
+      "source_manifest": "local-discovered/asr-funasr__fsmn-vad-onnx.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 7,
+      "files_verified": 7,
+      "source_bytes": 2431366,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 4,
+        "sha256-vs-publisher": 3
+      },
+      "file_status_counts": {
+        "VERIFIED": 7
+      },
+      "weight_files_sha256": [
+        {
+          "path": "asr_example.wav",
+          "sha256": "a1bd32dc78493c123f9625a66deee562aed2895f53fbc39f2cca3be7e6f4f20f"
+        },
+        {
+          "path": "model.onnx",
+          "sha256": "756887ce01695a9bb00dd85ca0f743653de03b18ba54d2e9ef4f4bb9b3edbf9f"
+        },
+        {
+          "path": "model_quant.onnx",
+          "sha256": "9b28837838fce9685503c63139fadbad35d6c8ed485485dafdbb32e725969660"
+        }
+      ],
+      "started_at": "2026-12-21T15:04:14.596365+00:00",
+      "finished_at": "2026-12-21T15:04:28.666700+00:00",
+      "free_bytes_after": 177771634688
+    },
+    {
+      "repo_id": "funasr/fa-zh",
+      "revision_sha": "838b5556e69bd9fbebc78a3b3f92a33f5a4850f7",
+      "source_manifest": "local-discovered/asr-funasr__fa-zh.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "other",
+      "hold_reason": null,
+      "files_total": 10,
+      "files_verified": 10,
+      "source_bytes": 167022536,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 9,
+        "sha256-vs-publisher": 1
+      },
+      "file_status_counts": {
+        "VERIFIED": 10
+      },
+      "weight_files_sha256": [
+        {
+          "path": "model.pt",
+          "sha256": "f34ede558af831fb504206b25f1c2f27ca2f77753c26c4dd38d03323153b6f73"
+        }
+      ],
+      "started_at": "2026-12-21T15:04:28.980609+00:00",
+      "finished_at": "2026-12-21T15:06:40.301689+00:00",
+      "free_bytes_after": 176486797312
+    },
+    {
+      "repo_id": "funasr/paraformer-en",
+      "revision_sha": "5d2cbba26fcb076abc1b6d1cf3e583da2bb9401d",
+      "source_manifest": "local-discovered/asr-funasr__paraformer-en.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "other",
+      "hold_reason": null,
+      "files_total": 10,
+      "files_verified": 10,
+      "source_bytes": 888021026,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 7,
+        "sha256-vs-publisher": 3
+      },
+      "file_status_counts": {
+        "VERIFIED": 10
+      },
+      "weight_files_sha256": [
+        {
+          "path": "bpe.model",
+          "sha256": "18c873d69fe4acbc204a0c55455b3ec8ec8a65ae563ab06ef02b14c612b82c5b"
+        },
+        {
+          "path": "example/asr_example.wav",
+          "sha256": "fee8e0460ca707f108782be0d93c555bf34fb6b1cb297e5fceed70192cc65f9b"
+        },
+        {
+          "path": "model.pt",
+          "sha256": "e11203abf1f449b4c6515dee494c017ee27a4b716730378473d827ad3c7fe41c"
+        }
+      ],
+      "started_at": "2026-12-21T15:06:40.380696+00:00",
+      "finished_at": "2026-12-21T15:10:30.323582+00:00",
+      "free_bytes_after": 172760125440
+    },
+    {
+      "repo_id": "funasr/conformer-en",
+      "revision_sha": "65f088fbb9aa8d8ad85cb027cc63a0c3f5c7b6f2",
+      "source_manifest": "local-discovered/asr-funasr__conformer-en.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "other",
+      "hold_reason": null,
+      "files_total": 10,
+      "files_verified": 10,
+      "source_bytes": 1011032777,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 7,
+        "sha256-vs-publisher": 3
+      },
+      "file_status_counts": {
+        "VERIFIED": 10
+      },
+      "weight_files_sha256": [
+        {
+          "path": "example/asr_example.wav",
+          "sha256": "450e31f9df8c5b48c617900625f01cb64c484f079a9843179fe9feaa7d163e61"
+        },
+        {
+          "path": "model.pt",
+          "sha256": "888d52b31d06323e70237ff97d37e962b88a4bf1c5de8e0b82163f0d41b226d2"
+        },
+        {
+          "path": "seg_dict",
+          "sha256": "e2049cead30e04361064c7555891e8ce0ee32a0dbe61b06f340a1d49071a97b8"
+        }
+      ],
+      "started_at": "2026-12-21T15:10:30.437957+00:00",
+      "finished_at": "2026-12-21T15:17:42.942550+00:00",
+      "free_bytes_after": 162965254144
     },
     {
       "repo_id": "mistralai/Mistral-Small-4-119B-2603",
