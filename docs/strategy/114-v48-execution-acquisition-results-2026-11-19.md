@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 349 (verified 280, partial 1, failed 0, held 9)
-- Verified files: 5684
-- Verified source bytes: 3939484407157
+- Models: 350 (verified 278, partial 1, failed 0, held 9)
+- Verified files: 5659
+- Verified source bytes: 3939417599996
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -43,11 +43,9 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `IFM/K2-Horizon-0.9B` | `fc5c9dc7c13df2360acee789fca2cd55d439e644` | VERIFIED | 12/12 | apache-2.0 |
 | `BAAI/bge-m3` | `5617a9f61b028005a4858fdac845db406aefb181` | VERIFIED | 16/16 | mit |
 | `nvidia/Kumo-Tabular` | `c5893d418e162b9f841ae179dc767afefff73831` | VERIFIED | 9/9 | openmdw-1.1 |
-| `Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice` | `85e237c12c027371202489a0ec509ded67b5e4b5` | VERIFIED | 12/12 | apache-2.0 |
 | `speridlabs/idol` | `2731c2291fc65a797c5cb627a5e5526fc1490902` | VERIFIED | 6/6 | apache-2.0 |
 | `facebook/vjepa2-vitg-fpc64-384` | `12ca91694b230e0d4b5b0078af6f4ae1d51e933d` | VERIFIED | 4/4 | apache-2.0 |
 | `boltz-community/boltz-2` | `6fdef46d763fee7fbb83ca5501ccceff43b85607` | VERIFIED | 3/3 | mit |
-| `Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign` | `5ecdb67327fd37bb2e042aab12ff7391903235d3` | VERIFIED | 12/12 | apache-2.0 |
 | `Qwen/Qwen3-ASR-1.7B` | `7278e1e70fe206f11671096ffdd38061171dd6e5` | VERIFIED | 11/11 | apache-2.0 |
 | `maya-research/maya2-native` | `87a83efdd6551e038246b6b37836a6264713eec3` | VERIFIED | 13/13 | apache-2.0 |
 | `ibm-granite/granite-speech-5.0-2b` | `ec49ca6b1a5e7e9176127e09cb303ab78cbacdf7` | VERIFIED | 14/14 | apache-2.0 |
@@ -182,7 +180,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF` | `9d66dcca71d622c7955f765514cbccb9f3b4858f` | VERIFIED | 4/4 | apache-2.0 |
 | `DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF` | `44338b9e1de418f4b7452a8289159d6ae48774cb` | VERIFIED | 3/3 | apache-2.0 |
 | `google/gmr-v4` | `d035e2875e132e7b82924862c5e05974b041364c` | VERIFIED | 5/5 | apache-2.0 |
-| `microsoft/Sico-GUI-4B` | `957a5a826427f933853282d9ae7a0bfe83120ada` | VERIFIED | 15/15 | mit |
 | `google/glr-v4` | `e7139c988ea7c1c6f0fc481fc0a5d7198f0f217a` | VERIFIED | 8/8 | apache-2.0 |
 | `facebook/universal-brain-base` | `821039809dcd3560e2524cf76dc14017cc3c4e32` | VERIFIED | 4/4 | cc-by-nc-4.0 |
 | `FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny` | `646c75843ee9419c4a73fbc31a0c5c92cbe0f60a` | VERIFIED | 25/25 | cc-by-nc-sa-4.0 |
@@ -298,6 +295,9 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `inclusionAI/Qwen3.8-27B-UBTree` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `stockmark/Stockmark-OCR` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `openbmb/MiniCPM5-1B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `microsoft/Sico-GUI-4B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `microsoft/Phi-4-mini-instruct` | `cfbefacb99257ffa30c83adab238a50856ac3083` | VERIFIED | 21/21 | mit |
@@ -345,6 +345,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `RWKV/rwkv-4-430m-pile` | `a4f6ec80438d4262d1bbc8f385feb2ef1a4a9d6b` | VERIFIED | 8/8 |  |
 | `RWKV/rwkv-4-1b5-pile` | `643585471eaf5821d94dfcb498ab5b94a36b42cf` | VERIFIED | 8/8 |  |
 | `OpenMOSS-Team/MOSS-TTSD-v1.0` | `0afd55a6da1d3c8207da93ca2769298d5b202ddc` | VERIFIED | 21/21 | apache-2.0 |
+| `XiaomiMiMo/MiMo-Audio-7B-Instruct` | `8a2c84e1762cefb0962abd2a685e6aa62940aec1` | VERIFIED | 14/14 | mit |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `inclusionAI/Ling-3.2-air` | `d2c0f18ceafe47b3f7e5a894cc26ddc975f6668b` | VERIFIED | 30/30 | mit |
