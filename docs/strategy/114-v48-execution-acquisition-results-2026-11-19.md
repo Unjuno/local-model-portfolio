@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 313 (verified 266, partial 1, failed 0, held 9)
-- Verified files: 4544
-- Verified source bytes: 3737419083984
+- Models: 322 (verified 275, partial 1, failed 0, held 9)
+- Verified files: 4748
+- Verified source bytes: 3834955040901
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -322,6 +322,15 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `jinaai/jina-decision-v1` | `906212586beb86beec4c089b5ddaa214bbcf8294` | VERIFIED | 22/22 | cc-by-nc-4.0 |
 | `Aratako/Drama-3-Japanese` | `e3762febfc794eaa1d08ee9931215365f92968a8` | VERIFIED | 28/28 | other |
 | `GroundingPI/GroundingPI` | `afe658ba07cc47168371d69cc66b40ae9dcede7c` | VERIFIED | 37/37 | other |
+| `Zyphra/ZAYA1.5-8B-Diffusion` | `78515d407392a24f39c3791254ec3e149de85153` | VERIFIED | 55/55 | apache-2.0 |
+| `HuggingFaceBio/Carbon-500M` | `2ac078d4dd6c79b5c1255b24b5c64a1982d97c74` | VERIFIED | 11/11 | apache-2.0 |
+| `HuggingFaceBio/Carbon-3B` | `e1b2369c087f39769a2107704b887a1c8ae1f3b8` | VERIFIED | 18/18 | apache-2.0 |
+| `HuggingFaceBio/Carbon-8B` | `2361b060209e1ccba08691e1dc31a3b8eb9e6816` | VERIFIED | 18/18 | apache-2.0 |
+| `KRAFTON/Raon-1-mini` | `cbb5887d8e04eb8f24b587f23e4947abb8f9bb9c` | VERIFIED | 34/34 | apache-2.0 |
+| `LiquidAI/LFM3-VL-2B-DSpark` | `443e8b24c83b3d04af543f42e3a6f8d25de08e51` | VERIFIED | 6/6 | other |
+| `LiquidAI/LFM3-VL-2B-DFlash2` | `dcde2473c3979cbdc00417ed5d2db6ff97759b40` | VERIFIED | 6/6 | other |
+| `EPFLiGHT/Apertus-8B-MeditronFO` | `626d27df91e87802b6f76718576747677deb57b8` | VERIFIED | 14/14 | apache-2.0 |
+| `LiquidAI/d1-2B` | `8d1a2371d74692795ed438fef5c425f2978c80f0` | VERIFIED | 42/42 | other |
 
 Weight files were compared against publisher LFS SHA-256; ordinary Git blobs were compared by Git blob SHA-1. 'size-only' means no publisher hash existed.
 Gated models without verified owner entitlement were recorded as HOLD and no payload was acquired for them.
