@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-22T18:31:56.272844+00:00",
+  "generated_at": "2026-12-22T18:58:01.081413+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,13 +14,13 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 350,
-    "models_verified": 278,
+    "models_total": 352,
+    "models_verified": 279,
     "models_partial": 1,
     "models_failed": 0,
     "models_held": 9,
-    "files_verified_total": 5659,
-    "bytes_verified_total": 3939417599996,
+    "files_verified_total": 5677,
+    "bytes_verified_total": 3903745442070,
     "partial_files_not_counted": 12,
     "minimum_free_bytes_observed": 507310080,
     "minimum_free_floor_bytes": 200000000000,
@@ -2551,35 +2551,6 @@
       "started_at": "2026-11-20T19:17:53.455335+00:00",
       "finished_at": "2026-11-20T22:01:40.560131+00:00",
       "free_bytes_after": 1541965238272
-    },
-    {
-      "repo_id": "OctoMed/OctoMed-32B",
-      "revision_sha": "7b480e62a0f59139aa504e67d62974b83e360200",
-      "source_manifest": "local-discovered/OctoMed__OctoMed-32B.json",
-      "priority_group": "",
-      "status": "VERIFIED",
-      "license": "apache-2.0",
-      "hold_reason": null,
-      "files_total": 10,
-      "files_verified": 10,
-      "source_bytes": 66726452272,
-      "verification_methods": {
-        "git-blob-sha1-vs-publisher": 7,
-        "sha256-vs-publisher": 3
-      },
-      "file_status_counts": {
-        "DEDUP_VERIFIED": 6,
-        "VERIFIED": 4
-      },
-      "weight_files_sha256": [
-        {
-          "path": "tokenizer.json",
-          "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506"
-        }
-      ],
-      "started_at": "2026-11-21T06:15:10.756029+00:00",
-      "finished_at": "2026-11-21T06:47:22.082995+00:00",
-      "free_bytes_after": 1313320169472
     },
     {
       "repo_id": "satellitedown/Inkling-2-Mini-abliterated-ingine",
@@ -10406,6 +10377,34 @@
       "free_bytes_after": null
     },
     {
+      "repo_id": "microsoft/moge-3-vitl",
+      "revision_sha": "cad1078e31a8f138e2d36af43f456832294eb814",
+      "source_manifest": "local-discovered/moge3vitl.json",
+      "priority_group": "",
+      "status": "VERIFIED",
+      "license": "cc-by-nc-sa-4.0",
+      "hold_reason": null,
+      "files_total": 3,
+      "files_verified": 3,
+      "source_bytes": 1481336756,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 2,
+        "sha256-vs-publisher": 1
+      },
+      "file_status_counts": {
+        "VERIFIED": 3
+      },
+      "weight_files_sha256": [
+        {
+          "path": "model.pt",
+          "sha256": "9b41b7b9f65ad80aab7ad686f5e9cc0d1fd33f1964022618dfbcd52fc1fb7925"
+        }
+      ],
+      "started_at": "2026-12-22T18:33:39.333937+00:00",
+      "finished_at": "2026-12-22T18:36:04.275276+00:00",
+      "free_bytes_after": 803827712
+    },
+    {
       "repo_id": "mistralai/Mistral-Small-4-119B-2603",
       "revision_sha": "a11f36bebf709121056b1dbcc943d1c6afbe494d",
       "source_manifest": "local-discovered/mistralai__Mistral-Small-4-119B-2603.json",
@@ -11867,6 +11866,24 @@
       "status": "EXCLUDED_BY_OWNER",
       "license": null,
       "hold_reason": "Owner 2026-12-23 documented capacity swap. GUI-agent capability partially covered by decision models; reallocated to the audio-understanding specialist.",
+      "files_total": 0,
+      "files_verified": 0,
+      "source_bytes": 0,
+      "verification_methods": {},
+      "file_status_counts": {},
+      "weight_files_sha256": [],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "OctoMed/OctoMed-32B",
+      "revision_sha": null,
+      "source_manifest": "owner scope-broadening directive 2026-12-23",
+      "priority_group": null,
+      "status": "EXCLUDED_BY_OWNER",
+      "license": null,
+      "hold_reason": "Owner 2026-12-23 documented capacity swap: medical capability covered by retained Sage-Med-Preview (141GB); reallocated to the RWKV large concept representative.",
       "files_total": 0,
       "files_verified": 0,
       "source_bytes": 0,
@@ -15602,6 +15619,98 @@
         {
           "path": "tokenizer.json",
           "sha256": "d91a78cce6441fd6855038f6764fc5f811ae949d9b89f43ac326cddfe91c66db"
+        }
+      ],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "RWKV/rwkv-4-7b-pile",
+      "revision_sha": "922e22a761427e50d7be457b31a76b1126021b8b",
+      "source_manifest": "manifest-hash-verify",
+      "priority_group": "FRONTIER",
+      "status": "VERIFIED",
+      "license": "",
+      "hold_reason": null,
+      "files_total": 25,
+      "files_verified": 25,
+      "source_bytes": 29572957590,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 8,
+        "sha256-vs-publisher": 17
+      },
+      "file_status_counts": {
+        "VERIFIED": 25
+      },
+      "weight_files_sha256": [
+        {
+          "path": "pytorch_model-00001-of-00017.bin",
+          "sha256": "e64549cfdfd1db931f636e533b2a136ef725367f3a3c12c978b6c1d542479cc1"
+        },
+        {
+          "path": "pytorch_model-00002-of-00017.bin",
+          "sha256": "387af0c72dd575acc043f7e3ff9378daaf2947aafcce3e5f5bd306d39a1cbf9c"
+        },
+        {
+          "path": "pytorch_model-00003-of-00017.bin",
+          "sha256": "9d581f1cd687ea1f148add76c04978154e08eb31809819a2bfccaab5553058a3"
+        },
+        {
+          "path": "pytorch_model-00004-of-00017.bin",
+          "sha256": "e74367149110ead392ab1b9a3e30c847e33011374aa275bd008b85b76af52d53"
+        },
+        {
+          "path": "pytorch_model-00005-of-00017.bin",
+          "sha256": "144090d72d0adb98cf0b17c14251dff360752899fcda13e6ff47477e7f29c248"
+        },
+        {
+          "path": "pytorch_model-00006-of-00017.bin",
+          "sha256": "34b762fe9d241a74dc1ade18ac61ae026b00b9bd1af32f34041503bb6d41d011"
+        },
+        {
+          "path": "pytorch_model-00007-of-00017.bin",
+          "sha256": "f822b567b03c3c6edf46e981ad53af59ee0b1054dac4b6e3051ded8f498928e9"
+        },
+        {
+          "path": "pytorch_model-00008-of-00017.bin",
+          "sha256": "0190f82ed041e8f7be68704372241dedcbe1550507c176350f4e3b4bca2fa938"
+        },
+        {
+          "path": "pytorch_model-00009-of-00017.bin",
+          "sha256": "08afc3e2e0b9d505e50bd603c4dda433a130966f5dd91b75aeecfd9e83debbec"
+        },
+        {
+          "path": "pytorch_model-00010-of-00017.bin",
+          "sha256": "201fbb4f98fc76369d920f0c9248392062c90798f267979ce78bc75d0e53141d"
+        },
+        {
+          "path": "pytorch_model-00011-of-00017.bin",
+          "sha256": "abff4e1007d1b9bdeb0c2d800771956ffe3e308f75d5b0dc6ea690ed37cc05da"
+        },
+        {
+          "path": "pytorch_model-00012-of-00017.bin",
+          "sha256": "59c13f6dd1fdb71141e8cbcf32ef82c3457012689773576d55e5d5173dcbb734"
+        },
+        {
+          "path": "pytorch_model-00013-of-00017.bin",
+          "sha256": "125443dea10c1792be4fc8677137398db8f65f1b3b6e2f0fd1d266239b40c14c"
+        },
+        {
+          "path": "pytorch_model-00014-of-00017.bin",
+          "sha256": "32abd8aa71cdc81a3fe1e0513417d421a5fb1dbf79a64dccc3d896de085ee95a"
+        },
+        {
+          "path": "pytorch_model-00015-of-00017.bin",
+          "sha256": "6020016d2f20dc21874735ac8484861ee25cf6eacfd3008822239d9731cefdbd"
+        },
+        {
+          "path": "pytorch_model-00016-of-00017.bin",
+          "sha256": "5820a8a3b93f554a21c3ca367b22f1d61b2c1929e4b5b07a9f04d5f0342caf4f"
+        },
+        {
+          "path": "pytorch_model-00017-of-00017.bin",
+          "sha256": "f855cbb62437f1d1bbbb324e5b5f9a50829cdd4ccffb42fa89e6cdbfa2df339e"
         }
       ],
       "started_at": null,

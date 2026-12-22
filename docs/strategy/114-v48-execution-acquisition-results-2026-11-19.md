@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 350 (verified 278, partial 1, failed 0, held 9)
-- Verified files: 5659
-- Verified source bytes: 3939417599996
+- Models: 352 (verified 279, partial 1, failed 0, held 9)
+- Verified files: 5677
+- Verified source bytes: 3903745442070
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -73,7 +73,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `EPFLiGHT/OLMo-2-32B-MeditronFO` | `04c6953977c3a9f913e3d08a6c23edaae6bd6459` | VERIFIED | 23/23 | apache-2.0 |
 | `Nanbeige/Nanbeige4.3-33B` | `df919e1e2cf077a22204c78b6c826bf3db18bc08` | VERIFIED | 22/22 | apache-2.0 |
 | `openai/gpt-oss-120b` | `b5c939de8f754692c1647ca79fbf85e8c1e70f8a` | VERIFIED | 34/34 | apache-2.0 |
-| `OctoMed/OctoMed-32B` | `7b480e62a0f59139aa504e67d62974b83e360200` | VERIFIED | 10/10 | apache-2.0 |
 | `satellitedown/Inkling-2-Mini-abliterated-ingine` | `6e823ba0031071d549e4973ec8caf86873cf60db` | VERIFIED | 20/20 | apache-2.0 |
 | `kobimusic/dettato-grouper` | `5a94cea2329f53228d7bcf1fd6a9f8d9778cc75b` | VERIFIED | 5/5 | apache-2.0 |
 | `PhalaCloud/Qwen3.8-27B-Uncensored-LoRA` | `588752bc181b999247f0e7df578bbc55d2b920e9` | VERIFIED | 7/7 | apache-2.0 |
@@ -229,6 +228,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `state-spaces/mamba-130m` | `c4dcd5d65dff7d0bff5a4c97e30d82e57190f1b0` | VERIFIED | 4/4 | apache-2.0 |
 | `nvidia/audio-codec-22khz` | `059aed8f15f6a705614f649a2b8e5d2c35bde690` | VERIFIED | 3/3 | other |
 | `RWKV/rwkv-4-169m-pile` | `46bdc280eb97b6141d5d51a935e0c4870ecaefcc` | VERIFIED | 8/8 |  |
+| `microsoft/moge-3-vitl` | `cad1078e31a8f138e2d36af43f456832294eb814` | VERIFIED | 3/3 | cc-by-nc-sa-4.0 |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
@@ -298,6 +298,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `microsoft/Sico-GUI-4B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `OctoMed/OctoMed-32B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `microsoft/Phi-4-mini-instruct` | `cfbefacb99257ffa30c83adab238a50856ac3083` | VERIFIED | 21/21 | mit |
@@ -346,6 +347,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `RWKV/rwkv-4-1b5-pile` | `643585471eaf5821d94dfcb498ab5b94a36b42cf` | VERIFIED | 8/8 |  |
 | `OpenMOSS-Team/MOSS-TTSD-v1.0` | `0afd55a6da1d3c8207da93ca2769298d5b202ddc` | VERIFIED | 21/21 | apache-2.0 |
 | `XiaomiMiMo/MiMo-Audio-7B-Instruct` | `8a2c84e1762cefb0962abd2a685e6aa62940aec1` | VERIFIED | 14/14 | mit |
+| `RWKV/rwkv-4-7b-pile` | `922e22a761427e50d7be457b31a76b1126021b8b` | VERIFIED | 25/25 |  |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `inclusionAI/Ling-3.2-air` | `d2c0f18ceafe47b3f7e5a894cc26ddc975f6668b` | VERIFIED | 30/30 | mit |
