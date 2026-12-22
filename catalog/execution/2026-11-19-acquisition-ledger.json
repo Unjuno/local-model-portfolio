@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-22T18:58:01.081413+00:00",
+  "generated_at": "2026-12-22T19:47:47.210614+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,13 +14,13 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 352,
+    "models_total": 353,
     "models_verified": 279,
     "models_partial": 1,
     "models_failed": 0,
     "models_held": 9,
-    "files_verified_total": 5677,
-    "bytes_verified_total": 3903745442070,
+    "files_verified_total": 5684,
+    "bytes_verified_total": 3918208009824,
     "partial_files_not_counted": 12,
     "minimum_free_bytes_observed": 507310080,
     "minimum_free_floor_bytes": 200000000000,
@@ -11895,6 +11895,24 @@
       "free_bytes_after": null
     },
     {
+      "repo_id": "HuggingFaceBio/Carbon-X-SFT",
+      "revision_sha": null,
+      "source_manifest": "owner scope-broadening directive 2026-12-23",
+      "priority_group": null,
+      "status": "EXCLUDED_BY_OWNER",
+      "license": null,
+      "hold_reason": "Owner 2026-12-23 documented capacity swap: Carbon lineage original (Carbon-8B) retained; post-training state reallocated to the ternary large representative.",
+      "files_total": 0,
+      "files_verified": 0,
+      "source_bytes": 0,
+      "verification_methods": {},
+      "file_status_counts": {},
+      "weight_files_sha256": [],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
       "repo_id": "RedHatAI/Inkling-2-Mini-speculator.dflash2",
       "revision_sha": "f3eba5ec029eece91bf24092d4ce28a939bdd8e1",
       "source_manifest": "direct-hash-verify-vs-publisher",
@@ -13608,38 +13626,6 @@
         {
           "path": "tokenizer.model",
           "sha256": "42957aec88804838805b335da1bbcce9d116024a20c6c4b56757648b9e348254"
-        }
-      ],
-      "started_at": null,
-      "finished_at": null,
-      "free_bytes_after": null
-    },
-    {
-      "repo_id": "HuggingFaceBio/Carbon-X-SFT",
-      "revision_sha": "e11bb5c8423b5ac4cb1b7054a5a8e732ab38627a",
-      "source_manifest": "manifest-hash-verify",
-      "priority_group": "FRONTIER",
-      "status": "VERIFIED",
-      "license": "apache-2.0",
-      "hold_reason": null,
-      "files_total": 10,
-      "files_verified": 10,
-      "source_bytes": 29655622910,
-      "verification_methods": {
-        "git-blob-sha1-vs-publisher": 8,
-        "sha256-vs-publisher": 2
-      },
-      "file_status_counts": {
-        "VERIFIED": 10
-      },
-      "weight_files_sha256": [
-        {
-          "path": "model.safetensors",
-          "sha256": "b44d3ffa2ef0b162f5efb61f4ae12999633201425cfb76a0f691ace04fed48c1"
-        },
-        {
-          "path": "tokenizer.json",
-          "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506"
         }
       ],
       "started_at": null,
@@ -15711,6 +15697,62 @@
         {
           "path": "pytorch_model-00017-of-00017.bin",
           "sha256": "f855cbb62437f1d1bbbb324e5b5f9a50829cdd4ccffb42fa89e6cdbfa2df339e"
+        }
+      ],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "revision_sha": "28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+      "source_manifest": "manifest-hash-verify",
+      "priority_group": "FRONTIER",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 17,
+      "files_verified": 17,
+      "source_bytes": 44118190664,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 9,
+        "sha256-vs-publisher": 8
+      },
+      "file_status_counts": {
+        "VERIFIED": 17
+      },
+      "weight_files_sha256": [
+        {
+          "path": "Ternary-Bonsai-2.5-27B-PQ2_0-mtp.gguf",
+          "sha256": "ededc9fc0a8a6a8dd30914d107b2d2ce7674d789f1d05a1a481f240609aa6c23"
+        },
+        {
+          "path": "Ternary-Bonsai-2.5-27B-PQ2_0.gguf",
+          "sha256": "103a11c94324029d8bae3f8152f30bba414730064cfb77438f8589db72e1aa85"
+        },
+        {
+          "path": "Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf",
+          "sha256": "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431"
+        },
+        {
+          "path": "Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+          "sha256": "929560ec9d37cf3cadd4b00cc87b51c570082a628dd830b4692dc0b2ed18dbbe"
+        },
+        {
+          "path": "Ternary-Bonsai-2.5-27B-Q2_0-mtp.gguf",
+          "sha256": "b0f83de8481c3200c529aef5fb495dbfedf2a4a3f017f7a3ea0a69c67be1d306"
+        },
+        {
+          "path": "Ternary-Bonsai-2.5-27B-Q2_0.gguf",
+          "sha256": "84496171ca79d4d33fb45612a2afd8303ec494baf916281023b7dc9cb3b3b9fa"
+        },
+        {
+          "path": "Ternary-Bonsai-2.5-27B-mmproj-BF16.gguf",
+          "sha256": "e287342d92332fa3577ed1d42e921dac9370c08da58ba9337fa450f6cc76cfd7"
+        },
+        {
+          "path": "Ternary-Bonsai-2.5-27B-mmproj-Q8_0.gguf",
+          "sha256": "6807ede61d570bb86ba34b756a0fa109edc33668604de867c6ea6d8f1d631903"
         }
       ],
       "started_at": null,

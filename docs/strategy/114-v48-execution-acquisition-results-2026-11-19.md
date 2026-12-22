@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 352 (verified 279, partial 1, failed 0, held 9)
-- Verified files: 5677
-- Verified source bytes: 3903745442070
+- Models: 353 (verified 279, partial 1, failed 0, held 9)
+- Verified files: 5684
+- Verified source bytes: 3918208009824
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -299,6 +299,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `microsoft/Sico-GUI-4B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `OctoMed/OctoMed-32B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `HuggingFaceBio/Carbon-X-SFT` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `microsoft/Phi-4-mini-instruct` | `cfbefacb99257ffa30c83adab238a50856ac3083` | VERIFIED | 21/21 | mit |
@@ -322,7 +323,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `nvidia/Cosmos3-H-Dreams` | `5c400457a050a83ba361e2db276e8701370bf304` | VERIFIED | 160/160 | other |
 | `internlm/Sage-Med-Preview` | `aace683e49e7dced7b247f16492094c365e98f03` | VERIFIED | 70/70 |  |
 | `EPFLiGHT/EuroLLM-22B-MeditronFO` | `1bef01360d8085db5270013b0c82cae20f819b0a` | VERIFIED | 21/21 | apache-2.0 |
-| `HuggingFaceBio/Carbon-X-SFT` | `e11bb5c8423b5ac4cb1b7054a5a8e732ab38627a` | VERIFIED | 10/10 | apache-2.0 |
 | `FunAudioLLM/Qwen-Audio-3.1-Jev` | `79d3b958595e3b545702f8d1b92fa0e959d6f613` | VERIFIED | 46/46 | cc-by-nc-sa-4.0 |
 | `Aleph-Alpha/Kolibri-1.1` | `240734afff498ddbb37064bd4f37e98cde4dd2bf` | VERIFIED | 42/42 | apache-2.0 |
 | `huihui-ai/Huihui-Qwen3.8-27B-abliterated` | `739e3c5b89849f6c238ce1e5b70008612ae42cdd` | VERIFIED | 32/32 | apache-2.0 |
@@ -348,6 +348,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `OpenMOSS-Team/MOSS-TTSD-v1.0` | `0afd55a6da1d3c8207da93ca2769298d5b202ddc` | VERIFIED | 21/21 | apache-2.0 |
 | `XiaomiMiMo/MiMo-Audio-7B-Instruct` | `8a2c84e1762cefb0962abd2a685e6aa62940aec1` | VERIFIED | 14/14 | mit |
 | `RWKV/rwkv-4-7b-pile` | `922e22a761427e50d7be457b31a76b1126021b8b` | VERIFIED | 25/25 |  |
+| `prism-ml/Ternary-Bonsai-2.5-27B-GGUF` | `28a7093cc25bc151cc2b284c5570f12ce343fdcf` | VERIFIED | 17/17 | apache-2.0 |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `inclusionAI/Ling-3.2-air` | `d2c0f18ceafe47b3f7e5a894cc26ddc975f6668b` | VERIFIED | 30/30 | mit |
