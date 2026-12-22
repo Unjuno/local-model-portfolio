@@ -122,7 +122,7 @@ def main():
             "license": base.get("license"),
             "hold_reason": next((e.get("hold_reason") for e in group
                                  if e.get("hold_reason")), None),
-            "files_total": expected or len(files),
+            "files_total": max(expected, len(files)),
             "files_verified": verified_count,
             "source_bytes": max((int(e.get("bytes") or 0) for e in group), default=0),
             "verification_methods": dict(methods),
