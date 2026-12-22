@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 333 (verified 274, partial 1, failed 0, held 9)
-- Verified files: 5494
-- Verified source bytes: 3933332176882
+- Models: 333 (verified 275, partial 1, failed 0, held 9)
+- Verified files: 5512
+- Verified source bytes: 3941694196464
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -174,6 +174,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Ceva-IP/DPDFNet` | `dd6818d00f50c836fed43a6243ebe49116de5964` | VERIFIED | 26/26 | apache-2.0 |
 | `microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224` | `9f341de24bfb00180f1b847274256e9b65a3a32e` | VERIFIED | 20/20 | mit |
 | `incoai/Inkling-2-Mini-DFlash2` | `4f9088ea66c21f2b99ed657d1941c306b03e84d2` | VERIFIED | 6/6 | apache-2.0 |
+| `Nanbeige/Nanbeige4.3-3B` | `2840e39d4ab71e0b7fc34c9ee2b3acfcae134a12` | VERIFIED | 18/18 | apache-2.0 |
 | `adventists-ai/Sophon-Realtime-v2-29B` | `4bef90167c658d7bcf6f038ea04c998ce3d5b755` | VERIFIED | 123/123 | apache-2.0 |
 | `nvidia/c-fast-foundationstereo` | `c71bfc0e017e140d41453d7da632cd5dd6208171` | VERIFIED | 6/6 | other |
 | `ausboss/Qwen-Image-2.1-Consistency-LoRA` | `58897a02f4f60f88376eab5676738dd45e5ed1a2` | VERIFIED | 11/11 | other |
@@ -288,7 +289,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `facebook/gslm2-300m` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `facebook/gslm2-1.2b` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `openai/gpt-oss-20b` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
-| `Nanbeige/Nanbeige4.3-3B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `HuggingFaceBio/Carbon-500M` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `facebook/gslm2-90m` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `internlm/Sage-Decision-1.5-0.8B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
