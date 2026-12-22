@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 312 (verified 263, partial 1, failed 0, held 11)
-- Verified files: 4457
-- Verified source bytes: 3634457107075
+- Models: 314 (verified 265, partial 1, failed 0, held 11)
+- Verified files: 4507
+- Verified source bytes: 3727613176192
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -321,6 +321,8 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `inclusionAI/Ling-3.2-air` | `d2c0f18ceafe47b3f7e5a894cc26ddc975f6668b` | VERIFIED | 30/30 | mit |
+| `jinaai/jina-decision-v1` | `906212586beb86beec4c089b5ddaa214bbcf8294` | VERIFIED | 22/22 | cc-by-nc-4.0 |
+| `Aratako/Drama-3-Japanese` | `e3762febfc794eaa1d08ee9931215365f92968a8` | VERIFIED | 28/28 | other |
 
 Weight files were compared against publisher LFS SHA-256; ordinary Git blobs were compared by Git blob SHA-1. 'size-only' means no publisher hash existed.
 Gated models without verified owner entitlement were recorded as HOLD and no payload was acquired for them.
