@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 298 (verified 250, partial 1, failed 0, held 11)
-- Verified files: 4384
-- Verified source bytes: 3866738994942
+- Models: 303 (verified 255, partial 1, failed 0, held 11)
+- Verified files: 4426
+- Verified source bytes: 3869126073059
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -229,6 +229,11 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `funasr/fa-zh` | `838b5556e69bd9fbebc78a3b3f92a33f5a4850f7` | VERIFIED | 10/10 | other |
 | `funasr/paraformer-en` | `5d2cbba26fcb076abc1b6d1cf3e583da2bb9401d` | VERIFIED | 10/10 | other |
 | `funasr/conformer-en` | `65f088fbb9aa8d8ad85cb027cc63a0c3f5c7b6f2` | VERIFIED | 10/10 | other |
+| `laion/Nemotron-3.5-Transcribe-Expressive-DoRA-128-v3` | `b1569132a77e6df94d58ff1def2e978803cc62e7` | VERIFIED | 13/13 | apache-2.0 |
+| `inclusionAI/GroovaScore` | `90d0a66899295129ca7cc1c26e8d8f7f0faa0aa2` | VERIFIED | 7/7 | other |
+| `stanfordnlp/stanza-lv` | `a99971d141456d42dd58a409493a919181904394` | VERIFIED | 10/10 | apache-2.0 |
+| `LiquidAI/LFM3-1.7B-DSpark` | `c1e21ea78e304d36c2f110563feba34c10cdb53b` | VERIFIED | 6/6 | other |
+| `LiquidAI/LFM3-1.7B-DFlash2` | `2e5428869729d8afd7824b06d88c531d06593a92` | VERIFIED | 6/6 | other |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
