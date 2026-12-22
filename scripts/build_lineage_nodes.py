@@ -75,6 +75,20 @@ def main():
             base = base[0] if base else None
         tags = [t for t in (meta.get("tags") or []) if isinstance(t, str)]
         arch = [t.split(":", 1)[1] for t in tags if t.startswith("architectures:")]
+        rel = {}
+        for t in tags:
+            if t.startswith("base_model:"):
+                parts = t.split(":")
+                if len(parts) >= 3:
+                    rel[parts[1]] = parts[2]
+        # usage facet from hub task tags, not names
+        TASKS = {"text-generation", "image-text-to-text", "text-to-image",
+                 "automatic-speech-recognition", "text-to-speech", "any-to-any",
+                 "text-to-video", "video-text-to-text", "image-segmentation",
+                 "text-classification", "token-classification", "feature-extraction",
+                 "sentence-similarity", "tabular-classification", "robotics",
+                 "image-feature-extraction", "audio-classification", "zero-shot-image-classification"}
+        task_tags = sorted(TASKS & set(tags))
         nodes[repo] = {
             "repo_id": repo,
             "pipeline_tag": meta.get("pipeline_tag"),
@@ -83,14 +97,19 @@ def main():
             "declared_base": base,
             "origin_root": root_of.get(repo) or (base if isinstance(base, str) else repo),
             "representation": representation(repo),
-            "stage": stage(repo),
+            "declared_relations": rel,
+            "stage": ("quant_profile" if "quantized" in rel else
+                      "adapter" if "adapter" in rel else
+                      "merge" if "merge" in rel else
+                      "finetune" if "finetune" in rel else stage(repo)),
+            "task_tags": task_tags,
             "stored": repo in verified,
             "gated": meta.get("gated"),
             "license": cd.get("license"),
         }
     groups = defaultdict(list)
     for n in nodes.values():
-        fam = (n["pipeline_tag"]
+        fam = (n["task_tags"][0] if n["task_tags"] else None) or (n["pipeline_tag"]
                or (n["architectures"][0] if n["architectures"] else None)
                or "unknown")
         groups[(n["origin_root"], fam, n["stage"])].append(n)
