@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 347 (verified 283, partial 1, failed 0, held 9)
-- Verified files: 5720
-- Verified source bytes: 3940393862059
+- Models: 348 (verified 283, partial 1, failed 0, held 9)
+- Verified files: 5709
+- Verified source bytes: 3937347710646
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -297,6 +297,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `ibm-granite/granite-speech-4.1-2b-nar` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `microsoft/moge-3-vitg` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `laion/clap2-large-audioxl-s1B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `internlm/Sage-Decision-1.5-4B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `microsoft/Phi-4-mini-instruct` | `cfbefacb99257ffa30c83adab238a50856ac3083` | VERIFIED | 21/21 | mit |
@@ -317,7 +318,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `openbmb/MiniCPM5-15B-A2.5B` | `060a32668a2363f99451509bac436c103e7c5268` | VERIFIED | 16/16 | apache-2.0 |
 | `meta-models/Muse-Glimmer-1.5-30B-assistant` | `f8417c127ef82fd30337acd210ea2a89c9f9f65c` | VERIFIED | 6/6 | apache-2.0 |
 | `meta-models/Muse-Glimmer-1.5-30B` | `4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa` | VERIFIED | 24/24 | apache-2.0 |
-| `internlm/Sage-Decision-1.5-4B` | `a430ce69a3fc0147ab24e6bbb17aa3e38e015485` | VERIFIED | 19/19 | apache-2.0 |
 | `nvidia/Cosmos3-H-Dreams` | `5c400457a050a83ba361e2db276e8701370bf304` | VERIFIED | 160/160 | other |
 | `internlm/Sage-Med-Preview` | `aace683e49e7dced7b247f16492094c365e98f03` | VERIFIED | 70/70 |  |
 | `EPFLiGHT/EuroLLM-22B-MeditronFO` | `1bef01360d8085db5270013b0c82cae20f819b0a` | VERIFIED | 21/21 | apache-2.0 |
@@ -343,6 +343,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `prism-ml/Ternary-Bonsai-2-9B-gguf` | `82265ccc78ddaac4700286a35e9badcc32376dd9` | VERIFIED | 13/13 | apache-2.0 |
 | `jepa-world-models/h-jepa` | `08fc8a21208671a87741f2960aeba9b5db4420e0` | VERIFIED | 189/189 | mit |
 | `RWKV/rwkv-4-430m-pile` | `a4f6ec80438d4262d1bbc8f385feb2ef1a4a9d6b` | VERIFIED | 8/8 |  |
+| `RWKV/rwkv-4-1b5-pile` | `643585471eaf5821d94dfcb498ab5b94a36b42cf` | VERIFIED | 8/8 |  |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `inclusionAI/Ling-3.2-air` | `d2c0f18ceafe47b3f7e5a894cc26ddc975f6668b` | VERIFIED | 30/30 | mit |
