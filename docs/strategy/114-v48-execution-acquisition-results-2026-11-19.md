@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 345 (verified 281, partial 1, failed 0, held 9)
-- Verified files: 5704
-- Verified source bytes: 3937990448025
+- Models: 346 (verified 282, partial 1, failed 0, held 9)
+- Verified files: 5712
+- Verified source bytes: 3938670010321
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -235,6 +235,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF` | `50d3ef7c9a9df569ab7ada95cb9bd816bb9279e1` | VERIFIED | 2/2 | apache-2.0 |
 | `state-spaces/mamba-130m` | `c4dcd5d65dff7d0bff5a4c97e30d82e57190f1b0` | VERIFIED | 4/4 | apache-2.0 |
 | `nvidia/audio-codec-22khz` | `059aed8f15f6a705614f649a2b8e5d2c35bde690` | VERIFIED | 3/3 | other |
+| `RWKV/rwkv-4-169m-pile` | `46bdc280eb97b6141d5d51a935e0c4870ecaefcc` | VERIFIED | 8/8 |  |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
