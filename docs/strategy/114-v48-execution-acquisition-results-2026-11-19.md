@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 344 (verified 283, partial 1, failed 0, held 9)
-- Verified files: 5550
-- Verified source bytes: 3937804714021
+- Models: 345 (verified 281, partial 1, failed 0, held 9)
+- Verified files: 5704
+- Verified source bytes: 3937990448025
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -187,8 +187,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `allenai/RobotDLSS` | `079e82400942d7207fb1cd0890f73931993074d1` | VERIFIED | 15/15 | other |
 | `google/glr-v4` | `e7139c988ea7c1c6f0fc481fc0a5d7198f0f217a` | VERIFIED | 8/8 | apache-2.0 |
 | `stockmark/Stockmark-OCR` | `194a4e22a6b495cdf47ebcaa21fe88f6039a5c58` | VERIFIED | 14/14 | apache-2.0 |
-| `ibm-granite/granite-speech-4.1-2b-nar` | `2a43cb08122f9ec35ecfa12f67dc7d8a242dae6d` | VERIFIED | 21/21 | apache-2.0 |
-| `laion/clap2-large-audioxl-s1B` | `38a427312cb449e7e07ded2f79c3ccbec3d5c727` | VERIFIED | 11/11 | apache-2.0 |
 | `inclusionAI/Qwen3.8-27B-UBTree` | `be5c5eceb31d627d4d91933adf5e3e10e575fc6a` | VERIFIED | 6/6 | mit |
 | `facebook/universal-brain-base` | `821039809dcd3560e2524cf76dc14017cc3c4e32` | VERIFIED | 4/4 | cc-by-nc-4.0 |
 | `FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny` | `646c75843ee9419c4a73fbc31a0c5c92cbe0f60a` | VERIFIED | 25/25 | cc-by-nc-sa-4.0 |
@@ -231,7 +229,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `microsoft/moge-2-vits-normal` | `3e105a1bb4e1b8e432f7533703854b9397fd8905` | VERIFIED | 3/3 | cc-by-nc-sa-4.0 |
 | `microsoft/moge-2-vitb-normal` | `a32d7d4f2bfc13a25229a5a660683971ba5d51b7` | VERIFIED | 3/3 | cc-by-nc-sa-4.0 |
 | `microsoft/moge-2-vitl-normal` | `645fabb53d03bef4aba84af20855c47b5dc0fe50` | VERIFIED | 3/3 | cc-by-nc-sa-4.0 |
-| `microsoft/moge-3-vitg` | `338f3b634fe6f67af2481d74e923542ff994c57d` | VERIFIED | 3/3 | cc-by-nc-sa-4.0 |
 | `Sentinel7/h3` | `1bd061f9b6259f2cb822b0336d645d41e86a71e4` | VERIFIED | 76/76 | none stated |
 | `nvidia/WeaveRL-Checkpoints` | `1be813e3fa3df7252bc3d8bef8e0e6e899a456bc` | VERIFIED | 68/68 | other |
 | `inclusionAI/LingSante-Pulse-RefineICL-2` | `7ea3d9955cb8eb4194ace3a893350538524b0d09` | VERIFIED | 640/640 | other |
@@ -296,6 +293,9 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `LiquidAI/LFM3-Audio-2B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `tencent/WeMM-Embedding-Omni-3B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `facebook/gslm2-6.5b` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `ibm-granite/granite-speech-4.1-2b-nar` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `microsoft/moge-3-vitg` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `laion/clap2-large-audioxl-s1B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `microsoft/Phi-4-mini-instruct` | `cfbefacb99257ffa30c83adab238a50856ac3083` | VERIFIED | 21/21 | mit |
@@ -340,6 +340,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Hooshaai/svd-linear-attention-roberta-base-adasplash` | `5ec6fffa5ac7d88b9e0e8d33c616e54902af80f1` | VERIFIED | 8/8 | mit |
 | `P2SAMAPA/P2-ETF-LIQUID-NEURAL-ODE` | `455007d914af48468dc510df6c5d34587f4b1a44` | VERIFIED | 10/10 |  |
 | `prism-ml/Ternary-Bonsai-2-9B-gguf` | `82265ccc78ddaac4700286a35e9badcc32376dd9` | VERIFIED | 13/13 | apache-2.0 |
+| `jepa-world-models/h-jepa` | `08fc8a21208671a87741f2960aeba9b5db4420e0` | VERIFIED | 189/189 | mit |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `inclusionAI/Ling-3.2-air` | `d2c0f18ceafe47b3f7e5a894cc26ddc975f6668b` | VERIFIED | 30/30 | mit |
