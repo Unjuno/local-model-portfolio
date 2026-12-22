@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-22T16:21:28.095311+00:00",
+  "generated_at": "2026-12-22T16:30:41.492140+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,13 +14,13 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 335,
-    "models_verified": 277,
+    "models_total": 338,
+    "models_verified": 279,
     "models_partial": 1,
     "models_failed": 0,
     "models_held": 9,
-    "files_verified_total": 5519,
-    "bytes_verified_total": 3942626907208,
+    "files_verified_total": 5509,
+    "bytes_verified_total": 3942219804175,
     "partial_files_not_counted": 12,
     "minimum_free_bytes_observed": 507310080,
     "minimum_free_floor_bytes": 200000000000,
@@ -8357,39 +8357,6 @@
       "free_bytes_after": 6363783168
     },
     {
-      "repo_id": "LiquidAI/LFM3-Audio-2B",
-      "revision_sha": "58b8831d765fdb2e68e67595b0ff638616c7f8ce",
-      "source_manifest": "local-discovered/audio-LiquidAI__LFM3-Audio-2B.json",
-      "priority_group": "",
-      "status": "VERIFIED",
-      "license": "other",
-      "hold_reason": null,
-      "files_total": 31,
-      "files_verified": 31,
-      "source_bytes": 4170140976,
-      "verification_methods": {
-        "git-blob-sha1-vs-publisher": 28,
-        "sha256-vs-publisher": 3
-      },
-      "file_status_counts": {
-        "DEDUP_VERIFIED": 21,
-        "VERIFIED": 10
-      },
-      "weight_files_sha256": [
-        {
-          "path": "model.safetensors",
-          "sha256": "9abe5e402f163296e0988f94ad67f65dab61c723e260fea9374109b3775e28f7"
-        },
-        {
-          "path": "tokenizer.json",
-          "sha256": "41927bd314d17d7d7fadb44e10cd0919f7b71528d7741596d8cbd15c6945ec44"
-        }
-      ],
-      "started_at": "2026-12-20T02:22:24.173808+00:00",
-      "finished_at": "2026-12-20T02:25:04.021290+00:00",
-      "free_bytes_after": 9887637504
-    },
-    {
       "repo_id": "ibm-granite/granite-speech-4.1-2b-nar",
       "revision_sha": "2a43cb08122f9ec35ecfa12f67dc7d8a242dae6d",
       "source_manifest": "local-discovered/audio-ibm-granite__granite-speech-4.1-2b-nar.json",
@@ -12029,6 +11996,24 @@
       "free_bytes_after": null
     },
     {
+      "repo_id": "LiquidAI/LFM3-Audio-2B",
+      "revision_sha": null,
+      "source_manifest": "owner scope-broadening directive 2026-12-23",
+      "priority_group": null,
+      "status": "EXCLUDED_BY_OWNER",
+      "license": null,
+      "hold_reason": "Owner 2026-12-23 documented capacity swap: overlapping ASR capability (granite-speech CTC retained); capacity reallocated to concept-family representatives (speech tokenizer, BitNet, TTT).",
+      "files_total": 0,
+      "files_verified": 0,
+      "source_bytes": 0,
+      "verification_methods": {},
+      "file_status_counts": {},
+      "weight_files_sha256": [],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
       "repo_id": "RedHatAI/Inkling-2-Mini-speculator.dflash2",
       "revision_sha": "f3eba5ec029eece91bf24092d4ce28a939bdd8e1",
       "source_manifest": "direct-hash-verify-vs-publisher",
@@ -14510,6 +14495,101 @@
         {
           "path": "tokenizer.json",
           "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+        }
+      ],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "OpenMOSS-Team/SpeechTokenizer",
+      "revision_sha": "4d54939beef00572fa7bfe41ee35a335c3732f51",
+      "source_manifest": "manifest-hash-verify",
+      "priority_group": "FRONTIER",
+      "status": "VERIFIED",
+      "license": "",
+      "hold_reason": null,
+      "files_total": 7,
+      "files_verified": 7,
+      "source_bytes": 482318802,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 6,
+        "sha256-vs-publisher": 1
+      },
+      "file_status_counts": {
+        "VERIFIED": 7
+      },
+      "weight_files_sha256": [
+        {
+          "path": "speechtokenizer_hubert_avg/SpeechTokenizer.pt",
+          "sha256": "d04593b6c9a4b475f91ca481141a6ef5b23e6ac112f347dd2b2717f193c1c728"
+        }
+      ],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "microsoft/bitnet-b1.58-2B-4T",
+      "revision_sha": "04c3b9ad9361b824064a1f25ea60a8be9599b127",
+      "source_manifest": "manifest-hash-verify",
+      "priority_group": "FRONTIER",
+      "status": "VERIFIED",
+      "license": "mit",
+      "hold_reason": null,
+      "files_total": 10,
+      "files_verified": 10,
+      "source_bytes": 1187777736,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 9,
+        "sha256-vs-publisher": 1
+      },
+      "file_status_counts": {
+        "VERIFIED": 10
+      },
+      "weight_files_sha256": [
+        {
+          "path": "model.safetensors",
+          "sha256": "8143ae115ed6babe5e5ada8fb8c5b769d8f417802b2db042ad98b4f7ed73975b"
+        }
+      ],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "Test-Time-Training/ttt-mlp-350m-books-2k",
+      "revision_sha": "0c76ef3883a038c45360737ab8cb0d9e17907c85",
+      "source_manifest": "manifest-hash-verify",
+      "priority_group": "FRONTIER",
+      "status": "VERIFIED",
+      "license": "",
+      "hold_reason": null,
+      "files_total": 4,
+      "files_verified": 4,
+      "source_bytes": 2092941405,
+      "verification_methods": {
+        "sha256-vs-publisher": 4
+      },
+      "file_status_counts": {
+        "VERIFIED": 4
+      },
+      "weight_files_sha256": [
+        {
+          "path": ".gitattributes",
+          "sha256": "1f6c4651e4c364b461f502a4b5d96598b0384c1eaf33678e2b842cd712025cdb"
+        },
+        {
+          "path": "dataset.pkl",
+          "sha256": "50eb1ebecab0311b6b1a702289e62673af8b165967165e6a641ff38666056501"
+        },
+        {
+          "path": "metadata.pkl",
+          "sha256": "dddb4550ba7c5ba9f90e15f6b97513f43f23d6cb502b5030e3cb000eeaf3b39b"
+        },
+        {
+          "path": "streaming_train_state",
+          "sha256": "3c077f537a088edbb2e58ebf618b38101279437d5b3c7cc0eac25cc25a36440a"
         }
       ],
       "started_at": null,

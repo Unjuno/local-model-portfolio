@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 335 (verified 277, partial 1, failed 0, held 9)
-- Verified files: 5519
-- Verified source bytes: 3942626907208
+- Models: 338 (verified 279, partial 1, failed 0, held 9)
+- Verified files: 5509
+- Verified source bytes: 3942219804175
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -188,7 +188,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `allenai/RobotDLSS` | `079e82400942d7207fb1cd0890f73931993074d1` | VERIFIED | 15/15 | other |
 | `google/glr-v4` | `e7139c988ea7c1c6f0fc481fc0a5d7198f0f217a` | VERIFIED | 8/8 | apache-2.0 |
 | `stockmark/Stockmark-OCR` | `194a4e22a6b495cdf47ebcaa21fe88f6039a5c58` | VERIFIED | 14/14 | apache-2.0 |
-| `LiquidAI/LFM3-Audio-2B` | `58b8831d765fdb2e68e67595b0ff638616c7f8ce` | VERIFIED | 31/31 | other |
 | `ibm-granite/granite-speech-4.1-2b-nar` | `2a43cb08122f9ec35ecfa12f67dc7d8a242dae6d` | VERIFIED | 21/21 | apache-2.0 |
 | `laion/clap2-large-audioxl-s1B` | `38a427312cb449e7e07ded2f79c3ccbec3d5c727` | VERIFIED | 11/11 | apache-2.0 |
 | `inclusionAI/Qwen3.8-27B-UBTree` | `be5c5eceb31d627d4d91933adf5e3e10e575fc6a` | VERIFIED | 6/6 | mit |
@@ -296,6 +295,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `internlm/Sage-Decision-1.5-0.8B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `microsoft/Sico-GUI-0.8B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `LiquidAI/d1-omni-600M` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `LiquidAI/LFM3-Audio-2B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `microsoft/Phi-4-mini-instruct` | `cfbefacb99257ffa30c83adab238a50856ac3083` | VERIFIED | 21/21 | mit |
@@ -331,6 +331,9 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `LiquidAI/LFM2.5-VL-3B` | `35a118d938ce6d123ac2d371649f24a8efb69058` | VERIFIED | 10/10 | other |
 | `Edge0/Audio8-TTS-Preview-0.6b` | `20e519d6e2c485ea1544f95f1fcaa6de6712bfc2` | VERIFIED | 16/16 | apache-2.0 |
 | `AnkitNayak-dev/QJev-1.5B` | `e8eb636fc17e758f6bbea19d4a5b431959ac015d` | VERIFIED | 24/24 | apache-2.0 |
+| `OpenMOSS-Team/SpeechTokenizer` | `4d54939beef00572fa7bfe41ee35a335c3732f51` | VERIFIED | 7/7 |  |
+| `microsoft/bitnet-b1.58-2B-4T` | `04c3b9ad9361b824064a1f25ea60a8be9599b127` | VERIFIED | 10/10 | mit |
+| `Test-Time-Training/ttt-mlp-350m-books-2k` | `0c76ef3883a038c45360737ab8cb0d9e17907c85` | VERIFIED | 4/4 |  |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `inclusionAI/Ling-3.2-air` | `d2c0f18ceafe47b3f7e5a894cc26ddc975f6668b` | VERIFIED | 30/30 | mit |
