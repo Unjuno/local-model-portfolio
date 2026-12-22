@@ -3,8 +3,8 @@
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
 - Models: 325 (verified 278, partial 1, failed 0, held 9)
-- Verified files: 5458
-- Verified source bytes: 3837452958395
+- Verified files: 5532
+- Verified source bytes: 3891804742887
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -243,7 +243,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `facebook/gslm2-1.2b` | `f3eeb9fba8b71303064fd5482333c94ab578dae7` | VERIFIED | 10/10 | cc-by-nc-4.0 |
 | `microsoft/moge-3-vitg` | `338f3b634fe6f67af2481d74e923542ff994c57d` | VERIFIED | 3/3 | cc-by-nc-sa-4.0 |
 | `facebook/gslm2-6.5b` | `2e9c4fb36cde9f9cc1d062a84530a2fe96db13a3` | VERIFIED | 10/10 | cc-by-nc-4.0 |
-| `Sentinel7/h3` | `1bd061f9b6259f2cb822b0336d645d41e86a71e4` | VERIFIED | 2/2 | none stated |
+| `Sentinel7/h3` | `1bd061f9b6259f2cb822b0336d645d41e86a71e4` | VERIFIED | 76/74 | none stated |
 | `nvidia/WeaveRL-Checkpoints` | `1be813e3fa3df7252bc3d8bef8e0e6e899a456bc` | VERIFIED | 68/68 | other |
 | `inclusionAI/LingSante-Pulse-RefineICL-2` | `7ea3d9955cb8eb4194ace3a893350538524b0d09` | VERIFIED | 640/640 | other |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
