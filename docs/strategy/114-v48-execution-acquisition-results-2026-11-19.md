@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 348 (verified 283, partial 1, failed 0, held 9)
-- Verified files: 5709
-- Verified source bytes: 3937347710646
+- Models: 349 (verified 280, partial 1, failed 0, held 9)
+- Verified files: 5684
+- Verified source bytes: 3939484407157
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -121,7 +121,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `openbmb/MiniCPM5-2B-DSpark` | `a63eb96b9bba7e999639d3fe3b6d70a0ea38eabd` | VERIFIED | 4/4 | apache-2.0 |
 | `harness-hub/Qwen3.8-27B-pi-adapted` | `80d05c9051dfd2ae464e1daf4329cb15524caf60` | VERIFIED | 7/7 | apache-2.0 |
 | `illuin/Ivonnet-0.8B` | `6a6a979489d262861ad3c34faaa1a763d1ce4baf` | VERIFIED | 21/21 | apache-2.0 |
-| `openbmb/MiniCPM5-1B` | `ac83f813ba7da263c51a9f3ec37c2072597e54af` | VERIFIED | 11/11 | apache-2.0 |
 | `illuin/IVE-4B` | `1e65613dfd83ba6949883325fc5f4791dae56a46` | VERIFIED | 23/23 | apache-2.0 |
 | `abacusai/Smaug-Uncensored` | `e4bbcf7aec54ab72f4ce720569f3b3dc7b973087` | VERIFIED | 32/32 | apache-2.0 |
 | `inclusionAI/LingSante-3.1-air-VL` | `1f398c937d6069994a156689636832c47d8c09be` | VERIFIED | 74/74 | mit |
@@ -184,10 +183,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF` | `44338b9e1de418f4b7452a8289159d6ae48774cb` | VERIFIED | 3/3 | apache-2.0 |
 | `google/gmr-v4` | `d035e2875e132e7b82924862c5e05974b041364c` | VERIFIED | 5/5 | apache-2.0 |
 | `microsoft/Sico-GUI-4B` | `957a5a826427f933853282d9ae7a0bfe83120ada` | VERIFIED | 15/15 | mit |
-| `allenai/RobotDLSS` | `079e82400942d7207fb1cd0890f73931993074d1` | VERIFIED | 15/15 | other |
 | `google/glr-v4` | `e7139c988ea7c1c6f0fc481fc0a5d7198f0f217a` | VERIFIED | 8/8 | apache-2.0 |
-| `stockmark/Stockmark-OCR` | `194a4e22a6b495cdf47ebcaa21fe88f6039a5c58` | VERIFIED | 14/14 | apache-2.0 |
-| `inclusionAI/Qwen3.8-27B-UBTree` | `be5c5eceb31d627d4d91933adf5e3e10e575fc6a` | VERIFIED | 6/6 | mit |
 | `facebook/universal-brain-base` | `821039809dcd3560e2524cf76dc14017cc3c4e32` | VERIFIED | 4/4 | cc-by-nc-4.0 |
 | `FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny` | `646c75843ee9419c4a73fbc31a0c5c92cbe0f60a` | VERIFIED | 25/25 | cc-by-nc-sa-4.0 |
 | `ibm-granite/granite-docling-v2-2b` | `1188de9c73d1944d15bbd03ea8691fffe9d1ac09` | VERIFIED | 15/15 | apache-2.0 |
@@ -298,6 +294,10 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `microsoft/moge-3-vitg` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `laion/clap2-large-audioxl-s1B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `internlm/Sage-Decision-1.5-4B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `allenai/RobotDLSS` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `inclusionAI/Qwen3.8-27B-UBTree` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `stockmark/Stockmark-OCR` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `openbmb/MiniCPM5-1B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `microsoft/Phi-4-mini-instruct` | `cfbefacb99257ffa30c83adab238a50856ac3083` | VERIFIED | 21/21 | mit |
@@ -344,6 +344,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `jepa-world-models/h-jepa` | `08fc8a21208671a87741f2960aeba9b5db4420e0` | VERIFIED | 189/189 | mit |
 | `RWKV/rwkv-4-430m-pile` | `a4f6ec80438d4262d1bbc8f385feb2ef1a4a9d6b` | VERIFIED | 8/8 |  |
 | `RWKV/rwkv-4-1b5-pile` | `643585471eaf5821d94dfcb498ab5b94a36b42cf` | VERIFIED | 8/8 |  |
+| `OpenMOSS-Team/MOSS-TTSD-v1.0` | `0afd55a6da1d3c8207da93ca2769298d5b202ddc` | VERIFIED | 21/21 | apache-2.0 |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `inclusionAI/Ling-3.2-air` | `d2c0f18ceafe47b3f7e5a894cc26ddc975f6668b` | VERIFIED | 30/30 | mit |
