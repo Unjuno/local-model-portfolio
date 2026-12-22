@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 332 (verified 273, partial 1, failed 0, held 9)
-- Verified files: 5470
-- Verified source bytes: 3930183654063
+- Models: 333 (verified 274, partial 1, failed 0, held 9)
+- Verified files: 5494
+- Verified source bytes: 3933332176882
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -328,6 +328,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `allenai/molmoweb2_9B_stage2` | `f730011383b988be6e822bb97bc0367e2ffefd04` | VERIFIED | 13/13 | apache-2.0 |
 | `LiquidAI/LFM2.5-VL-3B` | `35a118d938ce6d123ac2d371649f24a8efb69058` | VERIFIED | 10/10 | other |
 | `Edge0/Audio8-TTS-Preview-0.6b` | `20e519d6e2c485ea1544f95f1fcaa6de6712bfc2` | VERIFIED | 16/16 | apache-2.0 |
+| `AnkitNayak-dev/QJev-1.5B` | `e8eb636fc17e758f6bbea19d4a5b431959ac015d` | VERIFIED | 24/24 | apache-2.0 |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `inclusionAI/Ling-3.2-air` | `d2c0f18ceafe47b3f7e5a894cc26ddc975f6668b` | VERIFIED | 30/30 | mit |
