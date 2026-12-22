@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 303 (verified 255, partial 1, failed 0, held 11)
-- Verified files: 4426
-- Verified source bytes: 3869126073059
+- Models: 304 (verified 256, partial 1, failed 0, held 11)
+- Verified files: 4430
+- Verified source bytes: 3878249597075
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -234,6 +234,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `stanfordnlp/stanza-lv` | `a99971d141456d42dd58a409493a919181904394` | VERIFIED | 10/10 | apache-2.0 |
 | `LiquidAI/LFM3-1.7B-DSpark` | `c1e21ea78e304d36c2f110563feba34c10cdb53b` | VERIFIED | 6/6 | other |
 | `LiquidAI/LFM3-1.7B-DFlash2` | `2e5428869729d8afd7824b06d88c531d06593a92` | VERIFIED | 6/6 | other |
+| `HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive` | `45b6a334b4bcd1d7f37179df58b3b1d66a184e5d` | VERIFIED | 4/4 | gemma |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
