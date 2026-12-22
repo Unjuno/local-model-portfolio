@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "FIRST_PRINCIPLES_ARCHIVE_REVIEW_NO_SUNK_COST",
+  "date_jst": "2026-12-22",
+  "owner_directive": "Question the models currently held; do not be dominated by sunk cost.",
+  "test_applied": "Would the archive lose an irreplaceable learned outcome if this entry were gone? Retention must not be justified merely by prior download effort.",
+  "findings": {
+    "alternate_format_with_stored_parent": {"count": 0, "note": "The one-artifact-per-learned-outcome policy is intact." },
+    "middle_scale_members": {
+      "reviewed_gb": 27.6,
+      "retained": [
+        "openbmb/MiniCPM5-2B (target of the stored DSpark draft)",
+        "LiquidAI/LFM3-1.7B-DFlash2 and LiquidAI/LFM3-VL-2B-DFlash2 (trained drafts)"
+      ],
+      "removed": [
+        {"repo_id": "HuggingFaceBio/Carbon-3B", "reason": "middle scale; 500M floor and 8B ceiling retained"},
+        {"repo_id": "internlm/Sage-Decision-1.5-2B", "reason": "middle scale; 0.8B floor and 4B ceiling retained"},
+        {"repo_id": "microsoft/Sico-GUI-2B", "reason": "middle scale; 0.8B floor and 4B ceiling retained"},
+        {"repo_id": "facebook/gslm2-300m", "reason": "middle scale; 90m floor and 6.5b ceiling retained"},
+        {"repo_id": "facebook/gslm2-1.2b", "reason": "middle scale; 90m floor and 6.5b ceiling retained"}
+      ],
+      "reclaimed_bytes": 19030000000
+    },
+    "concurrent_acquisition": {
+      "repo_id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "revision_sha": "50d3ef7c9a9df569ab7ada95cb9bd816bb9279e1",
+      "acquired": ["mmproj-Muse-Glimmer-1.5-30B-Q8_0.gguf", "dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf"],
+      "verified": "2/2 publisher SHA-256",
+      "held_quants": "IQ2_XS 10.99GB, IQ2_S 11.81GB, IQ3_XXS 12.63GB, IQ3_S 13.44GB, mmproj-BF16 3.85GB",
+      "relationship": "Preservation profile components of the stored parent Muse-Glimmer-1.5-30B; not counted as a new model."
+    }
+  },
+  "reclaimed_total_gb": 19.03,
+  "download_approved": true,
+  "model_execution_authorized": false
+}

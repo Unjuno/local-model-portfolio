@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 325 (verified 278, partial 1, failed 0, held 9)
-- Verified files: 5532
-- Verified source bytes: 3891804742887
+- Models: 326 (verified 274, partial 1, failed 0, held 9)
+- Verified files: 5465
+- Verified source bytes: 3876474614842
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -183,9 +183,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF` | `9d66dcca71d622c7955f765514cbccb9f3b4858f` | VERIFIED | 4/4 | apache-2.0 |
 | `DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF` | `44338b9e1de418f4b7452a8289159d6ae48774cb` | VERIFIED | 3/3 | apache-2.0 |
 | `microsoft/Sico-GUI-0.8B` | `47fd0a531fb595765c3aac35f39eda6fa68201db` | VERIFIED | 13/13 | mit |
-| `microsoft/Sico-GUI-2B` | `6eb7330c22c38265627c6021bb6ce4d84358edee` | VERIFIED | 13/13 | mit |
 | `internlm/Sage-Decision-1.5-0.8B` | `b4a3e6d39d7f358b1f589fad653d6f7b3d0f07a5` | VERIFIED | 18/18 | apache-2.0 |
-| `internlm/Sage-Decision-1.5-2B` | `e1001e75fb37c9c25afcc7e8430fa0705836eae1` | VERIFIED | 18/18 | apache-2.0 |
 | `tencent/WeMM-Embedding-Omni-3B` | `11c48a29e8ad836d953e78585f9caa3b63259265` | VERIFIED | 30/30 | apache-2.0 |
 | `google/gmr-v4` | `d035e2875e132e7b82924862c5e05974b041364c` | VERIFIED | 5/5 | apache-2.0 |
 | `microsoft/Sico-GUI-4B` | `957a5a826427f933853282d9ae7a0bfe83120ada` | VERIFIED | 15/15 | mit |
@@ -238,14 +236,13 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `microsoft/moge-2-vits-normal` | `3e105a1bb4e1b8e432f7533703854b9397fd8905` | VERIFIED | 3/3 | cc-by-nc-sa-4.0 |
 | `facebook/gslm2-90m` | `cb11cdcb0a5deaa9155b19917ac6367041baeb8c` | VERIFIED | 10/10 | cc-by-nc-4.0 |
 | `microsoft/moge-2-vitb-normal` | `a32d7d4f2bfc13a25229a5a660683971ba5d51b7` | VERIFIED | 3/3 | cc-by-nc-sa-4.0 |
-| `facebook/gslm2-300m` | `b1be2e1e274f48b20c5e56da31956cdb442be8a0` | VERIFIED | 10/10 | cc-by-nc-4.0 |
 | `microsoft/moge-2-vitl-normal` | `645fabb53d03bef4aba84af20855c47b5dc0fe50` | VERIFIED | 3/3 | cc-by-nc-sa-4.0 |
-| `facebook/gslm2-1.2b` | `f3eeb9fba8b71303064fd5482333c94ab578dae7` | VERIFIED | 10/10 | cc-by-nc-4.0 |
 | `microsoft/moge-3-vitg` | `338f3b634fe6f67af2481d74e923542ff994c57d` | VERIFIED | 3/3 | cc-by-nc-sa-4.0 |
 | `facebook/gslm2-6.5b` | `2e9c4fb36cde9f9cc1d062a84530a2fe96db13a3` | VERIFIED | 10/10 | cc-by-nc-4.0 |
 | `Sentinel7/h3` | `1bd061f9b6259f2cb822b0336d645d41e86a71e4` | VERIFIED | 76/76 | none stated |
 | `nvidia/WeaveRL-Checkpoints` | `1be813e3fa3df7252bc3d8bef8e0e6e899a456bc` | VERIFIED | 68/68 | other |
 | `inclusionAI/LingSante-Pulse-RefineICL-2` | `7ea3d9955cb8eb4194ace3a893350538524b0d09` | VERIFIED | 640/640 | other |
+| `ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF` | `50d3ef7c9a9df569ab7ada95cb9bd816bb9279e1` | VERIFIED | 2/2 | apache-2.0 |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
@@ -290,6 +287,11 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `ai-forever/Viridian-1-8B-Preview` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `google/frames-benchmark` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `mistralai/Mistral-Medium-3.5-128B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `HuggingFaceBio/Carbon-3B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `internlm/Sage-Decision-1.5-2B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `microsoft/Sico-GUI-2B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `facebook/gslm2-300m` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `facebook/gslm2-1.2b` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `microsoft/Phi-4-mini-instruct` | `cfbefacb99257ffa30c83adab238a50856ac3083` | VERIFIED | 21/21 | mit |
@@ -327,7 +329,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `GroundingPI/GroundingPI` | `afe658ba07cc47168371d69cc66b40ae9dcede7c` | VERIFIED | 37/37 | other |
 | `Zyphra/ZAYA1.5-8B-Diffusion` | `78515d407392a24f39c3791254ec3e149de85153` | VERIFIED | 55/55 | apache-2.0 |
 | `HuggingFaceBio/Carbon-500M` | `2ac078d4dd6c79b5c1255b24b5c64a1982d97c74` | VERIFIED | 11/11 | apache-2.0 |
-| `HuggingFaceBio/Carbon-3B` | `e1b2369c087f39769a2107704b887a1c8ae1f3b8` | VERIFIED | 18/18 | apache-2.0 |
 | `HuggingFaceBio/Carbon-8B` | `2361b060209e1ccba08691e1dc31a3b8eb9e6816` | VERIFIED | 18/18 | apache-2.0 |
 | `KRAFTON/Raon-1-mini` | `cbb5887d8e04eb8f24b587f23e4947abb8f9bb9c` | VERIFIED | 34/34 | apache-2.0 |
 | `LiquidAI/LFM3-VL-2B-DSpark` | `443e8b24c83b3d04af543f42e3a6f8d25de08e51` | VERIFIED | 6/6 | other |
