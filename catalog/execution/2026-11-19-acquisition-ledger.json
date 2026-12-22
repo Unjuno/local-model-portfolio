@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-22T16:41:19.610467+00:00",
+  "generated_at": "2026-12-22T17:01:13.516323+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,13 +14,13 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 343,
+    "models_total": 344,
     "models_verified": 283,
     "models_partial": 1,
     "models_failed": 0,
     "models_held": 9,
-    "files_verified_total": 5547,
-    "bytes_verified_total": 3938166647939,
+    "files_verified_total": 5550,
+    "bytes_verified_total": 3937804714021,
     "partial_files_not_counted": 12,
     "minimum_free_bytes_observed": 507310080,
     "minimum_free_floor_bytes": 200000000000,
@@ -10124,34 +10124,6 @@
       "free_bytes_after": 20461559808
     },
     {
-      "repo_id": "facebook/gslm2-6.5b",
-      "revision_sha": "2e9c4fb36cde9f9cc1d062a84530a2fe96db13a3",
-      "source_manifest": "local-discovered/nclic-facebook__gslm2-6.5b.json",
-      "priority_group": "",
-      "status": "VERIFIED",
-      "license": "cc-by-nc-4.0",
-      "hold_reason": null,
-      "files_total": 10,
-      "files_verified": 10,
-      "source_bytes": 13128516859,
-      "verification_methods": {
-        "git-blob-sha1-vs-publisher": 9,
-        "sha256-vs-publisher": 1
-      },
-      "file_status_counts": {
-        "VERIFIED": 10
-      },
-      "weight_files_sha256": [
-        {
-          "path": "model.pt",
-          "sha256": "f18d1527867069075e5552d384f0535996158547de1c91b461dae53c6e9f446e"
-        }
-      ],
-      "started_at": "2026-12-22T01:30:57.678393+00:00",
-      "finished_at": "2026-12-22T01:46:16.784198+00:00",
-      "free_bytes_after": 7463317504
-    },
-    {
       "repo_id": "Sentinel7/h3",
       "revision_sha": "1bd061f9b6259f2cb822b0336d645d41e86a71e4",
       "source_manifest": "local-discovered/sentinel-h3-batch.json",
@@ -11981,6 +11953,24 @@
       "status": "EXCLUDED_BY_OWNER",
       "license": null,
       "hold_reason": "Owner 2026-12-23 documented capacity swap: overlapping embedding capability; capacity reallocated to concept-family representatives (SAE, Medusa, diffusion LM, linear attention, liquid ODE).",
+      "files_total": 0,
+      "files_verified": 0,
+      "source_bytes": 0,
+      "verification_methods": {},
+      "file_status_counts": {},
+      "weight_files_sha256": [],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "facebook/gslm2-6.5b",
+      "revision_sha": null,
+      "source_manifest": "owner scope-broadening directive 2026-12-23",
+      "priority_group": null,
+      "status": "EXCLUDED_BY_OWNER",
+      "license": null,
+      "hold_reason": "Owner 2026-12-23 documented capacity swap: audio capability covered by SpeechTokenizer, audio codec and TTS originals; capacity reallocated to the rarer ternary-quantization concept representative.",
       "files_total": 0,
       "files_verified": 0,
       "source_bytes": 0,
@@ -14796,6 +14786,58 @@
         {
           "path": "checkpoints/fi/best_val_sharpe.pt",
           "sha256": "52a795b532d8a0a0f850dce9f4ad31d8cc1752c4b865de402d73cb95fe6fdc47"
+        }
+      ],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "prism-ml/Ternary-Bonsai-2-9B-gguf",
+      "revision_sha": "82265ccc78ddaac4700286a35e9badcc32376dd9",
+      "source_manifest": "manifest-hash-verify",
+      "priority_group": "FRONTIER",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 13,
+      "files_verified": 13,
+      "source_bytes": 12766582941,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 6,
+        "sha256-vs-publisher": 7
+      },
+      "file_status_counts": {
+        "VERIFIED": 13
+      },
+      "weight_files_sha256": [
+        {
+          "path": "Ternary-Bonsai-2-9B-DFlash2-Q8_0.gguf",
+          "sha256": "95149abdd584f7a69ea5ead38790d5481454428d2c1616527ff0d45422a762b4"
+        },
+        {
+          "path": "Ternary-Bonsai-2-9B-PQ2_0-MTP-Q8_0.gguf",
+          "sha256": "c79fcdfaf6b7bf47089b50dadcfd11f9ce7d3e96adf3bbefde7912e5ef69e22b"
+        },
+        {
+          "path": "Ternary-Bonsai-2-9B-PQ2_0.gguf",
+          "sha256": "7a89ab48f5038c704480f60781f9b8d4035351f5f6beb7d11fad80001fde23f9"
+        },
+        {
+          "path": "Ternary-Bonsai-2-9B-PTQ1_0.gguf",
+          "sha256": "3561df7ac7d26a71ffa991ac2db740b10841c3a350aa2676ccd3ff5d428b4e8b"
+        },
+        {
+          "path": "Ternary-Bonsai-2-9B-Q2_0.gguf",
+          "sha256": "1f884aa56aacd2bbbb2e4b7abaead2b1102b74a9c75a23fc33dab916813a384d"
+        },
+        {
+          "path": "Ternary-Bonsai-2-9B-mmproj-BF16.gguf",
+          "sha256": "3e6d1a8bf1266eda94c52221a7d1d8f302524c7ea0d62bee088b36d6a3a0ef79"
+        },
+        {
+          "path": "Ternary-Bonsai-2-9B-mmproj-Q8_0.gguf",
+          "sha256": "e0cb6f6988cea323ef798cd77d019bbb819af75582f034eaab0e7232314953db"
         }
       ],
       "started_at": null,

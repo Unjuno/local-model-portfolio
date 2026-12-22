@@ -42,6 +42,7 @@ LOCAL_NB3B = Path("D:/AI_VAULT/state/ledger/nanbeige3b-verify-ledger.json")
 LOCAL_QJEV15B = Path("D:/AI_VAULT/state/ledger/qjev15b-verify-ledger.json")
 LOCAL_CONCEPT2 = Path("D:/AI_VAULT/state/ledger/concept2-verify-ledger.json")
 LOCAL_CONCEPT3 = Path("D:/AI_VAULT/state/ledger/concept3-verify-ledger.json")
+LOCAL_TERNARY = Path("D:/AI_VAULT/state/ledger/ternary-bonsai-verify-ledger.json")
 LOCAL_SPEC = Path("D:/AI_VAULT/state/ledger/spec-verify-ledger.json")
 LOCAL_GPI = Path("D:/AI_VAULT/state/ledger/groundingpi-verify-ledger.json")
 LOCAL_CHALLENGE = Path("D:/AI_VAULT/state/ledger/challenge-verify-ledger.json")
@@ -68,7 +69,7 @@ def main():
               LOCAL_INTEGRATE, LOCAL_EXCLUDED, LOCAL_FINALREPAIR,
               LOCAL_OWNER_EXCL, LOCAL_FRONTIER, LOCAL_ORNITH,
               LOCAL_MINISTRAL, LOCAL_VOXTRAL, LOCAL_PENDING, LOCAL_MI_EMBED,
-              LOCAL_QWEN4, LOCAL_MINICPM15, LOCAL_MUSE15A, LOCAL_MUSE15M, LOCAL_SAGE4B, LOCAL_BULK, LOCAL_QJEV, LOCAL_RESTORE2, LOCAL_HUIHUI, LOCAL_LINEAGE, LOCAL_LFM25VL3B, LOCAL_AUDIO8, LOCAL_QJEV15B, LOCAL_CONCEPT2, LOCAL_CONCEPT3, LOCAL_NB3B, LOCAL_MORE, LOCAL_SPEC, LOCAL_GPI, LOCAL_CHALLENGE, LOCAL_D12B):
+              LOCAL_QWEN4, LOCAL_MINICPM15, LOCAL_MUSE15A, LOCAL_MUSE15M, LOCAL_SAGE4B, LOCAL_BULK, LOCAL_QJEV, LOCAL_RESTORE2, LOCAL_HUIHUI, LOCAL_LINEAGE, LOCAL_LFM25VL3B, LOCAL_AUDIO8, LOCAL_QJEV15B, LOCAL_CONCEPT2, LOCAL_CONCEPT3, LOCAL_TERNARY, LOCAL_NB3B, LOCAL_MORE, LOCAL_SPEC, LOCAL_GPI, LOCAL_CHALLENGE, LOCAL_D12B):
         if p.exists():
             d = json.loads(p.read_text(encoding="utf-8"))
             all_entries.extend(d.get("entries", []))
