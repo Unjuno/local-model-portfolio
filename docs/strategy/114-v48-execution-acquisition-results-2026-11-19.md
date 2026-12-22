@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 326 (verified 267, partial 1, failed 0, held 9)
-- Verified files: 5369
-- Verified source bytes: 3847255315228
+- Models: 330 (verified 271, partial 1, failed 0, held 9)
+- Verified files: 5444
+- Verified source bytes: 3921353101994
 - Minimum observed free bytes: 4219428864 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -322,6 +322,10 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `FunAudioLLM/Qwen-Audio-3.1-Jev` | `79d3b958595e3b545702f8d1b92fa0e959d6f613` | VERIFIED | 46/46 | cc-by-nc-sa-4.0 |
 | `Aleph-Alpha/Kolibri-1.1` | `240734afff498ddbb37064bd4f37e98cde4dd2bf` | VERIFIED | 42/42 | apache-2.0 |
 | `huihui-ai/Huihui-Qwen3.8-27B-abliterated` | `739e3c5b89849f6c238ce1e5b70008612ae42cdd` | VERIFIED | 32/32 | apache-2.0 |
+| `FINAL-Bench/Darwin-9B-Opus` | `79406dc9531e001b9d8e44744133e16c0ecaa0b2` | VERIFIED | 16/16 | apache-2.0 |
+| `pfnet/plamo-3-translate-8b` | `b9cbd27457f21d0097a073e451df41964f6500d3` | VERIFIED | 20/20 | other |
+| `t-tech/T-Decision-1-9B` | `3b15aac70481b8715e412a9d178b5da2c1344595` | VERIFIED | 26/26 | apache-2.0 |
+| `allenai/molmoweb2_9B_stage2` | `f730011383b988be6e822bb97bc0367e2ffefd04` | VERIFIED | 13/13 | apache-2.0 |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `inclusionAI/Ling-3.2-air` | `d2c0f18ceafe47b3f7e5a894cc26ddc975f6668b` | VERIFIED | 30/30 | mit |
