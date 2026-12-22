@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "kind": "OWNER_DIRECTED_TRUNCATION_AND_CUT_LINE_POLICY",
+  "date_jst": "2026-12-22",
+  "owner_directive": "You cannot pull everything, so where to cut matters.",
+  "principle": "Cut at the boundary where an additional unit stops being an irreplaceable learned outcome (or a mandatory dependency of one) and starts being a substitutable representation, redundant scale, or lower-priority capability.",
+  "cut_lines": {
+    "within_repo": {
+      "keep": ["one canonical artifact per learned outcome", "LICENSE/NOTICE/README", "mandatory dependencies (VAE, tokenizer, codec, draft)"],
+      "cut": ["alternate serializations/quantizations (G1)", "samples, demo media, marketing assets", "shards vs consolidated duplicates"],
+      "exception": "a named preservation profile only with documented independent restoration or execution value"
+    },
+    "within_family": {
+      "keep": ["scale floor", "scale ceiling", "every dependency of a retained member", "every G3/G4 distinct trained state"],
+      "cut": ["middle scales (G2)", "earlier preview states (G7)", "same-state quantizations (G1)"]
+    },
+    "across_families_when_capacity_limited": {
+      "order": ["S1 guardrail/adult/identity/voice/agent", "S2 frontier science/robotics/world", "S3 base/data/runtime"],
+      "tie_breakers": ["non-substitutability and reconstruction difficulty", "documented access changes", "capability per GB", "dependency-complete cost"],
+      "cut": "stop when the next item would breach the working reserve"
+    },
+    "research_axes": {
+      "global_listing": "cut a paging axis after sustained near-zero yield (recent rounds: 0 learned artifacts fitting per 600 entries); keep periodic re-checks",
+      "org_sweep": "continue while added orgs still surface unregistered learned artifacts; otherwise switch axis",
+      "drift_and_reverification": "never cut - periodic samples continue indefinitely"
+    },
+    "archive_size": {
+      "cap": "drive capacity minus working reserve; policy archive_target_bytes is a selection ceiling, not a fill mandate",
+      "never": "fill the drive; delete a G3-G6 distinct outcome for a G1-G2 substitute"
+    }
+  },
+  "current_application_2026_12_22": {
+    "free_bytes": 32020000000,
+    "usable_after_reserve_gb": 27,
+    "rule": "acquire S1 uncensored/special originals in size order while they fit; cut at the first item that does not",
+    "status": "applied - no further G1/G2 candidates exist; next acquisitions are S1 originals within 27GB"
+  },
+  "model_execution_authorized": false
+}
