@@ -36,6 +36,7 @@ LOCAL_RESTORE2 = Path("D:/AI_VAULT/state/ledger/restore2-verify-ledger.json")
 LOCAL_HUIHUI = Path("D:/AI_VAULT/state/ledger/huihui-verify-ledger.json")
 LOCAL_MORE = Path("D:/AI_VAULT/state/ledger/more-verify-ledger.json")
 LOCAL_LINEAGE = Path("D:/AI_VAULT/state/ledger/lineage-verify-ledger.json")
+LOCAL_LFM25VL3B = Path("D:/AI_VAULT/state/ledger/lfm25vl3b-verify-ledger.json")
 LOCAL_SPEC = Path("D:/AI_VAULT/state/ledger/spec-verify-ledger.json")
 LOCAL_GPI = Path("D:/AI_VAULT/state/ledger/groundingpi-verify-ledger.json")
 LOCAL_CHALLENGE = Path("D:/AI_VAULT/state/ledger/challenge-verify-ledger.json")
@@ -62,7 +63,7 @@ def main():
               LOCAL_INTEGRATE, LOCAL_EXCLUDED, LOCAL_FINALREPAIR,
               LOCAL_OWNER_EXCL, LOCAL_FRONTIER, LOCAL_ORNITH,
               LOCAL_MINISTRAL, LOCAL_VOXTRAL, LOCAL_PENDING, LOCAL_MI_EMBED,
-              LOCAL_QWEN4, LOCAL_MINICPM15, LOCAL_MUSE15A, LOCAL_MUSE15M, LOCAL_SAGE4B, LOCAL_BULK, LOCAL_QJEV, LOCAL_RESTORE2, LOCAL_HUIHUI, LOCAL_LINEAGE, LOCAL_MORE, LOCAL_SPEC, LOCAL_GPI, LOCAL_CHALLENGE, LOCAL_D12B):
+              LOCAL_QWEN4, LOCAL_MINICPM15, LOCAL_MUSE15A, LOCAL_MUSE15M, LOCAL_SAGE4B, LOCAL_BULK, LOCAL_QJEV, LOCAL_RESTORE2, LOCAL_HUIHUI, LOCAL_LINEAGE, LOCAL_LFM25VL3B, LOCAL_MORE, LOCAL_SPEC, LOCAL_GPI, LOCAL_CHALLENGE, LOCAL_D12B):
         if p.exists():
             d = json.loads(p.read_text(encoding="utf-8"))
             all_entries.extend(d.get("entries", []))
