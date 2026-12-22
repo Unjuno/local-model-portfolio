@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "kind": "OWNER_DIRECTED_SUBSTITUTABILITY_GRANULARITY",
+  "date_jst": "2026-12-22",
+  "owner_directive": "If a substitutable version exists we do not need it. Substitutability has granularity - decide the granularity and adjust. Efficiency matters because the system must keep updating and we do not know when restrictions will arrive.",
+  "purpose_anchor": "Preserve irreplaceable learned outcomes, dependency-complete and restorable, within capacity; never retain merely because something was already downloaded.",
+  "granularity_ladder": {
+    "G0_identical_bytes": {
+      "substitutable": true,
+      "action": "share one copy (hardlink) across logical paths"
+    },
+    "G1_same_weights_other_serialization": {
+      "substitutable": true,
+      "examples": [
+        "safetensors shards vs consolidated",
+        "GGUF/FP8/INT4/NVFP4/MLX/ONNX/TFLite/ExecuTorch of the same state"
+      ],
+      "action": "keep one canonical; register other profiles only with documented independent restoration or execution value"
+    },
+    "G2_same_recipe_other_scale": {
+      "substitutable": "partially",
+      "action": "keep floor and ceiling per family as the scaling representatives; middle scales are substitutable unless they are a dependency of a retained draft or adapter"
+    },
+    "G3_same_base_other_posttraining": {
+      "substitutable": false,
+      "examples": [
+        "SFT vs RL vs DPO",
+        "abliterated/uncensored/heretic edits",
+        "LoRA vs merged of the same edit (adapter preferred when it is the original)"
+      ],
+      "action": "retain each distinct trained state once"
+    },
+    "G4_teacher_vs_distilled_student": {
+      "substitutable": false,
+      "action": "retain both when the student uses an independent distillation method; drop the student if it merely re-exports the teacher"
+    },
+    "G5_model_vs_mandatory_dependency": {
+      "substitutable": false,
+      "examples": [
+        "VAE",
+        "tokenizer",
+        "codec",
+        "dflash2/dspark draft"
+      ],
+      "action": "dependency accompanies the first retained parent"
+    },
+    "G6_model_vs_dataset": {
+      "substitutable": false
+    },
+    "G7_earlier_preview_of_same_line": {
+      "substitutable": true,
+      "action": "keep the later final state; preview/midtrain states only with documented distinct mechanism"
+    }
+  },
+  "application_rules": [
+    "At G1 prefer the original publisher format; quantization profiles are named profiles of the parent, never new models.",
+    "At G2 a middle scale is removed only after recording floor and ceiling.",
+    "At G3/G4/G5/G6 never merge by name similarity alone - require identical trained-state evidence.",
+    "Every removal records its granularity level and reason in the owner-excluded ledger."
+  ],
+  "policy_is_reviewable": true,
+  "model_execution_authorized": false,
+  "application_result_2026_12_22": {
+    "G1_same_weights_other_serialization_stored": 0,
+    "G2_middle_scales_removed_previously": 5,
+    "G2_remaining": [
+      {
+        "repo_id": "openbmb/MiniCPM5-2B",
+        "kept": "target of the stored DSpark draft"
+      },
+      {
+        "repo_id": "openbmb/MiniCPM5-1B",
+        "kept": "family floor (smallest retained scale)"
+      }
+    ],
+    "G7_flagged": [
+      {
+        "repo_id": "internlm/Sage-Med-Preview",
+        "decision": "KEEP",
+        "reason": "Medical specialist, a distinct trained outcome - not a preview of the decision models that merely share a prefix."
+      },
+      {
+        "repo_id": "ibm-granite/granite-4.1-3b-llmon-preview",
+        "decision": "KEEP",
+        "reason": "The publisher's only released form of this LLMON state; unrelated granite-speech names matched only by prefix."
+      }
+    ],
+    "conclusion": "Archive complies with the granularity policy; no further substitutable removals identified."
+  }
+}
