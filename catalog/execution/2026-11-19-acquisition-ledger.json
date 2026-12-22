@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-22T16:30:41.492140+00:00",
+  "generated_at": "2026-12-22T16:41:19.610467+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,13 +14,13 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 338,
-    "models_verified": 279,
+    "models_total": 343,
+    "models_verified": 283,
     "models_partial": 1,
     "models_failed": 0,
     "models_held": 9,
-    "files_verified_total": 5509,
-    "bytes_verified_total": 3942219804175,
+    "files_verified_total": 5547,
+    "bytes_verified_total": 3938166647939,
     "partial_files_not_counted": 12,
     "minimum_free_bytes_observed": 507310080,
     "minimum_free_floor_bytes": 200000000000,
@@ -8156,46 +8156,6 @@
       "free_bytes_after": 13390548992
     },
     {
-      "repo_id": "tencent/WeMM-Embedding-Omni-3B",
-      "revision_sha": "11c48a29e8ad836d953e78585f9caa3b63259265",
-      "source_manifest": "local-discovered/cap-tencent__WeMM-Embedding-Omni-3B.json",
-      "priority_group": "",
-      "status": "VERIFIED",
-      "license": "apache-2.0",
-      "hold_reason": null,
-      "files_total": 30,
-      "files_verified": 30,
-      "source_bytes": 6588206507,
-      "verification_methods": {
-        "git-blob-sha1-vs-publisher": 26,
-        "sha256-vs-publisher": 4
-      },
-      "file_status_counts": {
-        "VERIFIED": 30
-      },
-      "weight_files_sha256": [
-        {
-          "path": "assets/omni-performance-overview.png",
-          "sha256": "f55634b9ffe605a07e01cd91a5de3d104c7d3dc57edd03f0d97f59399b6ff4de"
-        },
-        {
-          "path": "model-00001-of-00002.safetensors",
-          "sha256": "4c682762650e878d4288112b0185b2078e0394ab4d876c6623861e2db157da92"
-        },
-        {
-          "path": "model-00002-of-00002.safetensors",
-          "sha256": "419a10803fa8f11ff7b4ed02d3106c9d09435e14766d58ac2c69581170fefebb"
-        },
-        {
-          "path": "tokenizer.json",
-          "sha256": "9f42668a40f4f3e71cbd14654cc87c86d10a22181188399bbc75bc878799fabe"
-        }
-      ],
-      "started_at": "2026-12-19T19:22:57.328776+00:00",
-      "finished_at": "2026-12-19T19:29:25.122469+00:00",
-      "free_bytes_after": 8191791104
-    },
-    {
       "repo_id": "google/gmr-v4",
       "revision_sha": "d035e2875e132e7b82924862c5e05974b041364c",
       "source_manifest": "local-discovered/next-google__gmr-v4.json",
@@ -12014,6 +11974,24 @@
       "free_bytes_after": null
     },
     {
+      "repo_id": "tencent/WeMM-Embedding-Omni-3B",
+      "revision_sha": null,
+      "source_manifest": "owner scope-broadening directive 2026-12-23",
+      "priority_group": null,
+      "status": "EXCLUDED_BY_OWNER",
+      "license": null,
+      "hold_reason": "Owner 2026-12-23 documented capacity swap: overlapping embedding capability; capacity reallocated to concept-family representatives (SAE, Medusa, diffusion LM, linear attention, liquid ODE).",
+      "files_total": 0,
+      "files_verified": 0,
+      "source_bytes": 0,
+      "verification_methods": {},
+      "file_status_counts": {},
+      "weight_files_sha256": [],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
       "repo_id": "RedHatAI/Inkling-2-Mini-speculator.dflash2",
       "revision_sha": "f3eba5ec029eece91bf24092d4ce28a939bdd8e1",
       "source_manifest": "direct-hash-verify-vs-publisher",
@@ -14590,6 +14568,234 @@
         {
           "path": "streaming_train_state",
           "sha256": "3c077f537a088edbb2e58ebf618b38101279437d5b3c7cc0eac25cc25a36440a"
+        }
+      ],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "jacobcd52/gpt2-small-sparse-autoencoders",
+      "revision_sha": "e3a7589c484471ce4ffc89a56cf8dd02e1d0b966",
+      "source_manifest": "manifest-hash-verify",
+      "priority_group": "FRONTIER",
+      "status": "VERIFIED",
+      "license": "mit",
+      "hold_reason": null,
+      "files_total": 42,
+      "files_verified": 42,
+      "source_bytes": 755578624,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 22,
+        "sha256-vs-publisher": 20
+      },
+      "file_status_counts": {
+        "VERIFIED": 42
+      },
+      "weight_files_sha256": [
+        {
+          "path": "gpt2-small_6144_mlp_out_0.pt",
+          "sha256": "1b166bf58231eea27a19fa53022609de73c6db065ede241c6272f3a3839d2eb0"
+        },
+        {
+          "path": "gpt2-small_6144_mlp_out_10.pt",
+          "sha256": "b125ac92d5c6cb3fcf4e63b7708d8a5a481e179964aa6a88a7c7b6838a65e018"
+        },
+        {
+          "path": "gpt2-small_6144_mlp_out_11.pt",
+          "sha256": "c510dd1e26bc4f6fbbe5a613b707d4a8deba36e8b3242ee4337ac628af78d3c4"
+        },
+        {
+          "path": "gpt2-small_6144_mlp_out_2.pt",
+          "sha256": "f628796ba3bc2f56015ca6ef1dda0c272aa3405520117533e576ff3b21d95aa4"
+        },
+        {
+          "path": "gpt2-small_6144_mlp_out_3.pt",
+          "sha256": "5409f8d65cd6fed2ac312422c6c67841e0470559f997620781af991f99b1edf8"
+        },
+        {
+          "path": "gpt2-small_6144_mlp_out_4.pt",
+          "sha256": "401612dac4068db227c8a59bf7d03c4a06fff2c1a1edc64c4c38b5ec521c9b51"
+        },
+        {
+          "path": "gpt2-small_6144_mlp_out_5.pt",
+          "sha256": "853ba439b3b78d595c1451c898cbdb4aeb6f4a2f7224eb2fb2af4894cdfa4c29"
+        },
+        {
+          "path": "gpt2-small_6144_mlp_out_6.pt",
+          "sha256": "9dbb271a28109fc3a52d691a02c65711693ac572191677fde6e33b228e5d5098"
+        },
+        {
+          "path": "gpt2-small_6144_mlp_out_7.pt",
+          "sha256": "f80a5343ea3a75ff1e7feda63ecae4b789ee13738f06eb36a1eb599ac42da936"
+        },
+        {
+          "path": "gpt2-small_6144_mlp_out_8.pt",
+          "sha256": "ac55b664e3975bdc2f4c601145ae52b20908a677d0e7c0c17e938fb3e43880c3"
+        },
+        {
+          "path": "gpt2-small_6144_mlp_out_9.pt",
+          "sha256": "ae88fa99607ed63ae213742a7418642b29add12a78bdeb7d972323919845e0c6"
+        },
+        {
+          "path": "gpt2-small_6144_resid_pre_10.pt",
+          "sha256": "a4e35f4741846abc9c283168c60f28b3db0190434cbed0060dc90f3887c4ce20"
+        },
+        {
+          "path": "gpt2-small_6144_resid_pre_11.pt",
+          "sha256": "ccf2f2794659fd0ade0fdfc926dc007de44a2a107c1ed6c2cc34e4f2b1582383"
+        },
+        {
+          "path": "gpt2-small_6144_resid_pre_3.pt",
+          "sha256": "d4471f4599c26359778254ba9ed784627de7b23d62b9416909b06f0d2aa5062f"
+        },
+        {
+          "path": "gpt2-small_6144_resid_pre_4.pt",
+          "sha256": "5bfdebe01e2fb626fdd2facffd6ab2dfbe944984499bf9b76f56b5e0ecafa4aa"
+        },
+        {
+          "path": "gpt2-small_6144_resid_pre_5.pt",
+          "sha256": "6e1dab4829b36a5810aa7e8c4377390c2afe9d6bc3873560b661fd3a804ec627"
+        },
+        {
+          "path": "gpt2-small_6144_resid_pre_6.pt",
+          "sha256": "de0c1b7c5de7ad4769e40b26b8fef5ea5fb69190f7daa6ec49962cbebc4ff172"
+        },
+        {
+          "path": "gpt2-small_6144_resid_pre_7.pt",
+          "sha256": "c59646dce05f0fcd71d1bbae16be7e3d2566f3981ea0370d57e2da828732d2c6"
+        },
+        {
+          "path": "gpt2-small_6144_resid_pre_8.pt",
+          "sha256": "e8db4a9c9be262ecdfba6b07656c1b2d4b4c26ffef7b0da67ea98c8b49aea967"
+        },
+        {
+          "path": "gpt2-small_6144_resid_pre_9.pt",
+          "sha256": "837c593d829db6e60af15692204f713d731f197b57b864c9f7496f417c4a35d3"
+        }
+      ],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "FasterDecoding/medusa-vicuna-7b-v1.3",
+      "revision_sha": "82ac200bf7502419cb49a9e0adcbebe3d1d293f1",
+      "source_manifest": "manifest-hash-verify",
+      "priority_group": "FRONTIER",
+      "status": "VERIFIED",
+      "license": "",
+      "hold_reason": null,
+      "files_total": 4,
+      "files_verified": 4,
+      "source_bytes": 1478541527,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 3,
+        "sha256-vs-publisher": 1
+      },
+      "file_status_counts": {
+        "VERIFIED": 4
+      },
+      "weight_files_sha256": [
+        {
+          "path": "medusa_lm_head.pt",
+          "sha256": "ac52af750f900a816ee29986f0fe36fa44b51e2d2bcce3610467a2b15005ec20"
+        }
+      ],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "Govind222/Diffusion-Language-Model-Base",
+      "revision_sha": "a5819258379ef63af4561aa6108e63f52ccd6792",
+      "source_manifest": "manifest-hash-verify",
+      "priority_group": "FRONTIER",
+      "status": "VERIFIED",
+      "license": "mit",
+      "hold_reason": null,
+      "files_total": 4,
+      "files_verified": 4,
+      "source_bytes": 274251979,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 2,
+        "sha256-vs-publisher": 2
+      },
+      "file_status_counts": {
+        "VERIFIED": 4
+      },
+      "weight_files_sha256": [
+        {
+          "path": "optimal_checkpoint_epoch_135.pt",
+          "sha256": "b97ed1f80f10472c3ff02f0aca92e8f3a5dcbc93e54de32fbbebfde292464a07"
+        },
+        {
+          "path": "tokenizer_optimal.pkl",
+          "sha256": "bc54f79f67d308549e34a9737038f5b292c9927b6b8942b216a80894b4554203"
+        }
+      ],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "Hooshaai/svd-linear-attention-roberta-base-adasplash",
+      "revision_sha": "5ec6fffa5ac7d88b9e0e8d33c616e54902af80f1",
+      "source_manifest": "manifest-hash-verify",
+      "priority_group": "FRONTIER",
+      "status": "VERIFIED",
+      "license": "mit",
+      "hold_reason": null,
+      "files_total": 8,
+      "files_verified": 8,
+      "source_bytes": 22580932,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 7,
+        "sha256-vs-publisher": 1
+      },
+      "file_status_counts": {
+        "VERIFIED": 8
+      },
+      "weight_files_sha256": [
+        {
+          "path": "weights.pt",
+          "sha256": "a9ee1abf4b42b08892863798d2aaa255712abc5cac675ab449c9a27c9b882f6a"
+        }
+      ],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "P2SAMAPA/P2-ETF-LIQUID-NEURAL-ODE",
+      "revision_sha": "455007d914af48468dc510df6c5d34587f4b1a44",
+      "source_manifest": "manifest-hash-verify",
+      "priority_group": "FRONTIER",
+      "status": "VERIFIED",
+      "license": "",
+      "hold_reason": null,
+      "files_total": 10,
+      "files_verified": 10,
+      "source_bytes": 4097209,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 7,
+        "sha256-vs-publisher": 3
+      },
+      "file_status_counts": {
+        "VERIFIED": 10
+      },
+      "weight_files_sha256": [
+        {
+          "path": "checkpoints/combined/best_val_sharpe.pt",
+          "sha256": "c747750012887aee6241ac03edc2485d9c7446177972c86b92e660efe7ff7916"
+        },
+        {
+          "path": "checkpoints/equity/best_val_sharpe.pt",
+          "sha256": "6e056d5c57f7c1a19743406edeafea416cd0aeb22e55f72d352a1ed79d33c6d0"
+        },
+        {
+          "path": "checkpoints/fi/best_val_sharpe.pt",
+          "sha256": "52a795b532d8a0a0f850dce9f4ad31d8cc1752c4b865de402d73cb95fe6fdc47"
         }
       ],
       "started_at": null,

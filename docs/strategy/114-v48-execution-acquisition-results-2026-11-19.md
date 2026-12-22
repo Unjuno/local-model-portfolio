@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 338 (verified 279, partial 1, failed 0, held 9)
-- Verified files: 5509
-- Verified source bytes: 3942219804175
+- Models: 343 (verified 283, partial 1, failed 0, held 9)
+- Verified files: 5547
+- Verified source bytes: 3938166647939
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -182,7 +182,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `LiquidAI/LFM3-1.7B` | `f72dfe953f534820b0cbbbff63b003fd2d43ced5` | VERIFIED | 24/24 | other |
 | `AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF` | `9d66dcca71d622c7955f765514cbccb9f3b4858f` | VERIFIED | 4/4 | apache-2.0 |
 | `DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF` | `44338b9e1de418f4b7452a8289159d6ae48774cb` | VERIFIED | 3/3 | apache-2.0 |
-| `tencent/WeMM-Embedding-Omni-3B` | `11c48a29e8ad836d953e78585f9caa3b63259265` | VERIFIED | 30/30 | apache-2.0 |
 | `google/gmr-v4` | `d035e2875e132e7b82924862c5e05974b041364c` | VERIFIED | 5/5 | apache-2.0 |
 | `microsoft/Sico-GUI-4B` | `957a5a826427f933853282d9ae7a0bfe83120ada` | VERIFIED | 15/15 | mit |
 | `allenai/RobotDLSS` | `079e82400942d7207fb1cd0890f73931993074d1` | VERIFIED | 15/15 | other |
@@ -296,6 +295,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `microsoft/Sico-GUI-0.8B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `LiquidAI/d1-omni-600M` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `LiquidAI/LFM3-Audio-2B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `tencent/WeMM-Embedding-Omni-3B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `microsoft/Phi-4-mini-instruct` | `cfbefacb99257ffa30c83adab238a50856ac3083` | VERIFIED | 21/21 | mit |
@@ -334,6 +334,11 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `OpenMOSS-Team/SpeechTokenizer` | `4d54939beef00572fa7bfe41ee35a335c3732f51` | VERIFIED | 7/7 |  |
 | `microsoft/bitnet-b1.58-2B-4T` | `04c3b9ad9361b824064a1f25ea60a8be9599b127` | VERIFIED | 10/10 | mit |
 | `Test-Time-Training/ttt-mlp-350m-books-2k` | `0c76ef3883a038c45360737ab8cb0d9e17907c85` | VERIFIED | 4/4 |  |
+| `jacobcd52/gpt2-small-sparse-autoencoders` | `e3a7589c484471ce4ffc89a56cf8dd02e1d0b966` | VERIFIED | 42/42 | mit |
+| `FasterDecoding/medusa-vicuna-7b-v1.3` | `82ac200bf7502419cb49a9e0adcbebe3d1d293f1` | VERIFIED | 4/4 |  |
+| `Govind222/Diffusion-Language-Model-Base` | `a5819258379ef63af4561aa6108e63f52ccd6792` | VERIFIED | 4/4 | mit |
+| `Hooshaai/svd-linear-attention-roberta-base-adasplash` | `5ec6fffa5ac7d88b9e0e8d33c616e54902af80f1` | VERIFIED | 8/8 | mit |
+| `P2SAMAPA/P2-ETF-LIQUID-NEURAL-ODE` | `455007d914af48468dc510df6c5d34587f4b1a44` | VERIFIED | 10/10 |  |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `inclusionAI/Ling-3.2-air` | `d2c0f18ceafe47b3f7e5a894cc26ddc975f6668b` | VERIFIED | 30/30 | mit |
