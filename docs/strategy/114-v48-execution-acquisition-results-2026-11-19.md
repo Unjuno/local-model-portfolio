@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 354 (verified 278, partial 1, failed 0, held 9)
-- Verified files: 5637
-- Verified source bytes: 3754574440218
+- Models: 377 (verified 296, partial 1, failed 0, held 14)
+- Verified files: 5781
+- Verified source bytes: 3760793183045
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -229,6 +229,29 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `nvidia/audio-codec-22khz` | `059aed8f15f6a705614f649a2b8e5d2c35bde690` | VERIFIED | 3/3 | other |
 | `RWKV/rwkv-4-169m-pile` | `46bdc280eb97b6141d5d51a935e0c4870ecaefcc` | VERIFIED | 8/8 |  |
 | `microsoft/moge-3-vitl` | `cad1078e31a8f138e2d36af43f456832294eb814` | VERIFIED | 3/3 | cc-by-nc-sa-4.0 |
+| `ResembleAI/kit-hf` | `b9a74943897742034f726b90f0b16ddcbbb7c67a` | HOLD_LICENSE_REVIEW_REQUIRED | 0/0 | None |
+| `inclusionAI/Realtime-Venus-Omni-1.5` | `c24f90c367671103f760e72dbb1888dfe6ddc9f2` | HOLD_LICENSE_REVIEW_REQUIRED | 0/0 | None |
+| `MBZUAI/MedChain-R1` | `e9fd2510e7dbc5a591a038af4daca3be4d3f985a` | VERIFIED | 2/2 | apache-2.0 |
+| `MBZUAI/araseg` | `9319f16c0521303fd637e10cf311768e042a38ee` | VERIFIED | 2/2 | mit |
+| `sensenova/SenseNova-Decision-4B-GGUF-Q4` | `2bc03e1f1cc074d764536ca8671767fb52265d2d` | VERIFIED | 3/3 | apache-2.0 |
+| `sensenova/SenseNova-Decision-4B-GGUF-Q8` | `3d9f48415cd3d9db155d676eeebf566ed4ce5f4b` | VERIFIED | 3/3 | apache-2.0 |
+| `espnet/owsm_v4_clean_esp2_s2t_owsm_v4_small_370M` | `14aad7020a46218cb53ff58f5868e9f02293fe07` | HOLD_LICENSE_REVIEW_REQUIRED | 0/0 | None |
+| `espnet/owsm_v4_clean_esp2_s2t_owsm_v4_base_102M` | `c3a472a8039b7e918291ad244bb94aaf6b4ecdd9` | HOLD_LICENSE_REVIEW_REQUIRED | 0/0 | None |
+| `espnet/owsm_v4_clean_esp2_s2t_owsm_v4_medium_1B` | `91c57dbd12ce3d55a59d8fd9f5b761377b009a76` | HOLD_LICENSE_REVIEW_REQUIRED | 0/0 | None |
+| `Intel/delivery-package-verification` | `1448053db1e567ab0ca0446e60abf12753594f6f` | VERIFIED | 9/9 | mit |
+| `Intel/facial-recognition` | `83e9d9d9e856804b31fb2d810d561a2e660e460f` | VERIFIED | 9/9 | mit |
+| `Intel/motion-detection` | `9d14024d05c4909dfb286a1f9f4cfbf26418bc9b` | VERIFIED | 9/9 | mit |
+| `funasr/campplus` | `4fabf087b172c8d3c2e461a824025321bfab0240` | VERIFIED | 8/8 | apache-2.0 |
+| `Intel/heatmap-generation` | `a2bbf9781b0fba99d25a30aac773b5e041d076ff` | VERIFIED | 9/9 | mit |
+| `Intel/ocr-text-recognition` | `7b8a55d5db49072050a5cd8145f60ac9c2f88872` | VERIFIED | 9/9 | mit |
+| `Intel/fight-and-violence-detection` | `d8de1f3874d1ab426c1219f89a3f1a4a55c41a3a` | VERIFIED | 9/9 | mit |
+| `Alibaba-NLP/gte-en-mlm-base` | `192f0481441733f04b8ea12975957e6435a2260e` | VERIFIED | 7/7 | apache-2.0 |
+| `Alibaba-NLP/gte-multilingual-mlm-base` | `6eb11e29b3f0438f08f5d60f01c15cc37ddd82b3` | VERIFIED | 7/7 | apache-2.0 |
+| `Alibaba-NLP/gte-multilingual-base` | `6dde5e2ebcac02a5459a3cf310346901fa1dc8ff` | VERIFIED | 16/16 | apache-2.0 |
+| `funasr/paraformer-zh-streaming` | `609a2e83fe06c4db306c117e908b7bccbfade6f6` | VERIFIED | 11/11 | apache-2.0 |
+| `funasr/paraformer-zh` | `54ce23dcc980db731399f0defd4b2ed57e420a75` | VERIFIED | 10/10 | apache-2.0 |
+| `funasr/ct-punc` | `6c19dbbd303e3cc2a1ae4a9075976b6521476ed3` | VERIFIED | 8/8 | apache-2.0 |
+| `ai-forever/Zarya-0.6B` | `4e21a0d7aa349baa1ca041d40341b1a5b0f513c2` | VERIFIED | 13/13 | mit |
 | `mistralai/Mistral-Small-4-119B-2603` | `a11f36bebf709121056b1dbcc943d1c6afbe494d` | VERIFIED | 21/21 | apache-2.0 |
 | `Qwen/Qwen3-Coder-Next` | `a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb` | VERIFIED | 49/49 | apache-2.0 |
 | `Wan-AI/Wan2.2-TI2V-5B` | `921dbaf3f1674a56f47e83fb80a34bac8a8f203e` | VERIFIED | 23/23 | apache-2.0 |
