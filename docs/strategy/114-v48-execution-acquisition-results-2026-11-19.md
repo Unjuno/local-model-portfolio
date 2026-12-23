@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 353 (verified 279, partial 1, failed 0, held 9)
-- Verified files: 5684
-- Verified source bytes: 3918208009824
+- Models: 354 (verified 280, partial 1, failed 0, held 9)
+- Verified files: 5689
+- Verified source bytes: 3935521813060
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -349,6 +349,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `XiaomiMiMo/MiMo-Audio-7B-Instruct` | `8a2c84e1762cefb0962abd2a685e6aa62940aec1` | VERIFIED | 14/14 | mit |
 | `RWKV/rwkv-4-7b-pile` | `922e22a761427e50d7be457b31a76b1126021b8b` | VERIFIED | 25/25 |  |
 | `prism-ml/Ternary-Bonsai-2.5-27B-GGUF` | `28a7093cc25bc151cc2b284c5570f12ce343fdcf` | VERIFIED | 17/17 | apache-2.0 |
+| `nvidia/mamba2-hybrid-8b-3t-4k` | `35e8852e2240b350ac2fe2a3b8aa341b5930018e` | VERIFIED | 5/5 | apache-2.0 |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `inclusionAI/Ling-3.2-air` | `d2c0f18ceafe47b3f7e5a894cc26ddc975f6668b` | VERIFIED | 30/30 | mit |
