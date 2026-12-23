@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 377 (verified 296, partial 1, failed 0, held 14)
-- Verified files: 5781
-- Verified source bytes: 3760793183045
+- Models: 381 (verified 300, partial 1, failed 0, held 14)
+- Verified files: 5849
+- Verified source bytes: 3889688050095
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -375,6 +375,10 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `RWKV/rwkv-4-7b-pile` | `922e22a761427e50d7be457b31a76b1126021b8b` | VERIFIED | 25/25 |  |
 | `prism-ml/Ternary-Bonsai-2.5-27B-GGUF` | `28a7093cc25bc151cc2b284c5570f12ce343fdcf` | VERIFIED | 17/17 | apache-2.0 |
 | `nvidia/mamba2-hybrid-8b-3t-4k` | `35e8852e2240b350ac2fe2a3b8aa341b5930018e` | VERIFIED | 5/5 | apache-2.0 |
+| `state-spaces/mamba-2.8b` | `e886be8192cbb383b01559a3877dfd5e6bfb3e55` | VERIFIED | 5/5 | apache-2.0 |
+| `inclusionAI/Ring-lite-2506` | `2d7f08d7bcdfa026ddb8682e1e29c699d90cee68` | VERIFIED | 16/16 | mit |
+| `inclusionAI/ArmorOCR` | `c091e11ecbb21a3dd905c10e8ed393de7efbac6e` | VERIFIED | 18/18 | apache-2.0 |
+| `Qwen/Qwen3.6-27B` | `1cda14dd71a3f47115850eb790f416f165da1cb5` | VERIFIED | 29/29 | apache-2.0 |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `Aratako/Drama-3-Japanese` | `e3762febfc794eaa1d08ee9931215365f92968a8` | VERIFIED | 28/28 | other |
