@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 383 (verified 302, partial 1, failed 0, held 14)
-- Verified files: 5875
-- Verified source bytes: 3932585023360
+- Models: 387 (verified 306, partial 1, failed 0, held 14)
+- Verified files: 5940
+- Verified source bytes: 3938889285850
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -381,6 +381,10 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Qwen/Qwen3.6-27B` | `1cda14dd71a3f47115850eb790f416f165da1cb5` | VERIFIED | 29/29 | apache-2.0 |
 | `ai-sage/GigaChat4-37B-A4B` | `1b4ca599016ae8171b67e288811146219c93eea7` | VERIFIED | 16/16 | other |
 | `ai-sage/GigaAM-Multilingual-v2` | `c9d7aee4afe99fcc50064ac3ebab35d7db6fbc36` | VERIFIED | 10/10 | mit |
+| `laion/Humaneness-Voice-1.8-Streaming-DoRA-r128-Experimental` | `641dc1efab21bb5258290310903dec79f645bfcf` | VERIFIED | 47/47 | cc-by-2.0 |
+| `timm/qwen3_vit_416m.qwen4_35b_a3b` | `245ce99670b038df3984b972fba4061371c613ca` | VERIFIED | 6/6 | apache-2.0 |
+| `timm/qwen3_vit_416m_enc.qwen4_35b_a3b` | `f560a1e957d985a4fc88875c00ea37ea050a669b` | VERIFIED | 6/6 | apache-2.0 |
+| `timm/qwen3_vit_416m_merge.qwen4_35b_a3b` | `dcf1d04801b23f99ff7ae241305ad8e5d3448d7f` | VERIFIED | 6/6 | apache-2.0 |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `Aratako/Drama-3-Japanese` | `e3762febfc794eaa1d08ee9931215365f92968a8` | VERIFIED | 28/28 | other |
