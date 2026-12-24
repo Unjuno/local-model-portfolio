@@ -3,15 +3,15 @@
   "kind": "CELL_OPERABILITY_RESEARCH",
   "date_jst": "2026-12-22",
   "definition": "Cell-operable = usable as an individual unit with all required companions present in the archive.",
-  "total_artifacts": 268,
-  "cell_operable": 254,
-  "not_cell_operable": 14,
+  "total_artifacts": 307,
+  "cell_operable": 289,
+  "not_cell_operable": 18,
   "non_operable_reason_counts": {
     "incomplete": 1,
-    "adapter": 9,
-    "draft": 4,
+    "adapter": 10,
+    "draft": 3,
     "projector": 0,
-    "no learned weights": 0
+    "no learned weights": 4
   },
   "non_operable_sample": [
     {
@@ -28,6 +28,15 @@
       "files": "4/4",
       "bytes": 1227036661,
       "license": "mit",
+      "reasons": [
+        "adapter without stored base"
+      ]
+    },
+    {
+      "repo_id": "laion/Humaneness-Voice-1.8-Streaming-DoRA-r128-Experimental",
+      "files": "47/47",
+      "bytes": 1078590419,
+      "license": "cc-by-2.0",
       "reasons": [
         "adapter without stored base"
       ]
@@ -75,15 +84,6 @@
       "license": "openrail++",
       "reasons": [
         "adapter without stored base"
-      ]
-    },
-    {
-      "repo_id": "LiquidAI/LFM2.5-VL-3B-DSpark",
-      "files": "5/5",
-      "bytes": 558964083,
-      "license": "other",
-      "reasons": [
-        "draft without stored target"
       ]
     },
     {
@@ -139,6 +139,42 @@
       "reasons": [
         "adapter without stored base"
       ]
+    },
+    {
+      "repo_id": "sensenova/SenseNova-Decision-4B-GGUF-Q8",
+      "files": "3/3",
+      "bytes": 28439,
+      "license": "apache-2.0",
+      "reasons": [
+        "no learned weights stored"
+      ]
+    },
+    {
+      "repo_id": "sensenova/SenseNova-Decision-4B-GGUF-Q4",
+      "files": "3/3",
+      "bytes": 28252,
+      "license": "apache-2.0",
+      "reasons": [
+        "no learned weights stored"
+      ]
+    },
+    {
+      "repo_id": "MBZUAI/araseg",
+      "files": "2/2",
+      "bytes": 3395,
+      "license": "mit",
+      "reasons": [
+        "no learned weights stored"
+      ]
+    },
+    {
+      "repo_id": "MBZUAI/MedChain-R1",
+      "files": "2/2",
+      "bytes": 1547,
+      "license": "apache-2.0",
+      "reasons": [
+        "no learned weights stored"
+      ]
     }
   ],
   "cell_operable_sample": [
@@ -173,12 +209,6 @@
       "license": "apache-2.0"
     },
     {
-      "repo_id": "inclusionAI/Ling-3.2-air",
-      "files": "30/30",
-      "bytes": 129299950246,
-      "license": "mit"
-    },
-    {
       "repo_id": "Qwen/Qwen4-35B-A3B",
       "files": "55/55",
       "bytes": 113675734170,
@@ -201,12 +231,6 @@
       "files": "46/46",
       "bytes": 69703097566,
       "license": "cc-by-nc-sa-4.0"
-    },
-    {
-      "repo_id": "OctoMed/OctoMed-32B",
-      "files": "10/10",
-      "bytes": 66726452272,
-      "license": "apache-2.0"
     },
     {
       "repo_id": "Nanbeige/Nanbeige4.3-33B",
@@ -261,15 +285,19 @@
       "files": "25/25",
       "bytes": 59991291739,
       "license": "apache-2.0"
+    },
+    {
+      "repo_id": "meta-models/Muse-Glimmer-1.5-30B",
+      "files": "24/24",
+      "bytes": 59581842047,
+      "license": "apache-2.0"
+    },
+    {
+      "repo_id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU",
+      "files": "25/25",
+      "bytes": 55589894917,
+      "license": "apache-2.0"
     }
   ],
-  "note": "Dependencies listed here are archive-internal; runtime/ABI and rights gates remain separate.",
-  "caveats": [
-    "Adapter-base checks are owner-scoped; a cross-owner base (e.g. an Inkling LoRA against thinkingmachines/Inkling-2-Mini) can be reported as missing when it is stored.",
-    "Ledger hash records are absent for some early integrated entries; the audit measures the actual store bytes instead."
-  ],
-  "next_actions": [
-    "Acquire missing drafts/targets and cross-owner bases when capacity allows.",
-    "SamudrACE2-CM4 remains incomplete only because six paths contain colons that Windows cannot represent."
-  ]
+  "note": "Dependencies listed here are archive-internal; runtime/ABI and rights gates remain separate."
 }
