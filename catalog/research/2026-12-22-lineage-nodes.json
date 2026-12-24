@@ -2,16 +2,16 @@
   "schema_version": 1,
   "kind": "LINEAGE_NODES_STEP1",
   "date_jst": "2026-12-22",
-  "nodes": 318,
-  "groups": 297,
-  "groups_with_stored_representative": 244,
+  "nodes": 329,
+  "groups": 306,
+  "groups_with_stored_representative": 252,
   "groups_missing": [
     {
-      "origin_root": "AnkitNayak-dev/QJev-1.5B-Abliterated",
-      "task_family": "text-classification",
+      "origin_root": "laion/Humaneness-Voice-1.8-Streaming-DoRA-r128-Experimental",
+      "task_family": "feature-extraction",
       "stage": "finetune",
-      "members": 1,
-      "representative": "AnkitNayak-dev/QJev-1.5B",
+      "members": 2,
+      "representative": "laion/Humaneness-Voice-Large-1.7",
       "representative_stored": false
     },
     {
@@ -23,6 +23,14 @@
       "representative_stored": false
     },
     {
+      "origin_root": "t-tech/T-Decision-1-9B",
+      "task_family": "unknown",
+      "stage": "reasoning",
+      "members": 1,
+      "representative": "ConnorYU/Qwen3.5-9B-GRPO-ifeval-v0-think-step200",
+      "representative_stored": false
+    },
+    {
       "origin_root": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
       "task_family": "image-text-to-text",
       "stage": "edit",
@@ -31,11 +39,11 @@
       "representative_stored": false
     },
     {
-      "origin_root": "Edge0/Audio8-TTS-Realistic-Air",
-      "task_family": "feature-extraction",
-      "stage": "unknown",
+      "origin_root": "Hooshaai/svd-linear-attention-roberta-base-adasplash",
+      "task_family": "fill-mask",
+      "stage": "base",
       "members": 1,
-      "representative": "Edge0/Audio8-TTS-Preview-0.6b",
+      "representative": "FacebookAI/roberta-base",
       "representative_stored": false
     },
     {
@@ -44,14 +52,6 @@
       "stage": "finetune",
       "members": 1,
       "representative": "Gryphe/Gemma-4-26B-A4B-StyleTune-V2",
-      "representative_stored": false
-    },
-    {
-      "origin_root": "HuggingFaceBio/Carbon-X-SFT",
-      "task_family": "text-generation",
-      "stage": "finetune",
-      "members": 1,
-      "representative": "HuggingFaceBio/Carbon-X-Base",
       "representative_stored": false
     },
     {
@@ -96,10 +96,10 @@
     },
     {
       "origin_root": "LiquidAI/LFM2.5-VL-3B-DSpark",
-      "task_family": "image-text-to-text",
-      "stage": "finetune",
+      "task_family": "text-generation",
+      "stage": "base",
       "members": 1,
-      "representative": "LiquidAI/LFM2.5-VL-3B",
+      "representative": "LiquidAI/LFM2.5-2.6B-Base",
       "representative_stored": false
     },
     {
@@ -116,6 +116,22 @@
       "stage": "unknown",
       "members": 1,
       "representative": "LiquidAI/LFM3-Omni-2B",
+      "representative_stored": false
+    },
+    {
+      "origin_root": "LiquidAI/d1-Omni-2B",
+      "task_family": "any-to-any",
+      "stage": "quant_profile",
+      "members": 1,
+      "representative": "LiquidAI/LFM3-Omni-2B-ONNX",
+      "representative_stored": false
+    },
+    {
+      "origin_root": "Nanbeige/Nanbeige4.3-3B",
+      "task_family": "text-generation",
+      "stage": "finetune",
+      "members": 1,
+      "representative": "Nanbeige/Nanbeige4.2-3B",
       "representative_stored": false
     },
     {
@@ -148,6 +164,14 @@
       "stage": "unknown",
       "members": 1,
       "representative": "Qwen/Qwen-Image-Edit-2511",
+      "representative_stored": false
+    },
+    {
+      "origin_root": "AnkitNayak-dev/QJev-1.5B-Abliterated",
+      "task_family": "text-generation",
+      "stage": "finetune",
+      "members": 1,
+      "representative": "Qwen/Qwen2.5-1.5B-Instruct",
       "representative_stored": false
     },
     {
@@ -191,15 +215,7 @@
       "representative_stored": false
     },
     {
-      "origin_root": "OctoMed/OctoMed-32B",
-      "task_family": "image-text-to-text",
-      "stage": "sft",
-      "members": 1,
-      "representative": "Qwen/Qwen3-VL-32B-Instruct",
-      "representative_stored": false
-    },
-    {
-      "origin_root": "PrentisAI/GroundGUI-8B",
+      "origin_root": "inclusionAI/ArmorOCR",
       "task_family": "image-text-to-text",
       "stage": "sft",
       "members": 1,
@@ -263,11 +279,11 @@
       "representative_stored": false
     },
     {
-      "origin_root": "ai-sage/GigaChat4-708B-A41B",
+      "origin_root": "ai-sage/GigaChat4-37B-A4B",
       "task_family": "text-generation",
       "stage": "finetune",
       "members": 1,
-      "representative": "ai-sage/GigaChat4-708B-A41B-bf16",
+      "representative": "ai-sage/GigaChat4-37B-A4B-bf16",
       "representative_stored": false
     },
     {
@@ -284,14 +300,6 @@
       "stage": "quant_profile",
       "members": 1,
       "representative": "axiomofmind/Moss-Image-SFT-GGUF",
-      "representative_stored": false
-    },
-    {
-      "origin_root": "allenai/RobotDLSS",
-      "task_family": "text-to-image",
-      "stage": "unknown",
-      "members": 1,
-      "representative": "black-forest-labs/FLUX.2-klein-4B",
       "representative_stored": false
     },
     {
@@ -316,14 +324,6 @@
       "stage": "unknown",
       "members": 1,
       "representative": "google/siglip2-so400m-patch14-384",
-      "representative_stored": false
-    },
-    {
-      "origin_root": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-17.1GB",
-      "task_family": "text-generation",
-      "stage": "adapter",
-      "members": 1,
-      "representative": "harness-hub/Qwen4-35B-A3B-pi-adapted-xhigh-preview",
       "representative_stored": false
     }
   ],
@@ -401,6 +401,54 @@
       "license": "apache-2.0"
     },
     {
+      "repo_id": "Alibaba-NLP/gte-en-mlm-base",
+      "pipeline_tag": "fill-mask",
+      "library_name": "transformers",
+      "architectures": [],
+      "declared_base": null,
+      "origin_root": "Alibaba-NLP/gte-en-mlm-base",
+      "representation": "original",
+      "declared_relations": {},
+      "stage": "base",
+      "task_tags": [],
+      "stored": true,
+      "gated": false,
+      "license": "apache-2.0"
+    },
+    {
+      "repo_id": "Alibaba-NLP/gte-multilingual-base",
+      "pipeline_tag": "sentence-similarity",
+      "library_name": "sentence-transformers",
+      "architectures": [],
+      "declared_base": null,
+      "origin_root": "Alibaba-NLP/gte-multilingual-base",
+      "representation": "original",
+      "declared_relations": {},
+      "stage": "base",
+      "task_tags": [
+        "feature-extraction",
+        "sentence-similarity"
+      ],
+      "stored": true,
+      "gated": false,
+      "license": "apache-2.0"
+    },
+    {
+      "repo_id": "Alibaba-NLP/gte-multilingual-mlm-base",
+      "pipeline_tag": "fill-mask",
+      "library_name": "transformers",
+      "architectures": [],
+      "declared_base": null,
+      "origin_root": "Alibaba-NLP/gte-multilingual-mlm-base",
+      "representation": "original",
+      "declared_relations": {},
+      "stage": "base",
+      "task_tags": [],
+      "stored": true,
+      "gated": false,
+      "license": "apache-2.0"
+    },
+    {
       "repo_id": "Alibaba-NLP/gte-multilingual-reranker-base",
       "pipeline_tag": "text-ranking",
       "library_name": "sentence-transformers",
@@ -433,7 +481,7 @@
         "text-classification",
         "text-generation"
       ],
-      "stored": false,
+      "stored": true,
       "gated": false,
       "license": "apache-2.0"
     },
@@ -599,6 +647,40 @@
       "license": "apache-2.0"
     },
     {
+      "repo_id": "Cloudflare/clairic-flash",
+      "pipeline_tag": "image-text-to-text",
+      "library_name": "transformers",
+      "architectures": [],
+      "declared_base": "Qwen/Qwen3.5-9B",
+      "origin_root": "t-tech/T-Decision-1-9B",
+      "representation": "original",
+      "declared_relations": {
+        "finetune": "Qwen/Qwen3.5-9B"
+      },
+      "stage": "finetune",
+      "task_tags": [
+        "image-text-to-text"
+      ],
+      "stored": false,
+      "gated": false,
+      "license": "apache-2.0"
+    },
+    {
+      "repo_id": "ConnorYU/Qwen3.5-9B-GRPO-ifeval-v0-think-step200",
+      "pipeline_tag": null,
+      "library_name": null,
+      "architectures": [],
+      "declared_base": null,
+      "origin_root": "t-tech/T-Decision-1-9B",
+      "representation": "original",
+      "declared_relations": {},
+      "stage": "reasoning",
+      "task_tags": [],
+      "stored": false,
+      "gated": false,
+      "license": null
+    },
+    {
       "repo_id": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP",
       "pipeline_tag": "image-text-to-text",
       "library_name": "transformers",
@@ -737,7 +819,7 @@
         "feature-extraction",
         "text-to-speech"
       ],
-      "stored": false,
+      "stored": true,
       "gated": false,
       "license": "apache-2.0"
     },
@@ -774,94 +856,6 @@
       },
       "stage": "adapter",
       "task_tags": [],
-      "stored": true,
-      "gated": false,
-      "license": "apache-2.0"
-    },
-    {
-      "repo_id": "FINAL-Bench/Darwin-9B-Opus",
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "architectures": [],
-      "declared_base": null,
-      "origin_root": "FINAL-Bench/Darwin-9B-Opus",
-      "representation": "original",
-      "declared_relations": {},
-      "stage": "unknown",
-      "task_tags": [
-        "image-text-to-text",
-        "text-generation"
-      ],
-      "stored": true,
-      "gated": false,
-      "license": "apache-2.0"
-    },
-    {
-      "repo_id": "Firoj112/pawp-tts-300k",
-      "pipeline_tag": "text-to-speech",
-      "library_name": null,
-      "architectures": [],
-      "declared_base": null,
-      "origin_root": "Firoj112/pawp-tts-300k",
-      "representation": "original",
-      "declared_relations": {},
-      "stage": "unknown",
-      "task_tags": [
-        "text-to-speech"
-      ],
-      "stored": true,
-      "gated": false,
-      "license": "cc-by-4.0"
-    },
-    {
-      "repo_id": "FrontiersMind/NandiBERT-450M",
-      "pipeline_tag": "fill-mask",
-      "library_name": "transformers",
-      "architectures": [],
-      "declared_base": null,
-      "origin_root": "FrontiersMind/NandiBERT-450M",
-      "representation": "original",
-      "declared_relations": {},
-      "stage": "unknown",
-      "task_tags": [],
-      "stored": true,
-      "gated": false,
-      "license": "apache-2.0"
-    },
-    {
-      "repo_id": "FrostWolfAI/LFM3-1.7B-abliterated",
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "architectures": [],
-      "declared_base": "LiquidAI/LFM3-1.7B",
-      "origin_root": "saidutta69/LFM3-VL-2B-heretic",
-      "representation": "original",
-      "declared_relations": {
-        "quantized": "LiquidAI/LFM3-1.7B"
-      },
-      "stage": "quant_profile",
-      "task_tags": [
-        "text-generation"
-      ],
-      "stored": true,
-      "gated": false,
-      "license": "other"
-    },
-    {
-      "repo_id": "FrostWolfAI/Spark-X2.6-4B-abliterated",
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "architectures": [],
-      "declared_base": "XHToken/Spark-X2.6-4B",
-      "origin_root": "XHToken/Spark-X2.6-4B",
-      "representation": "original",
-      "declared_relations": {
-        "quantized": "XHToken/Spark-X2.6-4B"
-      },
-      "stage": "quant_profile",
-      "task_tags": [
-        "text-generation"
-      ],
       "stored": true,
       "gated": false,
       "license": "apache-2.0"
