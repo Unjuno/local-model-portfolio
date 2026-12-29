@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 387 (verified 306, partial 1, failed 0, held 14)
-- Verified files: 5940
-- Verified source bytes: 3938889285850
+- Models: 388 (verified 304, partial 1, failed 0, held 14)
+- Verified files: 5922
+- Verified source bytes: 3919457995791
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -59,7 +59,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `ResembleAI/chatterbox` | `5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18` | VERIFIED | 12/12 | mit |
 | `RWKV/RWKV7-7.2B-20260805` | `9e47155004fe9df0f2a8015efa9152595c9065be` | VERIFIED | 12/12 | apache-2.0 |
 | `microsoft/TRELLIS.2-4B` | `af44b45f2e35a493886929c6d786e563ec68364d` | VERIFIED | 21/21 | mit |
-| `GSAI-ML/iLLaDA-8B-Base` | `a1b5b5f8a31a3854a46205ee584178c04b45ec9a` | VERIFIED | 12/12 | apache-2.0 |
 | `OpenMOSS-Team/MOSS-TTS-v1.5` | `cdd3b911b1585e3f2dbc7775ef10f9926f58850a` | VERIFIED | 15/15 | apache-2.0 |
 | `PrentisAI/GroundGUI-8B` | `9db378189fddaabb5f6e347b9053858a392022ac` | VERIFIED | 16/16 | apache-2.0 |
 | `ACE-Step/acestep-v15-xl-turbo` | `d4a0b288b83ebb7e25a8c0b32c573c22e134e8ee` | VERIFIED | 7/7 | mit |
@@ -325,6 +324,9 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `HuggingFaceBio/Carbon-X-SFT` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `inclusionAI/Ling-3.2-air` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `jinaai/jina-decision-v1` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `RWKV/rwkv-4-430m-pile` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `RWKV/rwkv-4-1b5-pile` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `GSAI-ML/iLLaDA-8B-Base` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `microsoft/Phi-4-mini-instruct` | `cfbefacb99257ffa30c83adab238a50856ac3083` | VERIFIED | 21/21 | mit |
@@ -368,8 +370,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `P2SAMAPA/P2-ETF-LIQUID-NEURAL-ODE` | `455007d914af48468dc510df6c5d34587f4b1a44` | VERIFIED | 10/10 |  |
 | `prism-ml/Ternary-Bonsai-2-9B-gguf` | `82265ccc78ddaac4700286a35e9badcc32376dd9` | VERIFIED | 13/13 | apache-2.0 |
 | `jepa-world-models/h-jepa` | `08fc8a21208671a87741f2960aeba9b5db4420e0` | VERIFIED | 189/189 | mit |
-| `RWKV/rwkv-4-430m-pile` | `a4f6ec80438d4262d1bbc8f385feb2ef1a4a9d6b` | VERIFIED | 8/8 |  |
-| `RWKV/rwkv-4-1b5-pile` | `643585471eaf5821d94dfcb498ab5b94a36b42cf` | VERIFIED | 8/8 |  |
 | `OpenMOSS-Team/MOSS-TTSD-v1.0` | `0afd55a6da1d3c8207da93ca2769298d5b202ddc` | VERIFIED | 21/21 | apache-2.0 |
 | `XiaomiMiMo/MiMo-Audio-7B-Instruct` | `8a2c84e1762cefb0962abd2a685e6aa62940aec1` | VERIFIED | 14/14 | mit |
 | `RWKV/rwkv-4-7b-pile` | `922e22a761427e50d7be457b31a76b1126021b8b` | VERIFIED | 25/25 |  |
@@ -385,6 +385,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `timm/qwen3_vit_416m.qwen4_35b_a3b` | `245ce99670b038df3984b972fba4061371c613ca` | VERIFIED | 6/6 | apache-2.0 |
 | `timm/qwen3_vit_416m_enc.qwen4_35b_a3b` | `f560a1e957d985a4fc88875c00ea37ea050a669b` | VERIFIED | 6/6 | apache-2.0 |
 | `timm/qwen3_vit_416m_merge.qwen4_35b_a3b` | `dcf1d04801b23f99ff7ae241305ad8e5d3448d7f` | VERIFIED | 6/6 | apache-2.0 |
+| `FermionResearch/Neutrino-2` | `8b242b071c7ff77d34a57c42deb4450d36ce7c27` | VERIFIED | 10/10 | other |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `Aratako/Drama-3-Japanese` | `e3762febfc794eaa1d08ee9931215365f92968a8` | VERIFIED | 28/28 | other |
