@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-29T04:47:42.186111+00:00",
+  "generated_at": "2026-12-29T05:14:50.569966+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,13 +14,13 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 388,
+    "models_total": 389,
     "models_verified": 304,
     "models_partial": 1,
     "models_failed": 0,
     "models_held": 14,
-    "files_verified_total": 5922,
-    "bytes_verified_total": 3919457995791,
+    "files_verified_total": 5930,
+    "bytes_verified_total": 3939099310530,
     "partial_files_not_counted": 12,
     "minimum_free_bytes_observed": 507310080,
     "minimum_free_floor_bytes": 200000000000,
@@ -10759,34 +10759,6 @@
       "free_bytes_after": 149092966400
     },
     {
-      "repo_id": "Alibaba-NLP/gte-en-mlm-base",
-      "revision_sha": "192f0481441733f04b8ea12975957e6435a2260e",
-      "source_manifest": "local-discovered/small-Alibaba-NLP__gte-en-mlm-base.json",
-      "priority_group": "",
-      "status": "VERIFIED",
-      "license": "apache-2.0",
-      "hold_reason": null,
-      "files_total": 7,
-      "files_verified": 7,
-      "source_bytes": 550331244,
-      "verification_methods": {
-        "git-blob-sha1-vs-publisher": 6,
-        "sha256-vs-publisher": 1
-      },
-      "file_status_counts": {
-        "VERIFIED": 7
-      },
-      "weight_files_sha256": [
-        {
-          "path": "model.safetensors",
-          "sha256": "88b52a045f84a123fe7dbac264bea14bd91ff9e8a742a1429bd3f63cb304cb87"
-        }
-      ],
-      "started_at": "2026-12-23T15:53:46.117541+00:00",
-      "finished_at": "2026-12-23T15:57:25.251649+00:00",
-      "free_bytes_after": 147073925120
-    },
-    {
       "repo_id": "Alibaba-NLP/gte-multilingual-mlm-base",
       "revision_sha": "6eb11e29b3f0438f08f5d60f01c15cc37ddd82b3",
       "source_manifest": "local-discovered/small-Alibaba-NLP__gte-multilingual-mlm-base.json",
@@ -12566,6 +12538,24 @@
       "status": "EXCLUDED_BY_OWNER",
       "license": null,
       "hold_reason": "G2/G3 capacity pass 2026-12-26: masked diffusion LM base variant; concept representative for diffusion LM retained as Govind222/Diffusion-Language-Model-Base. iLLaDA instruct not acquired. Freeing capacity for FermionResearch/Neutrino-2 (small frontier looped reasoning model).",
+      "files_total": 0,
+      "files_verified": 0,
+      "source_bytes": 0,
+      "verification_methods": {},
+      "file_status_counts": {},
+      "weight_files_sha256": [],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "Alibaba-NLP/gte-en-mlm-base",
+      "revision_sha": null,
+      "source_manifest": null,
+      "priority_group": null,
+      "status": "EXCLUDED_BY_OWNER",
+      "license": null,
+      "hold_reason": "G2 capacity pass 2026-12-29: English-only MLM base variant; multilingual representative gte-multilingual-base retained. Freeing capacity for thinkingmachines/Inkling-2-Mini (Neutrino-2 Apache-2.0 base).",
       "files_total": 0,
       "files_verified": 0,
       "source_bytes": 0,
@@ -16941,6 +16931,46 @@
         {
           "path": "neutrino-2-mac.weights",
           "sha256": "08112f22b4d24b6e71f2ea0b5f7dc01f086deab90045c36d524f78ea3a92e1e2"
+        },
+        {
+          "path": "tokenizer.json",
+          "sha256": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6"
+        }
+      ],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "thinkingmachines/Inkling-2-Mini",
+      "revision_sha": "5703cc202c340ac1bfcaa761345d5fd4cfc1d21c",
+      "source_manifest": "manifest-hash-verify",
+      "priority_group": "FRONTIER",
+      "status": "VERIFIED",
+      "license": "apache-2.0",
+      "hold_reason": null,
+      "files_total": 15,
+      "files_verified": 15,
+      "source_bytes": 20191645983,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 11,
+        "sha256-vs-publisher": 4
+      },
+      "file_status_counts": {
+        "VERIFIED": 15
+      },
+      "weight_files_sha256": [
+        {
+          "path": "model-00001-of-00001.safetensors",
+          "sha256": "65e60f51aa1284d4fb022584908c315270334d991828bb774af60584523539d1"
+        },
+        {
+          "path": "mtp.safetensors",
+          "sha256": "7c3b651317f01f73bcf4e1dceba66ef8b7e1a1eac6bc171e882e690a4b10a1d2"
+        },
+        {
+          "path": "tiktoken/tokenizer.model",
+          "sha256": "f170372dd655728909228220d77cf6b8104a59f38a91262a7d2c4027906ec0d8"
         },
         {
           "path": "tokenizer.json",

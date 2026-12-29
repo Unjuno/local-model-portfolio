@@ -3,17 +3,18 @@
   "kind": "LINEAGE_GRAPH_DECLARED_BASES",
   "date_jst": "2026-12-22",
   "method": "cardData.base_model and base_model tags from the Hub API; union-find over declared relations",
-  "queried": 346,
-  "edges": 459,
-  "lineages": 84,
+  "queried": 344,
+  "edges": 462,
+  "lineages": 83,
   "lineages_with_stored_member": 17,
   "top_lineages": [
     {
-      "root": "t-tech/T-Decision-1-9B",
-      "members": 32,
+      "root": "turintech/Artemis-Decision-9B",
+      "members": 33,
       "stored_members": [
         "allenai/molmoweb2_9B_stage2",
-        "prism-ml/Ternary-Bonsai-2-9B-gguf"
+        "prism-ml/Ternary-Bonsai-2-9B-gguf",
+        "t-tech/T-Decision-1-9B"
       ],
       "unstored_members": [
         "Cloudflare/clairic-flash",
@@ -86,6 +87,27 @@
       ]
     },
     {
+      "root": "satellitedown/Inkling-2-Mini-abliterated-ingine",
+      "members": 13,
+      "stored_members": [
+        "FermionResearch/Neutrino-2",
+        "RedHatAI/Inkling-2-Mini-speculator.dflash2",
+        "electroglyph/Inkling-2-Mini-uncensored-LoRA",
+        "harness-hub/Inkling-2-Mini-pi-adapted",
+        "incoai/Inkling-2-Mini-DFlash2",
+        "nokeepai/Inkling-2-Mini-Unbound",
+        "thinkingmachines/Inkling-2-Mini"
+      ],
+      "unstored_members": [
+        "adapter:thinkingmachines/Inkling-2-Mini",
+        "drafter:thinkingmachines/Inkling-2-Mini",
+        "finetune:thinkingmachines/Inkling-2-Mini",
+        "finetune:thinkingmachines/Inkling-2-Mini-Base",
+        "quantized:thinkingmachines/Inkling-2-Mini",
+        "thinkingmachines/Inkling-2-Mini-Base"
+      ]
+    },
+    {
       "root": "tencent/WeMM-Ecom-0.8B",
       "members": 11,
       "stored_members": [
@@ -102,25 +124,6 @@
         "finetune:Qwen/Qwen3.5-0.8B",
         "finetune:Qwen/Qwen3.5-0.8B-Base",
         "qvac/VisionPsy2-850M"
-      ]
-    },
-    {
-      "root": "satellitedown/Inkling-2-Mini-abliterated-ingine",
-      "members": 11,
-      "stored_members": [
-        "RedHatAI/Inkling-2-Mini-speculator.dflash2",
-        "electroglyph/Inkling-2-Mini-uncensored-LoRA",
-        "harness-hub/Inkling-2-Mini-pi-adapted",
-        "incoai/Inkling-2-Mini-DFlash2",
-        "nokeepai/Inkling-2-Mini-Unbound",
-        "thinkingmachines/Inkling-2-Mini"
-      ],
-      "unstored_members": [
-        "adapter:thinkingmachines/Inkling-2-Mini",
-        "drafter:thinkingmachines/Inkling-2-Mini",
-        "finetune:thinkingmachines/Inkling-2-Mini",
-        "finetune:thinkingmachines/Inkling-2-Mini-Base",
-        "thinkingmachines/Inkling-2-Mini-Base"
       ]
     },
     {
@@ -736,6 +739,18 @@
       "base": "adapter:Qwen/Qwen3-14B"
     },
     {
+      "child": "FermionResearch/Neutrino-2",
+      "base": "thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "child": "FermionResearch/Neutrino-2",
+      "base": "thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "child": "FermionResearch/Neutrino-2",
+      "base": "quantized:thinkingmachines/Inkling-2-Mini"
+    },
+    {
       "child": "FrostWolfAI/LFM3-1.7B-abliterated",
       "base": "LiquidAI/LFM3-1.7B"
     },
@@ -962,18 +977,6 @@
     {
       "child": "LiquidAI/LFM3-VL-2B",
       "base": "finetune:LiquidAI/LFM3-1.7B-Base"
-    },
-    {
-      "child": "LiquidAI/LFM3-VL-2B-DFlash2",
-      "base": "LiquidAI/LFM3-VL-2B"
-    },
-    {
-      "child": "LiquidAI/LFM3-VL-2B-DFlash2",
-      "base": "LiquidAI/LFM3-VL-2B"
-    },
-    {
-      "child": "LiquidAI/LFM3-VL-2B-DFlash2",
-      "base": "finetune:LiquidAI/LFM3-VL-2B"
     }
   ],
   "note": "Declared relations are publisher claims; they are evidence, not runtime proof."

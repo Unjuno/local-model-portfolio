@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 388 (verified 304, partial 1, failed 0, held 14)
-- Verified files: 5922
-- Verified source bytes: 3919457995791
+- Models: 389 (verified 304, partial 1, failed 0, held 14)
+- Verified files: 5930
+- Verified source bytes: 3939099310530
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -244,7 +244,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Intel/heatmap-generation` | `a2bbf9781b0fba99d25a30aac773b5e041d076ff` | VERIFIED | 9/9 | mit |
 | `Intel/ocr-text-recognition` | `7b8a55d5db49072050a5cd8145f60ac9c2f88872` | VERIFIED | 9/9 | mit |
 | `Intel/fight-and-violence-detection` | `d8de1f3874d1ab426c1219f89a3f1a4a55c41a3a` | VERIFIED | 9/9 | mit |
-| `Alibaba-NLP/gte-en-mlm-base` | `192f0481441733f04b8ea12975957e6435a2260e` | VERIFIED | 7/7 | apache-2.0 |
 | `Alibaba-NLP/gte-multilingual-mlm-base` | `6eb11e29b3f0438f08f5d60f01c15cc37ddd82b3` | VERIFIED | 7/7 | apache-2.0 |
 | `Alibaba-NLP/gte-multilingual-base` | `6dde5e2ebcac02a5459a3cf310346901fa1dc8ff` | VERIFIED | 16/16 | apache-2.0 |
 | `funasr/paraformer-zh-streaming` | `609a2e83fe06c4db306c117e908b7bccbfade6f6` | VERIFIED | 11/11 | apache-2.0 |
@@ -327,6 +326,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `RWKV/rwkv-4-430m-pile` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RWKV/rwkv-4-1b5-pile` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `GSAI-ML/iLLaDA-8B-Base` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `Alibaba-NLP/gte-en-mlm-base` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `microsoft/Phi-4-mini-instruct` | `cfbefacb99257ffa30c83adab238a50856ac3083` | VERIFIED | 21/21 | mit |
@@ -386,6 +386,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `timm/qwen3_vit_416m_enc.qwen4_35b_a3b` | `f560a1e957d985a4fc88875c00ea37ea050a669b` | VERIFIED | 6/6 | apache-2.0 |
 | `timm/qwen3_vit_416m_merge.qwen4_35b_a3b` | `dcf1d04801b23f99ff7ae241305ad8e5d3448d7f` | VERIFIED | 6/6 | apache-2.0 |
 | `FermionResearch/Neutrino-2` | `8b242b071c7ff77d34a57c42deb4450d36ce7c27` | VERIFIED | 10/10 | other |
+| `thinkingmachines/Inkling-2-Mini` | `5703cc202c340ac1bfcaa761345d5fd4cfc1d21c` | VERIFIED | 15/15 | apache-2.0 |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `Aratako/Drama-3-Japanese` | `e3762febfc794eaa1d08ee9931215365f92968a8` | VERIFIED | 28/28 | other |
