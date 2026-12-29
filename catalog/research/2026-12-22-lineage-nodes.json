@@ -2,9 +2,9 @@
   "schema_version": 1,
   "kind": "LINEAGE_NODES_STEP1",
   "date_jst": "2026-12-22",
-  "nodes": 359,
-  "groups": 334,
-  "groups_with_stored_representative": 275,
+  "nodes": 360,
+  "groups": 335,
+  "groups_with_stored_representative": 276,
   "groups_missing": [
     {
       "origin_root": "laion/Humaneness-Voice-1.8-Streaming-DoRA-r128-Experimental",
@@ -239,6 +239,14 @@
       "representative_stored": false
     },
     {
+      "origin_root": "ScAGI/AGILLM-3-v21-700M-Reasoning-v3",
+      "task_family": "unknown",
+      "stage": "finetune",
+      "members": 1,
+      "representative": "ScAGI/AGILLM-3-v21-2x700M-MoE",
+      "representative_stored": false
+    },
+    {
       "origin_root": "apple/FastFrames-S",
       "task_family": "text-to-video",
       "stage": "unknown",
@@ -317,14 +325,6 @@
       "members": 1,
       "representative": "google/embeddinggemma-2",
       "representative_stored": false
-    },
-    {
-      "origin_root": "allenai/Molmo3-8B",
-      "task_family": "zero-shot-image-classification",
-      "stage": "unknown",
-      "members": 1,
-      "representative": "google/siglip2-so400m-patch14-384",
-      "representative_stored": false
     }
   ],
   "node_sample": [
@@ -395,56 +395,6 @@
       "stage": "unknown",
       "task_tags": [
         "text-generation"
-      ],
-      "stored": true,
-      "gated": false,
-      "license": "apache-2.0"
-    },
-    {
-      "repo_id": "Alibaba-NLP/gte-multilingual-base",
-      "pipeline_tag": "sentence-similarity",
-      "library_name": "sentence-transformers",
-      "architectures": [],
-      "declared_base": null,
-      "origin_root": "Alibaba-NLP/gte-multilingual-base",
-      "representation": "original",
-      "declared_relations": {},
-      "stage": "base",
-      "task_tags": [
-        "feature-extraction",
-        "sentence-similarity"
-      ],
-      "stored": true,
-      "gated": false,
-      "license": "apache-2.0"
-    },
-    {
-      "repo_id": "Alibaba-NLP/gte-multilingual-mlm-base",
-      "pipeline_tag": "fill-mask",
-      "library_name": "transformers",
-      "architectures": [],
-      "declared_base": null,
-      "origin_root": "Alibaba-NLP/gte-multilingual-mlm-base",
-      "representation": "original",
-      "declared_relations": {},
-      "stage": "base",
-      "task_tags": [],
-      "stored": true,
-      "gated": false,
-      "license": "apache-2.0"
-    },
-    {
-      "repo_id": "Alibaba-NLP/gte-multilingual-reranker-base",
-      "pipeline_tag": "text-ranking",
-      "library_name": "sentence-transformers",
-      "architectures": [],
-      "declared_base": null,
-      "origin_root": "Alibaba-NLP/gte-multilingual-reranker-base",
-      "representation": "original",
-      "declared_relations": {},
-      "stage": "base",
-      "task_tags": [
-        "text-classification"
       ],
       "stored": true,
       "gated": false,
@@ -862,6 +812,55 @@
       "stored": true,
       "gated": false,
       "license": "apache-2.0"
+    },
+    {
+      "repo_id": "FacebookAI/roberta-base",
+      "pipeline_tag": "fill-mask",
+      "library_name": "transformers",
+      "architectures": [],
+      "declared_base": null,
+      "origin_root": "Hooshaai/svd-linear-attention-roberta-base-adasplash",
+      "representation": "original",
+      "declared_relations": {},
+      "stage": "base",
+      "task_tags": [],
+      "stored": false,
+      "gated": false,
+      "license": "mit"
+    },
+    {
+      "repo_id": "FasterDecoding/medusa-vicuna-7b-v1.3",
+      "pipeline_tag": null,
+      "library_name": "transformers",
+      "architectures": [],
+      "declared_base": null,
+      "origin_root": "FasterDecoding/medusa-vicuna-7b-v1.3",
+      "representation": "original",
+      "declared_relations": {},
+      "stage": "unknown",
+      "task_tags": [],
+      "stored": true,
+      "gated": false,
+      "license": null
+    },
+    {
+      "repo_id": "FermionResearch/Neutrino-2",
+      "pipeline_tag": "text-generation",
+      "library_name": null,
+      "architectures": [],
+      "declared_base": "thinkingmachines/Inkling-2-Mini",
+      "origin_root": "satellitedown/Inkling-2-Mini-abliterated-ingine",
+      "representation": "original",
+      "declared_relations": {
+        "quantized": "thinkingmachines/Inkling-2-Mini"
+      },
+      "stage": "quant_profile",
+      "task_tags": [
+        "text-generation"
+      ],
+      "stored": true,
+      "gated": false,
+      "license": "other"
     }
   ],
   "note": "usage facet = pipeline_tag (fallback architectures); stage/representation are name+file heuristics flagged as such."
