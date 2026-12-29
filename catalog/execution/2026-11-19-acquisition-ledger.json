@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-29T06:14:43.488761+00:00",
+  "generated_at": "2026-12-29T06:36:19.006612+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -15,12 +15,12 @@
   },
   "summary": {
     "models_total": 390,
-    "models_verified": 304,
+    "models_verified": 302,
     "models_partial": 1,
     "models_failed": 0,
     "models_held": 14,
-    "files_verified_total": 5997,
-    "bytes_verified_total": 3921190174973,
+    "files_verified_total": 5982,
+    "bytes_verified_total": 3919931378375,
     "partial_files_not_counted": 12,
     "minimum_free_bytes_observed": 507310080,
     "minimum_free_floor_bytes": 200000000000,
@@ -8380,38 +8380,6 @@
       "free_bytes_after": null
     },
     {
-      "repo_id": "Alibaba-NLP/gte-multilingual-reranker-base",
-      "revision_sha": "9ba3cad4568fc0c9299265c963d1eb11df23840d",
-      "source_manifest": "local-discovered/gte-reranker.json",
-      "priority_group": "",
-      "status": "VERIFIED",
-      "license": "apache-2.0",
-      "hold_reason": null,
-      "files_total": 8,
-      "files_verified": 8,
-      "source_bytes": 629267030,
-      "verification_methods": {
-        "git-blob-sha1-vs-publisher": 6,
-        "sha256-vs-publisher": 2
-      },
-      "file_status_counts": {
-        "VERIFIED": 8
-      },
-      "weight_files_sha256": [
-        {
-          "path": "model.safetensors",
-          "sha256": "10ebaa49322dd7e01a13a91c49810939e3f91f231aceaa47fdf0cab3083954f6"
-        },
-        {
-          "path": "tokenizer.json",
-          "sha256": "d6f76fe13d42f80dcee0cb86a1aeb5f14f8909bb8a8782f7a4a4ad76697ef164"
-        }
-      ],
-      "started_at": "2026-12-20T04:08:15.678680+00:00",
-      "finished_at": "2026-12-20T04:09:06.938207+00:00",
-      "free_bytes_after": 5066784768
-    },
-    {
       "repo_id": "Intel/object-counting",
       "revision_sha": "37678731c57e46168ec920e569df0d80476bd9ea",
       "source_manifest": "local-discovered/intel-Intel__object-counting.json",
@@ -10759,38 +10727,6 @@
       "free_bytes_after": 149092966400
     },
     {
-      "repo_id": "Alibaba-NLP/gte-multilingual-mlm-base",
-      "revision_sha": "6eb11e29b3f0438f08f5d60f01c15cc37ddd82b3",
-      "source_manifest": "local-discovered/small-Alibaba-NLP__gte-multilingual-mlm-base.json",
-      "priority_group": "",
-      "status": "VERIFIED",
-      "license": "apache-2.0",
-      "hold_reason": null,
-      "files_total": 7,
-      "files_verified": 7,
-      "source_bytes": 629529568,
-      "verification_methods": {
-        "git-blob-sha1-vs-publisher": 5,
-        "sha256-vs-publisher": 2
-      },
-      "file_status_counts": {
-        "VERIFIED": 7
-      },
-      "weight_files_sha256": [
-        {
-          "path": "model.safetensors",
-          "sha256": "a77fba3be07a0b2d93c65810148797381cbc331c310d91cd0b7d9d6610276da3"
-        },
-        {
-          "path": "tokenizer.json",
-          "sha256": "f59925fcb90c92b894cb93e51bb9b4a6105c5c249fe54ce1c704420ac39b81af"
-        }
-      ],
-      "started_at": "2026-12-23T15:57:25.429930+00:00",
-      "finished_at": "2026-12-23T15:58:25.662682+00:00",
-      "free_bytes_after": 144965705728
-    },
-    {
       "repo_id": "Alibaba-NLP/gte-multilingual-base",
       "revision_sha": "6dde5e2ebcac02a5459a3cf310346901fa1dc8ff",
       "source_manifest": "local-discovered/small-Alibaba-NLP__gte-multilingual-base.json",
@@ -12574,6 +12510,42 @@
       "status": "EXCLUDED_BY_OWNER",
       "license": null,
       "hold_reason": "G2/G3 capacity pass 2026-12-29: older revision of Qwen dense family; Qwen/Qwen3.8-27B retained as newer base dependency for uncensored/abliterated derivatives (RadixArk, DavidAU, abacusai, huihui). Concept representative updated to Qwen3.8-27B. Freeing capacity for nvidia/Halos-Safety-Reasoner.",
+      "files_total": 0,
+      "files_verified": 0,
+      "source_bytes": 0,
+      "verification_methods": {},
+      "file_status_counts": {},
+      "weight_files_sha256": [],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "Alibaba-NLP/gte-multilingual-mlm-base",
+      "revision_sha": null,
+      "source_manifest": null,
+      "priority_group": null,
+      "status": "EXCLUDED_BY_OWNER",
+      "license": null,
+      "hold_reason": "G2 capacity pass 2026-12-29: GTE variant; multilingual-base retained as representative. Freeing capacity for xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.",
+      "files_total": 0,
+      "files_verified": 0,
+      "source_bytes": 0,
+      "verification_methods": {},
+      "file_status_counts": {},
+      "weight_files_sha256": [],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "Alibaba-NLP/gte-multilingual-reranker-base",
+      "revision_sha": null,
+      "source_manifest": null,
+      "priority_group": null,
+      "status": "EXCLUDED_BY_OWNER",
+      "license": null,
+      "hold_reason": "G2 capacity pass 2026-12-29: GTE variant; multilingual-base retained as representative. Freeing capacity for xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.",
       "files_total": 0,
       "files_verified": 0,
       "source_bytes": 0,
