@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 393 (verified 304, partial 1, failed 0, held 14)
-- Verified files: 6015
-- Verified source bytes: 3937989151440
+- Models: 394 (verified 305, partial 1, failed 0, held 14)
+- Verified files: 6043
+- Verified source bytes: 3939008516549
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -391,6 +391,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `llm-jp/sci-llm-jp-4-8b-thinking` | `ca7fa5f09763406775ce1ab1263c9d5c53df878d` | VERIFIED | 15/15 | apache-2.0 |
 | `ScAGI/AGILLM-3-v21-700M-Reasoning-v3` | `66dea041d8b462d4c9ccdaa0112de1a7047d6e7d` | VERIFIED | 22/22 | apache-2.0 |
 | `oncody/mini-world-model-flow` | `110e1f25d323e4152975938819fd52a4360d3ef8` | VERIFIED | 12/12 | mit |
+| `pci-lab/epic-world-model` | `91792c0ea506e6e416405b8d05a69aa5c8882683` | VERIFIED | 28/28 | apache-2.0 |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `Aratako/Drama-3-Japanese` | `e3762febfc794eaa1d08ee9931215365f92968a8` | VERIFIED | 28/28 | other |
