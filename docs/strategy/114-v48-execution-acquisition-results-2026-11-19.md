@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 391 (verified 303, partial 1, failed 0, held 14)
-- Verified files: 5997
-- Verified source bytes: 3937124838336
+- Models: 392 (verified 304, partial 1, failed 0, held 14)
+- Verified files: 6019
+- Verified source bytes: 3938567285886
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -389,6 +389,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `thinkingmachines/Inkling-2-Mini` | `5703cc202c340ac1bfcaa761345d5fd4cfc1d21c` | VERIFIED | 15/15 | apache-2.0 |
 | `nvidia/Halos-Safety-Reasoner` | `f9a87f890a6d7c557cd7d19c74cc06705feab9e5` | VERIFIED | 96/96 | openmdw-1.1 |
 | `llm-jp/sci-llm-jp-4-8b-thinking` | `ca7fa5f09763406775ce1ab1263c9d5c53df878d` | VERIFIED | 15/15 | apache-2.0 |
+| `ScAGI/AGILLM-3-v21-700M-Reasoning-v3` | `66dea041d8b462d4c9ccdaa0112de1a7047d6e7d` | VERIFIED | 22/22 | apache-2.0 |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `Aratako/Drama-3-Japanese` | `e3762febfc794eaa1d08ee9931215365f92968a8` | VERIFIED | 28/28 | other |
