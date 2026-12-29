@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-29T07:02:33.298597+00:00",
+  "generated_at": "2026-12-29T07:06:26.640346+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,13 +14,13 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 392,
+    "models_total": 393,
     "models_verified": 304,
     "models_partial": 1,
     "models_failed": 0,
     "models_held": 14,
-    "files_verified_total": 6019,
-    "bytes_verified_total": 3938567285886,
+    "files_verified_total": 6015,
+    "bytes_verified_total": 3937989151440,
     "partial_files_not_counted": 12,
     "minimum_free_bytes_observed": 507310080,
     "minimum_free_floor_bytes": 200000000000,
@@ -10727,38 +10727,6 @@
       "free_bytes_after": 149092966400
     },
     {
-      "repo_id": "Alibaba-NLP/gte-multilingual-base",
-      "revision_sha": "6dde5e2ebcac02a5459a3cf310346901fa1dc8ff",
-      "source_manifest": "local-discovered/small-Alibaba-NLP__gte-multilingual-base.json",
-      "priority_group": "",
-      "status": "VERIFIED",
-      "license": "apache-2.0",
-      "hold_reason": null,
-      "files_total": 16,
-      "files_verified": 16,
-      "source_bytes": 629638638,
-      "verification_methods": {
-        "git-blob-sha1-vs-publisher": 14,
-        "sha256-vs-publisher": 2
-      },
-      "file_status_counts": {
-        "VERIFIED": 16
-      },
-      "weight_files_sha256": [
-        {
-          "path": "model.safetensors",
-          "sha256": "f5a35a10faa54da7717870af1517c9b41e9bd8e3880bc5a8e9363d4c3c63e9b0"
-        },
-        {
-          "path": "tokenizer.json",
-          "sha256": "f59925fcb90c92b894cb93e51bb9b4a6105c5c249fe54ce1c704420ac39b81af"
-        }
-      ],
-      "started_at": "2026-12-23T15:58:25.825427+00:00",
-      "finished_at": "2026-12-23T16:00:45.960066+00:00",
-      "free_bytes_after": 142863519744
-    },
-    {
       "repo_id": "funasr/paraformer-zh-streaming",
       "revision_sha": "609a2e83fe06c4db306c117e908b7bccbfade6f6",
       "source_manifest": "local-discovered/small-funasr__paraformer-zh-streaming.json",
@@ -12546,6 +12514,24 @@
       "status": "EXCLUDED_BY_OWNER",
       "license": null,
       "hold_reason": "G2 capacity pass 2026-12-29: GTE variant; multilingual-base retained as representative. Freeing capacity for xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.",
+      "files_total": 0,
+      "files_verified": 0,
+      "source_bytes": 0,
+      "verification_methods": {},
+      "file_status_counts": {},
+      "weight_files_sha256": [],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "Alibaba-NLP/gte-multilingual-base",
+      "revision_sha": null,
+      "source_manifest": null,
+      "priority_group": null,
+      "status": "EXCLUDED_BY_OWNER",
+      "license": null,
+      "hold_reason": "G2 capacity pass 2026-12-29: last GTE variant; embedding concept low-priority vs new architectures. Freeing capacity for small-model probe.",
       "files_total": 0,
       "files_verified": 0,
       "source_bytes": 0,
@@ -17289,6 +17275,54 @@
         {
           "path": "model-00007-of-00007.safetensors",
           "sha256": "f5480c45fc69e2114bd0c6c9c395c36c5fc23dedb8b81d43d2c062cb1f6077da"
+        }
+      ],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "oncody/mini-world-model-flow",
+      "revision_sha": "110e1f25d323e4152975938819fd52a4360d3ef8",
+      "source_manifest": "manifest-hash-verify",
+      "priority_group": "FRONTIER",
+      "status": "VERIFIED",
+      "license": "mit",
+      "hold_reason": null,
+      "files_total": 12,
+      "files_verified": 12,
+      "source_bytes": 51504192,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 6,
+        "sha256-vs-publisher": 6
+      },
+      "file_status_counts": {
+        "VERIFIED": 12
+      },
+      "weight_files_sha256": [
+        {
+          "path": "figures/cover.png",
+          "sha256": "aa56b214dd12f4e68b7e20d0b6a8d29100d69337d2285bae9b7b87c46f24c59c"
+        },
+        {
+          "path": "figures/demo_rollout.gif",
+          "sha256": "456dc361eaf83d0d72c3b314372d58b7057aea42d761d870abd4cf2f8d633a70"
+        },
+        {
+          "path": "figures/side_by_side.gif",
+          "sha256": "2e47a91c5ad01e09868e532287441188a95067bf5facb52f8192a297ac79e593"
+        },
+        {
+          "path": "init_states.npy",
+          "sha256": "eba79c0516c11de2aae3914e0f90b7f7940c96c1efb773e59deff0b6cb9668d7"
+        },
+        {
+          "path": "model.safetensors",
+          "sha256": "c6e57bcc09176dfda7aa9fc45224359437a85a83e21be0007523186542e44a7c"
+        },
+        {
+          "path": "paper/paper.pdf",
+          "sha256": "61ce4252cc9964f1561931fe4195174e4b3fb66e7ba67792cf134a5b63bcf946"
         }
       ],
       "started_at": null,

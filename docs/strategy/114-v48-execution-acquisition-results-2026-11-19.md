@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 392 (verified 304, partial 1, failed 0, held 14)
-- Verified files: 6019
-- Verified source bytes: 3938567285886
+- Models: 393 (verified 304, partial 1, failed 0, held 14)
+- Verified files: 6015
+- Verified source bytes: 3937989151440
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -243,7 +243,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Intel/heatmap-generation` | `a2bbf9781b0fba99d25a30aac773b5e041d076ff` | VERIFIED | 9/9 | mit |
 | `Intel/ocr-text-recognition` | `7b8a55d5db49072050a5cd8145f60ac9c2f88872` | VERIFIED | 9/9 | mit |
 | `Intel/fight-and-violence-detection` | `d8de1f3874d1ab426c1219f89a3f1a4a55c41a3a` | VERIFIED | 9/9 | mit |
-| `Alibaba-NLP/gte-multilingual-base` | `6dde5e2ebcac02a5459a3cf310346901fa1dc8ff` | VERIFIED | 16/16 | apache-2.0 |
 | `funasr/paraformer-zh-streaming` | `609a2e83fe06c4db306c117e908b7bccbfade6f6` | VERIFIED | 11/11 | apache-2.0 |
 | `funasr/paraformer-zh` | `54ce23dcc980db731399f0defd4b2ed57e420a75` | VERIFIED | 10/10 | apache-2.0 |
 | `funasr/ct-punc` | `6c19dbbd303e3cc2a1ae4a9075976b6521476ed3` | VERIFIED | 8/8 | apache-2.0 |
@@ -328,6 +327,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Qwen/Qwen3.6-27B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `Alibaba-NLP/gte-multilingual-mlm-base` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `Alibaba-NLP/gte-multilingual-reranker-base` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `Alibaba-NLP/gte-multilingual-base` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `microsoft/Phi-4-mini-instruct` | `cfbefacb99257ffa30c83adab238a50856ac3083` | VERIFIED | 21/21 | mit |
@@ -390,6 +390,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `nvidia/Halos-Safety-Reasoner` | `f9a87f890a6d7c557cd7d19c74cc06705feab9e5` | VERIFIED | 96/96 | openmdw-1.1 |
 | `llm-jp/sci-llm-jp-4-8b-thinking` | `ca7fa5f09763406775ce1ab1263c9d5c53df878d` | VERIFIED | 15/15 | apache-2.0 |
 | `ScAGI/AGILLM-3-v21-700M-Reasoning-v3` | `66dea041d8b462d4c9ccdaa0112de1a7047d6e7d` | VERIFIED | 22/22 | apache-2.0 |
+| `oncody/mini-world-model-flow` | `110e1f25d323e4152975938819fd52a4360d3ef8` | VERIFIED | 12/12 | mit |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `Aratako/Drama-3-Japanese` | `e3762febfc794eaa1d08ee9931215365f92968a8` | VERIFIED | 28/28 | other |
