@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 389 (verified 304, partial 1, failed 0, held 14)
-- Verified files: 5930
-- Verified source bytes: 3939099310530
+- Models: 390 (verified 304, partial 1, failed 0, held 14)
+- Verified files: 5997
+- Verified source bytes: 3921190174973
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -327,6 +327,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `RWKV/rwkv-4-1b5-pile` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `GSAI-ML/iLLaDA-8B-Base` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `Alibaba-NLP/gte-en-mlm-base` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `Qwen/Qwen3.6-27B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `microsoft/Phi-4-mini-instruct` | `cfbefacb99257ffa30c83adab238a50856ac3083` | VERIFIED | 21/21 | mit |
@@ -378,7 +379,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `state-spaces/mamba-2.8b` | `e886be8192cbb383b01559a3877dfd5e6bfb3e55` | VERIFIED | 5/5 | apache-2.0 |
 | `inclusionAI/Ring-lite-2506` | `2d7f08d7bcdfa026ddb8682e1e29c699d90cee68` | VERIFIED | 16/16 | mit |
 | `inclusionAI/ArmorOCR` | `c091e11ecbb21a3dd905c10e8ed393de7efbac6e` | VERIFIED | 18/18 | apache-2.0 |
-| `Qwen/Qwen3.6-27B` | `1cda14dd71a3f47115850eb790f416f165da1cb5` | VERIFIED | 29/29 | apache-2.0 |
 | `ai-sage/GigaChat4-37B-A4B` | `1b4ca599016ae8171b67e288811146219c93eea7` | VERIFIED | 16/16 | other |
 | `ai-sage/GigaAM-Multilingual-v2` | `c9d7aee4afe99fcc50064ac3ebab35d7db6fbc36` | VERIFIED | 10/10 | mit |
 | `laion/Humaneness-Voice-1.8-Streaming-DoRA-r128-Experimental` | `641dc1efab21bb5258290310903dec79f645bfcf` | VERIFIED | 47/47 | cc-by-2.0 |
@@ -387,6 +387,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `timm/qwen3_vit_416m_merge.qwen4_35b_a3b` | `dcf1d04801b23f99ff7ae241305ad8e5d3448d7f` | VERIFIED | 6/6 | apache-2.0 |
 | `FermionResearch/Neutrino-2` | `8b242b071c7ff77d34a57c42deb4450d36ce7c27` | VERIFIED | 10/10 | other |
 | `thinkingmachines/Inkling-2-Mini` | `5703cc202c340ac1bfcaa761345d5fd4cfc1d21c` | VERIFIED | 15/15 | apache-2.0 |
+| `nvidia/Halos-Safety-Reasoner` | `f9a87f890a6d7c557cd7d19c74cc06705feab9e5` | VERIFIED | 96/96 | openmdw-1.1 |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `Aratako/Drama-3-Japanese` | `e3762febfc794eaa1d08ee9931215365f92968a8` | VERIFIED | 28/28 | other |

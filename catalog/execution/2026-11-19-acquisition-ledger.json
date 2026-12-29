@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ledger_id": "2026-11-19-v48-execution",
-  "generated_at": "2026-12-29T05:14:50.569966+00:00",
+  "generated_at": "2026-12-29T06:14:43.488761+00:00",
   "canonical_revision": "v48-20261118",
   "source_plan": "queues/proposed-v48-r113-source-pinned-15.json",
   "policy": {
@@ -14,13 +14,13 @@
     "unclear_license": "HOLD"
   },
   "summary": {
-    "models_total": 389,
+    "models_total": 390,
     "models_verified": 304,
     "models_partial": 1,
     "models_failed": 0,
     "models_held": 14,
-    "files_verified_total": 5930,
-    "bytes_verified_total": 3939099310530,
+    "files_verified_total": 5997,
+    "bytes_verified_total": 3921190174973,
     "partial_files_not_counted": 12,
     "minimum_free_bytes_observed": 507310080,
     "minimum_free_floor_bytes": 200000000000,
@@ -12567,6 +12567,24 @@
       "free_bytes_after": null
     },
     {
+      "repo_id": "Qwen/Qwen3.6-27B",
+      "revision_sha": null,
+      "source_manifest": null,
+      "priority_group": null,
+      "status": "EXCLUDED_BY_OWNER",
+      "license": null,
+      "hold_reason": "G2/G3 capacity pass 2026-12-29: older revision of Qwen dense family; Qwen/Qwen3.8-27B retained as newer base dependency for uncensored/abliterated derivatives (RadixArk, DavidAU, abacusai, huihui). Concept representative updated to Qwen3.8-27B. Freeing capacity for nvidia/Halos-Safety-Reasoner.",
+      "files_total": 0,
+      "files_verified": 0,
+      "source_bytes": 0,
+      "verification_methods": {},
+      "file_status_counts": {},
+      "weight_files_sha256": [],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
       "repo_id": "RedHatAI/Inkling-2-Mini-speculator.dflash2",
       "revision_sha": "f3eba5ec029eece91bf24092d4ce28a939bdd8e1",
       "source_manifest": "direct-hash-verify-vs-publisher",
@@ -16506,94 +16524,6 @@
       "free_bytes_after": null
     },
     {
-      "repo_id": "Qwen/Qwen3.6-27B",
-      "revision_sha": "1cda14dd71a3f47115850eb790f416f165da1cb5",
-      "source_manifest": "manifest-hash-verify",
-      "priority_group": "FRONTIER",
-      "status": "VERIFIED",
-      "license": "apache-2.0",
-      "hold_reason": null,
-      "files_total": 29,
-      "files_verified": 29,
-      "source_bytes": 55586101287,
-      "verification_methods": {
-        "git-blob-sha1-vs-publisher": 13,
-        "sha256-vs-publisher": 16
-      },
-      "file_status_counts": {
-        "VERIFIED": 29
-      },
-      "weight_files_sha256": [
-        {
-          "path": "model-00001-of-00015.safetensors",
-          "sha256": "5f21d4e349aef6c74bedef7b3835dc8c11a16dd5ce72f4437e2284f1e83736e9"
-        },
-        {
-          "path": "model-00002-of-00015.safetensors",
-          "sha256": "03de44dc7e933025498d72f8d7ea32d5cde16eb7a85b35ff1fa49a737f4b2242"
-        },
-        {
-          "path": "model-00003-of-00015.safetensors",
-          "sha256": "5c3a68304dabeaa5a0eb70a5e383d2b8134997ef6d5c1e8afdcd236091c847f2"
-        },
-        {
-          "path": "model-00004-of-00015.safetensors",
-          "sha256": "ba8b0849cb4c4c97e674709bfe56a9c008d7563a68ac57120ceb2855a73a9944"
-        },
-        {
-          "path": "model-00005-of-00015.safetensors",
-          "sha256": "a5abc1d5e9583409193e2cd58a671a4ed98467a6eaf883cd4377e3cc02021c22"
-        },
-        {
-          "path": "model-00006-of-00015.safetensors",
-          "sha256": "160d914e2e4704a401a3eab9e9eec3380e5723a35981c9169bedfb82ea32e6d6"
-        },
-        {
-          "path": "model-00007-of-00015.safetensors",
-          "sha256": "0bcd0ce28c7d2cc6f5ab2c21902cd032fec0cc5f29e0897e3bb0967add388e47"
-        },
-        {
-          "path": "model-00008-of-00015.safetensors",
-          "sha256": "584a0ed8018d3b19ce8e533d08a460454650027901be6323b50b591da143dca6"
-        },
-        {
-          "path": "model-00009-of-00015.safetensors",
-          "sha256": "e7e3e1a17a2673340eb6bba95c3c6f07b12e7746ee738dde56551cbde27656f5"
-        },
-        {
-          "path": "model-00010-of-00015.safetensors",
-          "sha256": "e8934789f4742c11da88f937da84bdbb8764c8a7f7ebe9e7b056bcbd41b14285"
-        },
-        {
-          "path": "model-00011-of-00015.safetensors",
-          "sha256": "44e8fe06d2d609bf20b16b1d2f42348ca2dc99179721f76035ff50db678f9a8a"
-        },
-        {
-          "path": "model-00012-of-00015.safetensors",
-          "sha256": "33c5d7d18e1b3f661334dff736fc7d00561f1f1bb9d2970c669b40d2e582974e"
-        },
-        {
-          "path": "model-00013-of-00015.safetensors",
-          "sha256": "68db2ebb03231238c2a114f3642df967a970a1d96b029adc427838cb5cf7f27a"
-        },
-        {
-          "path": "model-00014-of-00015.safetensors",
-          "sha256": "26c114fb6d5d4131ab227552d489d7a97c8c958a9ed94f6d3d1584f6cfe4b9fb"
-        },
-        {
-          "path": "model-00015-of-00015.safetensors",
-          "sha256": "b84b5b1315e865c9a19a444045d422a73e3e2e31ce3766797cffd3507c68c9c9"
-        },
-        {
-          "path": "tokenizer.json",
-          "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
-        }
-      ],
-      "started_at": null,
-      "finished_at": null,
-      "free_bytes_after": null
-    },
-    {
       "repo_id": "ai-sage/GigaChat4-37B-A4B",
       "revision_sha": "1b4ca599016ae8171b67e288811146219c93eea7",
       "source_manifest": "manifest-hash-verify",
@@ -16975,6 +16905,314 @@
         {
           "path": "tokenizer.json",
           "sha256": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6"
+        }
+      ],
+      "started_at": null,
+      "finished_at": null,
+      "free_bytes_after": null
+    },
+    {
+      "repo_id": "nvidia/Halos-Safety-Reasoner",
+      "revision_sha": "f9a87f890a6d7c557cd7d19c74cc06705feab9e5",
+      "source_manifest": "manifest-hash-verify",
+      "priority_group": "FRONTIER",
+      "status": "VERIFIED",
+      "license": "openmdw-1.1",
+      "hold_reason": null,
+      "files_total": 96,
+      "files_verified": 96,
+      "source_bytes": 37676965730,
+      "verification_methods": {
+        "git-blob-sha1-vs-publisher": 25,
+        "sha256-vs-publisher": 71
+      },
+      "file_status_counts": {
+        "VERIFIED": 96
+      },
+      "weight_files_sha256": [
+        {
+          "path": "example/00680/F00.jpg",
+          "sha256": "f3d7b8cb3d2689bae3378700fad44f16a9d8ec5a6513f3cb266943cec34f1a51"
+        },
+        {
+          "path": "example/00680/F01.jpg",
+          "sha256": "f78def16ef18411e1d66ecc9c37a9066036886dea411e73733e31d0ce104153c"
+        },
+        {
+          "path": "example/00680/F02.jpg",
+          "sha256": "55ebec6522fe1ef260e617a774e430cbb6d890f5dbb4e7c4a89732c2b0458530"
+        },
+        {
+          "path": "example/00680/F03.jpg",
+          "sha256": "47c12ca4ce733ada2c8c5d8b52f214c99593e574a53a287fd1a9252d9d1092e2"
+        },
+        {
+          "path": "example/00680/F04.jpg",
+          "sha256": "29db2fc66d73bf055fe20170b73f6996c6d82bcd521ac1b3022226c9c8476cea"
+        },
+        {
+          "path": "example/00680/F05.jpg",
+          "sha256": "bc77198c261eb29f9be80b26996e43c5184e3bb83a3e90d04564a0605fcd5736"
+        },
+        {
+          "path": "example/00680/F06.jpg",
+          "sha256": "5cdaef2c7008bc8d805cbc95105b58f19ffa09c6e6953ce0b72d540fab2fec87"
+        },
+        {
+          "path": "example/00680/F07.jpg",
+          "sha256": "bed6bced85fc405bafc16bb720e57a1e998d1b9d30527069520fd6074cb26455"
+        },
+        {
+          "path": "example/00680/F08.jpg",
+          "sha256": "6242880d1d5c073fb4e3dde89c7aed2389c820aa9e55187332f4b9f330971f65"
+        },
+        {
+          "path": "example/00680/F09.jpg",
+          "sha256": "a5449c424874bc5601d03e78bd3cbb604bc47a02459c65251a6e499e3ea9ca6e"
+        },
+        {
+          "path": "example/00680/F10.jpg",
+          "sha256": "5e2ff4dabc198c4d90704fb46f20334cafb5c3c1abfac807c61d6d8b9dda9c4a"
+        },
+        {
+          "path": "example/00680/F11.jpg",
+          "sha256": "6b03cfbe65ac270e72ea41e579f126a5761c91148d9c1e9f4e6f774273b9b6d2"
+        },
+        {
+          "path": "example/00680/F12.jpg",
+          "sha256": "26eebb67a42058ead8be0cb04b86763eabbbf655c1424fc802ccd8246f7bd5c6"
+        },
+        {
+          "path": "example/00680/F15.jpg",
+          "sha256": "1275f742a48c92b2177aa62aa55dec6d8b0bedb35061677a5d2b6abab3bd6953"
+        },
+        {
+          "path": "example/00680/F16.jpg",
+          "sha256": "c1f607400c81b403c648cdce242b7dbe806ca80fd583e4b32798127a0686c97c"
+        },
+        {
+          "path": "example/00680/F17.jpg",
+          "sha256": "2360207819cc76ea6c905e5f899efc459ef6979116d5f8d019d9380ff0c5953d"
+        },
+        {
+          "path": "example/00680/F18.jpg",
+          "sha256": "489c4974344587d01655b024fe80bcfbe10ba14232d03aefa351d01f2b328d93"
+        },
+        {
+          "path": "example/00680/G00.png",
+          "sha256": "b6b3046c9866d3a6e7e58b2ca952889330de5ea365e18c70d19564adeacc4130"
+        },
+        {
+          "path": "example/00680/G01.png",
+          "sha256": "93905c18b8c06c3fdd034716f708676bf93f2155d3e970f76885ed50d6581449"
+        },
+        {
+          "path": "example/00680/G02.png",
+          "sha256": "2a49b1d6c5548252087a03a241df6925c453653555cca6864574334f14234038"
+        },
+        {
+          "path": "example/00680/G03.png",
+          "sha256": "bf9b54d1ce5d1138c6f3e85a834f96accdb39f8f008993a432bde28f9f8d3ba0"
+        },
+        {
+          "path": "example/00680/G04.png",
+          "sha256": "e24f118162a6a60a67a20d26970cd196ecde19cdf763e8a333321ac0b8c7fa42"
+        },
+        {
+          "path": "example/00680/G05.png",
+          "sha256": "0414cc8ac00214245ee942e21707d1b3ac12dc3a45f9377135dd286545ef77dc"
+        },
+        {
+          "path": "example/00680/G06.png",
+          "sha256": "4dfdf69fd255f9b0bbbe819fb261934fb961ba71d7c9db2e6db3ad8a89ecc1e6"
+        },
+        {
+          "path": "example/00680/G07.png",
+          "sha256": "82542c579f618ed80b5982fd2a49daaf7a0ade44b735122d793e212bd1d822eb"
+        },
+        {
+          "path": "example/00680/G08.png",
+          "sha256": "dc028e9308d26c00f663e25eb077abf613c8905e6c1d088a6222652e7ecd5064"
+        },
+        {
+          "path": "example/00680/G09.png",
+          "sha256": "febd8c474418d198acb77cdf3517db18e7f24449b2d0584adff182288f49ff9e"
+        },
+        {
+          "path": "example/00680/G10.png",
+          "sha256": "406712740d0dc12e1cb60aba92c278a90b523aa1461c5281e9fc5b382e5d537e"
+        },
+        {
+          "path": "example/00680/G11.png",
+          "sha256": "8af841ef4d2fc2670f3df38ea7a99deff6bc4af3e68beaf50c09a2853f03d080"
+        },
+        {
+          "path": "example/00680/G12.png",
+          "sha256": "0e3c81a2044d84b8fd62b913457390aba1869fdb3e2bafb34f209e0105cc7006"
+        },
+        {
+          "path": "example/00680/G13.png",
+          "sha256": "51b157c5a5c184246ac40a3d676d1dab42c7bc7b3165ff5f9b49d59b5db12149"
+        },
+        {
+          "path": "example/00680/G14.png",
+          "sha256": "b211fa6b662d71cc3c9801703e7bbadb87bb1c5f44adfe9a4f9105defcd35057"
+        },
+        {
+          "path": "example/00680/G15.png",
+          "sha256": "dd1829f89a5782ba94cc2b265a330c7e60d6050e589b6831b424702def73485c"
+        },
+        {
+          "path": "example/00680/G16.png",
+          "sha256": "a1a52e331e520e653b1b7f8d34f83ed52abd5fa885bdf355299c1533886b1715"
+        },
+        {
+          "path": "example/00680/G17.png",
+          "sha256": "fd34604ceb677be1495642d8eff4c18f987342259b0649440cd169a38b9cdf9b"
+        },
+        {
+          "path": "example/00680/G18.png",
+          "sha256": "c29ad4e28ede1c665bfe90ca1f5d931710aa1a3c8525b4404516a0f0e0937ea5"
+        },
+        {
+          "path": "example/cyclist-merge/F00.jpg",
+          "sha256": "f919cc33b6e3a4b801eb01506a9da7e6b452cded621e13abb592ad332542034d"
+        },
+        {
+          "path": "example/cyclist-merge/F01.jpg",
+          "sha256": "08d548b8e4e92de2036cc07d95b86e5b54d695c1cd207035db9c21fae476a341"
+        },
+        {
+          "path": "example/cyclist-merge/F02.jpg",
+          "sha256": "2c9158b246bcd5d8b90687fa1638300c32db6a8813906d3eec01992236dcce0a"
+        },
+        {
+          "path": "example/cyclist-merge/F03.jpg",
+          "sha256": "16d2dfdc131415940e004502420af055ca18afa7aacad79f247dec6e44e0f7d2"
+        },
+        {
+          "path": "example/cyclist-merge/F04.jpg",
+          "sha256": "254e0600a1dc804dcba1761956f26e8bfb9b95e6fd8b563997a6f6b6aa9ec515"
+        },
+        {
+          "path": "example/cyclist-merge/F05.jpg",
+          "sha256": "d6f4855620f5a4169ba0f63070511f27a206dfe1f8d930fbd82c46ae4e740afb"
+        },
+        {
+          "path": "example/cyclist-merge/F06.jpg",
+          "sha256": "d5da58ab95a7076d3d1b19c64e09737eb175701c49df3bdc887c7b065607883e"
+        },
+        {
+          "path": "example/cyclist-merge/F07.jpg",
+          "sha256": "fb2d802da1b4fa277ec4f9fd11c20b8b4de61ec42a7727f46a86c47c24b81845"
+        },
+        {
+          "path": "example/cyclist-merge/F08.jpg",
+          "sha256": "afdcdd6de6c8a1c8a6c4bf72ee5e105ccda7e941e7d011ccded6e512b718f724"
+        },
+        {
+          "path": "example/cyclist-merge/F09.jpg",
+          "sha256": "9c07f42ce11eeab1122a7a6f7cc0fd1f79b5656c5310e39228ece4d773b19aaf"
+        },
+        {
+          "path": "example/cyclist-merge/F10.jpg",
+          "sha256": "2ef94fb846f0abd6f1d7639b8c58899ee16ccd2f78a03a8be73586004fe09552"
+        },
+        {
+          "path": "example/cyclist-merge/F11.jpg",
+          "sha256": "9ec9f580ff3d31f14c966f2d236a0d51ad5d39898441bb2a983be4bf6ef03cc8"
+        },
+        {
+          "path": "example/cyclist-merge/G00.png",
+          "sha256": "65c62b8cd7c27f81c1f369c8ad6571271e94326723b042a07e4f4532d1990f62"
+        },
+        {
+          "path": "example/cyclist-merge/G01.png",
+          "sha256": "779b744e01f51758deff9a28f08a21eab341fd069fef60feb83c0551899a70bc"
+        },
+        {
+          "path": "example/cyclist-merge/G02.png",
+          "sha256": "a1be3aa79d9a8c36aa2ce29b4fdf9ca210c2e3906fbf6970cd1e113648d60ae3"
+        },
+        {
+          "path": "example/cyclist-merge/G03.png",
+          "sha256": "faf23e40a57ce3c0d9c7b872292572dc9260393f4fe32c86bb39ecac11a6d406"
+        },
+        {
+          "path": "example/cyclist-merge/G04.png",
+          "sha256": "21ea44104b15fb356ca88e10ab3e10214346e7afefd823ef525b086b414234d4"
+        },
+        {
+          "path": "example/cyclist-merge/G05.png",
+          "sha256": "593833bf1f28d9ad7eaf994fd963b1746c811aadd8cfd48a7f95ca86a9dd80a6"
+        },
+        {
+          "path": "example/cyclist-merge/G06.png",
+          "sha256": "7a9994552a211bb1cafe1a6f84322795384b7bce039672d2d5c008e985d4eabc"
+        },
+        {
+          "path": "example/cyclist-merge/G07.png",
+          "sha256": "42461ec3f09ce55b85bc93071899b64073cbdd469e98d3e337ac559cd9fdad0f"
+        },
+        {
+          "path": "example/cyclist-merge/G08.png",
+          "sha256": "72d85f6144a461a59c0b645c0d77beda10f787470ad21b44771cea754e134e5c"
+        },
+        {
+          "path": "example/cyclist-merge/G09.png",
+          "sha256": "b52def2e9d0a0667e31b1dd3883391d656310be0d41114767b4e6ec4bbc336e9"
+        },
+        {
+          "path": "example/cyclist-merge/G10.png",
+          "sha256": "6c5f93544076d3a9507041b8071d145fd62046f2d55971f6403399507a0af41e"
+        },
+        {
+          "path": "example/cyclist-merge/G11.png",
+          "sha256": "63385c425f5f31b803f4bc6e6c1de7a2ffe3408a43c07288db0b735741184885"
+        },
+        {
+          "path": "example/cyclist-merge/front-camera.webp",
+          "sha256": "00a43227d2807c6c55a893907d23d8e94da89728675713da4d816a16a95bb4f1"
+        },
+        {
+          "path": "model-00001-of-00009.safetensors",
+          "sha256": "42fe9633697e9f860f2ab3b0c13d8d9e2d240490dccce09390e2a42e67fb00d4"
+        },
+        {
+          "path": "model-00002-of-00009.safetensors",
+          "sha256": "7f7203cc47caa3a1c0acb55f58551c202a059bdfd69c092e563aa099a5d57b51"
+        },
+        {
+          "path": "model-00003-of-00009.safetensors",
+          "sha256": "98f10b0b6dcf9a6d8e58692db3d0a204eac57c63e450d62d3fe28b7b258d8154"
+        },
+        {
+          "path": "model-00004-of-00009.safetensors",
+          "sha256": "57f5220bef7517c1f823c082e038636ff5a784793941cc9da01bb378b914bdf6"
+        },
+        {
+          "path": "model-00005-of-00009.safetensors",
+          "sha256": "80a861e6113e9e89a23c2d440aea9cebbd814e3976205b00227fee104e948ebe"
+        },
+        {
+          "path": "model-00006-of-00009.safetensors",
+          "sha256": "2aa023c067e6601951cc5b66512946799aa1c7717147b6c04635cdce2aeb1506"
+        },
+        {
+          "path": "model-00007-of-00009.safetensors",
+          "sha256": "f4db103bc9f2470dc9200b5be4774a455af703f5c91878c436b831b5b2f6982c"
+        },
+        {
+          "path": "model-00008-of-00009.safetensors",
+          "sha256": "139683bc38ebb09a51a889c07658db4de7caa6461545a4407340b24d32afdecf"
+        },
+        {
+          "path": "model-00009-of-00009.safetensors",
+          "sha256": "1299ce1e0e4da419876f6a078f85ecf862e96a0e587571e1ead179127e6054db"
+        },
+        {
+          "path": "tokenizer.json",
+          "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
         }
       ],
       "started_at": null,
