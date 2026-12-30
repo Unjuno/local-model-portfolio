@@ -2,9 +2,9 @@
 
 Results of executing the unified pinned-source plan `queues/proposed-v48-r113-source-pinned-15.json` from canonical `catalog/CURRENT.json` (v48-20261118).
 
-- Models: 394 (verified 305, partial 1, failed 0, held 14)
-- Verified files: 6043
-- Verified source bytes: 3939008516549
+- Models: 396 (verified 303, partial 1, failed 0, held 14)
+- Verified files: 6028
+- Verified source bytes: 3878818128418
 - Minimum observed free bytes: 507310080 (200 GB floor maintained: False)
 
 | repo_id | revision | status | verified files | license |
@@ -79,7 +79,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `kobimusic/dettato-drums` | `97801f2328e32e4c87b12586aa81121f62cacacb` | VERIFIED | 6/6 | apache-2.0 |
 | `kobimusic/dettato` | `a0d1e354d282c4ed458b83b287065587979b053e` | VERIFIED | 8/8 | apache-2.0 |
 | `speechbrain/spkrec-ecapa-voxceleb` | `0f99f2d0ebe89ac095bcc5903c4dd8f72b367286` | VERIFIED | 10/10 | apache-2.0 |
-| `kyutai/mimi` | `89091b3e466eb6a9d11e537bf26b144f194978f7` | VERIFIED | 5/5 | cc-by-4.0 |
 | `Reson8/Rumble-2-Flash` | `a0c34287229103b706c670d70791683e34379732` | VERIFIED | 19/19 | apache-2.0 |
 | `RikiyaT/Qwen3.5-0.8B-weight-space-programming` | `d1671a178705bcab7644806d23c535517f35723b` | VERIFIED | 17/17 | apache-2.0 |
 | `FrostWolfAI/LFM3-1.7B-abliterated` | `fc0f808655210ef891515bad9b5195b03d89f11b` | VERIFIED | 13/13 | other |
@@ -217,7 +216,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `LiquidAI/LFM3-1.7B-DFlash2` | `2e5428869729d8afd7824b06d88c531d06593a92` | VERIFIED | 6/6 | other |
 | `HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive` | `45b6a334b4bcd1d7f37179df58b3b1d66a184e5d` | VERIFIED | 4/4 | gemma |
 | `microsoft/moge-2-vits-normal` | `3e105a1bb4e1b8e432f7533703854b9397fd8905` | VERIFIED | 3/3 | cc-by-nc-sa-4.0 |
-| `microsoft/moge-2-vitb-normal` | `a32d7d4f2bfc13a25229a5a660683971ba5d51b7` | VERIFIED | 3/3 | cc-by-nc-sa-4.0 |
 | `microsoft/moge-2-vitl-normal` | `645fabb53d03bef4aba84af20855c47b5dc0fe50` | VERIFIED | 3/3 | cc-by-nc-sa-4.0 |
 | `Sentinel7/h3` | `1bd061f9b6259f2cb822b0336d645d41e86a71e4` | VERIFIED | 76/76 | none stated |
 | `nvidia/WeaveRL-Checkpoints` | `1be813e3fa3df7252bc3d8bef8e0e6e899a456bc` | VERIFIED | 68/68 | other |
@@ -328,6 +326,10 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Alibaba-NLP/gte-multilingual-mlm-base` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `Alibaba-NLP/gte-multilingual-reranker-base` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `Alibaba-NLP/gte-multilingual-base` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `meta-models/Muse-Glimmer-1.5-30B` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `nvidia/audio-codec-44khz` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `kyutai/mimi` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
+| `microsoft/moge-2-vitb-normal` | `None` | EXCLUDED_BY_OWNER | 0/0 | None |
 | `RedHatAI/Inkling-2-Mini-speculator.dflash2` | `f3eba5ec029eece91bf24092d4ce28a939bdd8e1` | VERIFIED | 16/16 |  |
 | `Qwen/Qwen3-Reranker-4B` | `22e683669bc0f0bd69640a1354a6d0aebcfeede5` | VERIFIED | 17/17 | apache-2.0 |
 | `microsoft/Phi-4-mini-instruct` | `cfbefacb99257ffa30c83adab238a50856ac3083` | VERIFIED | 21/21 | mit |
@@ -347,7 +349,6 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `Qwen/Qwen4-35B-A3B` | `c93e56b88723044caa5fb44d752795e41f7a0cc8` | VERIFIED | 55/55 | apache-2.0 |
 | `openbmb/MiniCPM5-15B-A2.5B` | `060a32668a2363f99451509bac436c103e7c5268` | VERIFIED | 16/16 | apache-2.0 |
 | `meta-models/Muse-Glimmer-1.5-30B-assistant` | `f8417c127ef82fd30337acd210ea2a89c9f9f65c` | VERIFIED | 6/6 | apache-2.0 |
-| `meta-models/Muse-Glimmer-1.5-30B` | `4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa` | VERIFIED | 24/24 | apache-2.0 |
 | `nvidia/Cosmos3-H-Dreams` | `5c400457a050a83ba361e2db276e8701370bf304` | VERIFIED | 160/160 | other |
 | `internlm/Sage-Med-Preview` | `aace683e49e7dced7b247f16492094c365e98f03` | VERIFIED | 70/70 |  |
 | `EPFLiGHT/EuroLLM-22B-MeditronFO` | `1bef01360d8085db5270013b0c82cae20f819b0a` | VERIFIED | 21/21 | apache-2.0 |
@@ -392,6 +393,7 @@ Results of executing the unified pinned-source plan `queues/proposed-v48-r113-so
 | `ScAGI/AGILLM-3-v21-700M-Reasoning-v3` | `66dea041d8b462d4c9ccdaa0112de1a7047d6e7d` | VERIFIED | 22/22 | apache-2.0 |
 | `oncody/mini-world-model-flow` | `110e1f25d323e4152975938819fd52a4360d3ef8` | VERIFIED | 12/12 | mit |
 | `pci-lab/epic-world-model` | `91792c0ea506e6e416405b8d05a69aa5c8882683` | VERIFIED | 28/28 | apache-2.0 |
+| `udgamlabs/TinyRealm-45M` | `a8f2157c3763a4ad2bfb051d840c9ae49bb137c2` | VERIFIED | 17/17 | apache-2.0 |
 | `allenai/Molmo3-8B` | `41612eb8cacef77d4e635c7c4b934c659fd9e41b` | VERIFIED | 18/18 | apache-2.0 |
 | `nvidia/Alpamayo-R1-10B` | `3300d8ff0d06f688dd15cf1a10bf1da821f2b190` | VERIFIED | 10/10 | openmdw-1.1 |
 | `Aratako/Drama-3-Japanese` | `e3762febfc794eaa1d08ee9931215365f92968a8` | VERIFIED | 28/28 | other |
