@@ -2,9 +2,9 @@
   "schema_version": 1,
   "kind": "LINEAGE_NODES_STEP1",
   "date_jst": "2026-12-22",
-  "nodes": 360,
-  "groups": 335,
-  "groups_with_stored_representative": 276,
+  "nodes": 349,
+  "groups": 324,
+  "groups_with_stored_representative": 268,
   "groups_missing": [
     {
       "origin_root": "laion/Humaneness-Voice-1.8-Streaming-DoRA-r128-Experimental",
@@ -36,14 +36,6 @@
       "stage": "edit",
       "members": 1,
       "representative": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP",
-      "representative_stored": false
-    },
-    {
-      "origin_root": "Hooshaai/svd-linear-attention-roberta-base-adasplash",
-      "task_family": "fill-mask",
-      "stage": "base",
-      "members": 1,
-      "representative": "FacebookAI/roberta-base",
       "representative_stored": false
     },
     {
@@ -324,6 +316,14 @@
       "stage": "unknown",
       "members": 1,
       "representative": "google/embeddinggemma-2",
+      "representative_stored": false
+    },
+    {
+      "origin_root": "allenai/Molmo3-8B",
+      "task_family": "zero-shot-image-classification",
+      "stage": "unknown",
+      "members": 1,
+      "representative": "google/siglip2-so400m-patch14-384",
       "representative_stored": false
     }
   ],
@@ -686,164 +686,6 @@
       "license": "apache-2.0"
     },
     {
-      "repo_id": "EPFLiGHT/Apertus-8B-MeditronFO",
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "architectures": [],
-      "declared_base": "swiss-ai/Apertus-8B-Instruct-2509",
-      "origin_root": "swiss-ai/Apertus-8B-Instruct-2509",
-      "representation": "original",
-      "declared_relations": {
-        "finetune": "swiss-ai/Apertus-8B-Instruct-2509"
-      },
-      "stage": "finetune",
-      "task_tags": [
-        "text-generation"
-      ],
-      "stored": true,
-      "gated": false,
-      "license": "apache-2.0"
-    },
-    {
-      "repo_id": "EPFLiGHT/EuroLLM-22B-MeditronFO",
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "architectures": [],
-      "declared_base": "utter-project/EuroLLM-22B-Instruct",
-      "origin_root": "utter-project/EuroLLM-22B-Instruct",
-      "representation": "original",
-      "declared_relations": {},
-      "stage": "unknown",
-      "task_tags": [
-        "text-generation"
-      ],
-      "stored": true,
-      "gated": false,
-      "license": "apache-2.0"
-    },
-    {
-      "repo_id": "EPFLiGHT/OLMo-2-32B-MeditronFO",
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "architectures": [],
-      "declared_base": "allenai/OLMo-2-0325-32B-SFT",
-      "origin_root": "allenai/OLMo-2-0325-32B-SFT",
-      "representation": "original",
-      "declared_relations": {
-        "finetune": "allenai/OLMo-2-0325-32B-SFT"
-      },
-      "stage": "finetune",
-      "task_tags": [
-        "text-generation"
-      ],
-      "stored": true,
-      "gated": false,
-      "license": "apache-2.0"
-    },
-    {
-      "repo_id": "Edge0/Audio8-TTS-Preview-0.6b",
-      "pipeline_tag": "text-to-speech",
-      "library_name": "transformers",
-      "architectures": [],
-      "declared_base": null,
-      "origin_root": "Edge0/Audio8-TTS-Realistic-Air",
-      "representation": "original",
-      "declared_relations": {},
-      "stage": "unknown",
-      "task_tags": [
-        "feature-extraction",
-        "text-to-speech"
-      ],
-      "stored": true,
-      "gated": false,
-      "license": "apache-2.0"
-    },
-    {
-      "repo_id": "Edge0/Audio8-TTS-Realistic-Air",
-      "pipeline_tag": "text-to-speech",
-      "library_name": "transformers",
-      "architectures": [],
-      "declared_base": "Edge0/Audio8-TTS-Preview-0.6b",
-      "origin_root": "Edge0/Audio8-TTS-Preview-0.6b",
-      "representation": "original",
-      "declared_relations": {
-        "quantized": "Edge0/Audio8-TTS-Preview-0.6b"
-      },
-      "stage": "quant_profile",
-      "task_tags": [
-        "feature-extraction",
-        "text-to-speech"
-      ],
-      "stored": true,
-      "gated": false,
-      "license": "apache-2.0"
-    },
-    {
-      "repo_id": "EleutherAI/selfpred-qwen3-14b-rate-predictor",
-      "pipeline_tag": null,
-      "library_name": "peft",
-      "architectures": [],
-      "declared_base": "Qwen/Qwen3-14B",
-      "origin_root": "HuggingFaceBio/Carbon-X",
-      "representation": "original",
-      "declared_relations": {
-        "adapter": "Qwen/Qwen3-14B"
-      },
-      "stage": "adapter",
-      "task_tags": [],
-      "stored": true,
-      "gated": false,
-      "license": "apache-2.0"
-    },
-    {
-      "repo_id": "FINAL-Bench/Darwin-9B-Opus",
-      "pipeline_tag": "text-generation",
-      "library_name": "transformers",
-      "architectures": [],
-      "declared_base": null,
-      "origin_root": "FINAL-Bench/Darwin-9B-Opus",
-      "representation": "original",
-      "declared_relations": {},
-      "stage": "unknown",
-      "task_tags": [
-        "image-text-to-text",
-        "text-generation"
-      ],
-      "stored": true,
-      "gated": false,
-      "license": "apache-2.0"
-    },
-    {
-      "repo_id": "FacebookAI/roberta-base",
-      "pipeline_tag": "fill-mask",
-      "library_name": "transformers",
-      "architectures": [],
-      "declared_base": null,
-      "origin_root": "Hooshaai/svd-linear-attention-roberta-base-adasplash",
-      "representation": "original",
-      "declared_relations": {},
-      "stage": "base",
-      "task_tags": [],
-      "stored": false,
-      "gated": false,
-      "license": "mit"
-    },
-    {
-      "repo_id": "FasterDecoding/medusa-vicuna-7b-v1.3",
-      "pipeline_tag": null,
-      "library_name": "transformers",
-      "architectures": [],
-      "declared_base": null,
-      "origin_root": "FasterDecoding/medusa-vicuna-7b-v1.3",
-      "representation": "original",
-      "declared_relations": {},
-      "stage": "unknown",
-      "task_tags": [],
-      "stored": true,
-      "gated": false,
-      "license": null
-    },
-    {
       "repo_id": "FermionResearch/Neutrino-2",
       "pipeline_tag": "text-generation",
       "library_name": null,
@@ -861,6 +703,164 @@
       "stored": true,
       "gated": false,
       "license": "other"
+    },
+    {
+      "repo_id": "Firoj112/pawp-tts-300k",
+      "pipeline_tag": "text-to-speech",
+      "library_name": null,
+      "architectures": [],
+      "declared_base": null,
+      "origin_root": "Firoj112/pawp-tts-300k",
+      "representation": "original",
+      "declared_relations": {},
+      "stage": "unknown",
+      "task_tags": [
+        "text-to-speech"
+      ],
+      "stored": true,
+      "gated": false,
+      "license": "cc-by-4.0"
+    },
+    {
+      "repo_id": "FrontiersMind/NandiBERT-450M",
+      "pipeline_tag": "fill-mask",
+      "library_name": "transformers",
+      "architectures": [],
+      "declared_base": null,
+      "origin_root": "FrontiersMind/NandiBERT-450M",
+      "representation": "original",
+      "declared_relations": {},
+      "stage": "unknown",
+      "task_tags": [],
+      "stored": true,
+      "gated": false,
+      "license": "apache-2.0"
+    },
+    {
+      "repo_id": "FrostWolfAI/LFM3-1.7B-abliterated",
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "architectures": [],
+      "declared_base": "LiquidAI/LFM3-1.7B",
+      "origin_root": "saidutta69/LFM3-VL-2B-heretic",
+      "representation": "original",
+      "declared_relations": {
+        "quantized": "LiquidAI/LFM3-1.7B"
+      },
+      "stage": "quant_profile",
+      "task_tags": [
+        "text-generation"
+      ],
+      "stored": true,
+      "gated": false,
+      "license": "other"
+    },
+    {
+      "repo_id": "FrostWolfAI/Spark-X2.6-4B-abliterated",
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "architectures": [],
+      "declared_base": "XHToken/Spark-X2.6-4B",
+      "origin_root": "XHToken/Spark-X2.6-4B",
+      "representation": "original",
+      "declared_relations": {
+        "quantized": "XHToken/Spark-X2.6-4B"
+      },
+      "stage": "quant_profile",
+      "task_tags": [
+        "text-generation"
+      ],
+      "stored": true,
+      "gated": false,
+      "license": "apache-2.0"
+    },
+    {
+      "repo_id": "FunAudioLLM/Qwen-Audio-3.1-Jev",
+      "pipeline_tag": "audio-classification",
+      "library_name": "transformers",
+      "architectures": [],
+      "declared_base": null,
+      "origin_root": "FunAudioLLM/Qwen-Audio-3.1-Jev",
+      "representation": "original",
+      "declared_relations": {},
+      "stage": "unknown",
+      "task_tags": [
+        "audio-classification",
+        "feature-extraction"
+      ],
+      "stored": true,
+      "gated": false,
+      "license": "cc-by-nc-sa-4.0"
+    },
+    {
+      "repo_id": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+      "pipeline_tag": "audio-classification",
+      "library_name": "transformers",
+      "architectures": [],
+      "declared_base": null,
+      "origin_root": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+      "representation": "original",
+      "declared_relations": {},
+      "stage": "unknown",
+      "task_tags": [
+        "audio-classification",
+        "feature-extraction"
+      ],
+      "stored": true,
+      "gated": false,
+      "license": "cc-by-nc-sa-4.0"
+    },
+    {
+      "repo_id": "Govind222/Diffusion-Language-Model-Base",
+      "pipeline_tag": null,
+      "library_name": null,
+      "architectures": [],
+      "declared_base": null,
+      "origin_root": "Govind222/Diffusion-Language-Model-Base",
+      "representation": "original",
+      "declared_relations": {},
+      "stage": "base",
+      "task_tags": [],
+      "stored": true,
+      "gated": false,
+      "license": "mit"
+    },
+    {
+      "repo_id": "GroundingPI/GroundingPI",
+      "pipeline_tag": "image-text-to-text",
+      "library_name": "transformers",
+      "architectures": [],
+      "declared_base": null,
+      "origin_root": "GroundingPI/GroundingPI",
+      "representation": "original",
+      "declared_relations": {},
+      "stage": "unknown",
+      "task_tags": [
+        "image-text-to-text",
+        "text-generation"
+      ],
+      "stored": true,
+      "gated": false,
+      "license": "other"
+    },
+    {
+      "repo_id": "Gryphe/Gemma-4-26B-A4B-StyleTune-V2",
+      "pipeline_tag": "text-generation",
+      "library_name": null,
+      "architectures": [],
+      "declared_base": "google/gemma-4-26B-A4B-it",
+      "origin_root": "Gryphe/Pantheon-Reasoning-26B-A4B-1.1-V2",
+      "representation": "original",
+      "declared_relations": {
+        "finetune": "google/gemma-4-26B-A4B-it"
+      },
+      "stage": "finetune",
+      "task_tags": [
+        "text-generation"
+      ],
+      "stored": false,
+      "gated": false,
+      "license": "apache-2.0"
     }
   ],
   "note": "usage facet = pipeline_tag (fallback architectures); stage/representation are name+file heuristics flagged as such."
